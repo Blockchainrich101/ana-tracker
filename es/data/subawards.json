@@ -1,0 +1,2490 @@
+{
+  "by_agency": [
+    {
+      "agency": "Department of Defense",
+      "agency_code": "DOD",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 73.8949,
+      "subaward_amount_usd": 103864623753.04
+    },
+    {
+      "agency": "General Services Administration",
+      "agency_code": "GSA",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 7.8,
+      "subaward_amount_usd": 10963424628.77
+    },
+    {
+      "agency": "Department of the Treasury",
+      "agency_code": "TREAS",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 4.2551,
+      "subaward_amount_usd": 5980889109.46
+    },
+    {
+      "agency": "Department of Energy",
+      "agency_code": "DOE",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 2.9211,
+      "subaward_amount_usd": 4105867402.15
+    },
+    {
+      "agency": "National Aeronautics and Space Administration",
+      "agency_code": "NASA",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 2.5154,
+      "subaward_amount_usd": 3535586325.15
+    },
+    {
+      "agency": "Department of Health and Human Services",
+      "agency_code": "HHS",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 1.8034,
+      "subaward_amount_usd": 2534822458.06
+    },
+    {
+      "agency": "Department of Homeland Security",
+      "agency_code": "DHS",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 1.2993,
+      "subaward_amount_usd": 1826283043.47
+    },
+    {
+      "agency": "Department of Housing and Urban Development",
+      "agency_code": "HUD",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.8512,
+      "subaward_amount_usd": 1196423970.58
+    },
+    {
+      "agency": "Department of Veterans Affairs",
+      "agency_code": "VA",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.8192,
+      "subaward_amount_usd": 1151422705.59
+    },
+    {
+      "agency": "Department of the Interior",
+      "agency_code": "DOI",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.6903,
+      "subaward_amount_usd": 970240701.77
+    },
+    {
+      "agency": "Department of Transportation",
+      "agency_code": "DOT",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.5692,
+      "subaward_amount_usd": 800063821.69
+    },
+    {
+      "agency": "Department of State",
+      "agency_code": "DOS",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.5582,
+      "subaward_amount_usd": 784594194.1
+    },
+    {
+      "agency": "Agency for International Development",
+      "agency_code": "USAID",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.4725,
+      "subaward_amount_usd": 664121498.88
+    },
+    {
+      "agency": "Department of Justice",
+      "agency_code": "DOJ",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.4085,
+      "subaward_amount_usd": 574195752.18
+    },
+    {
+      "agency": "Department of Commerce",
+      "agency_code": "DOC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.3138,
+      "subaward_amount_usd": 441079361.5
+    },
+    {
+      "agency": "Environmental Protection Agency",
+      "agency_code": "EPA",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.213,
+      "subaward_amount_usd": 299366885.19
+    },
+    {
+      "agency": "National Science Foundation",
+      "agency_code": "NSF",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.1501,
+      "subaward_amount_usd": 211023942.68
+    },
+    {
+      "agency": "Department of Education",
+      "agency_code": "ED",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.1437,
+      "subaward_amount_usd": 201979323.66
+    },
+    {
+      "agency": "Department of Labor",
+      "agency_code": "DOL",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0917,
+      "subaward_amount_usd": 128867476.48
+    },
+    {
+      "agency": "Department of Agriculture",
+      "agency_code": "USDA",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0575,
+      "subaward_amount_usd": 80807042.56
+    },
+    {
+      "agency": "Pension Benefit Guaranty Corporation",
+      "agency_code": "PBGC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0331,
+      "subaward_amount_usd": 46556183.88
+    },
+    {
+      "agency": "Government Accountability Office",
+      "agency_code": "GAO",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0279,
+      "subaward_amount_usd": 39214178.81
+    },
+    {
+      "agency": "Social Security Administration",
+      "agency_code": "SSA",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0197,
+      "subaward_amount_usd": 27708985.43
+    },
+    {
+      "agency": "Commodity Futures Trading Commission",
+      "agency_code": "CFTC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0174,
+      "subaward_amount_usd": 24456131.7
+    },
+    {
+      "agency": "Small Business Administration",
+      "agency_code": "SBA",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0168,
+      "subaward_amount_usd": 23583217.39
+    },
+    {
+      "agency": "Securities and Exchange Commission",
+      "agency_code": "SEC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0098,
+      "subaward_amount_usd": 13752230.5
+    },
+    {
+      "agency": "Office of Personnel Management",
+      "agency_code": "OPM",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.009,
+      "subaward_amount_usd": 12626168.78
+    },
+    {
+      "agency": "Smithsonian Institution",
+      "agency_code": "SI",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0083,
+      "subaward_amount_usd": 11656661.9
+    },
+    {
+      "agency": "Federal Communications Commission",
+      "agency_code": "FCC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0048,
+      "subaward_amount_usd": 6734410.42
+    },
+    {
+      "agency": "Corporation for National and Community Service",
+      "agency_code": "CNCS",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0041,
+      "subaward_amount_usd": 5793270.63
+    },
+    {
+      "agency": "Nuclear Regulatory Commission",
+      "agency_code": "NRC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0038,
+      "subaward_amount_usd": 5340632.16
+    },
+    {
+      "agency": "Consumer Financial Protection Bureau",
+      "agency_code": "CFPB",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0038,
+      "subaward_amount_usd": 5297032.11
+    },
+    {
+      "agency": "Executive Office of the President",
+      "agency_code": "EOP",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0034,
+      "subaward_amount_usd": 4803257.79
+    },
+    {
+      "agency": "Equal Employment Opportunity Commission",
+      "agency_code": "EEOC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0016,
+      "subaward_amount_usd": 2268993.17
+    },
+    {
+      "agency": "National Transportation Safety Board",
+      "agency_code": "NTSB",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0016,
+      "subaward_amount_usd": 2196338.0
+    },
+    {
+      "agency": "Council of the Inspectors General on Integrity and Efficiency",
+      "agency_code": "CIGIE",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0015,
+      "subaward_amount_usd": 2082760.21
+    },
+    {
+      "agency": "Millennium Challenge Corporation",
+      "agency_code": "MCC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0013,
+      "subaward_amount_usd": 1814148.98
+    },
+    {
+      "agency": "Federal Election Commission",
+      "agency_code": "FEC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0013,
+      "subaward_amount_usd": 1766741.84
+    },
+    {
+      "agency": "Peace Corps",
+      "agency_code": "PC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0009,
+      "subaward_amount_usd": 1263971.75
+    },
+    {
+      "agency": "Railroad Retirement Board",
+      "agency_code": "RRB",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0008,
+      "subaward_amount_usd": 1148649.88
+    },
+    {
+      "agency": "Court Services and Offender Supervision Agency",
+      "agency_code": "CSOSA",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0003,
+      "subaward_amount_usd": 454209.4
+    },
+    {
+      "agency": "National Archives and Records Administration",
+      "agency_code": "NARA",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0003,
+      "subaward_amount_usd": 366282.0
+    },
+    {
+      "agency": "Institute of Museum and Library Services",
+      "agency_code": "IMLS",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0002,
+      "subaward_amount_usd": 267950.7
+    },
+    {
+      "agency": "Consumer Product Safety Commission",
+      "agency_code": "CPSC",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0001,
+      "subaward_amount_usd": 201096.0
+    },
+    {
+      "agency": "U.S. Agency for Global Media",
+      "agency_code": "USAGM",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0001,
+      "subaward_amount_usd": 71828.57
+    },
+    {
+      "agency": "Defense Nuclear Facilities Safety Board",
+      "agency_code": "DNFSB",
+      "fiscal_year": 2024,
+      "pct_of_fy_subawards": 0.0,
+      "subaward_amount_usd": 51559.64
+    },
+    {
+      "agency": "Department of Defense",
+      "agency_code": "DOD",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 81.7083,
+      "subaward_amount_usd": 121585721203.2
+    },
+    {
+      "agency": "General Services Administration",
+      "agency_code": "GSA",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 5.5761,
+      "subaward_amount_usd": 8297457899.67
+    },
+    {
+      "agency": "Department of Energy",
+      "agency_code": "DOE",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 3.6966,
+      "subaward_amount_usd": 5500740025.1
+    },
+    {
+      "agency": "Department of Homeland Security",
+      "agency_code": "DHS",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 1.9872,
+      "subaward_amount_usd": 2957011475.04
+    },
+    {
+      "agency": "National Aeronautics and Space Administration",
+      "agency_code": "NASA",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 1.4229,
+      "subaward_amount_usd": 2117290946.57
+    },
+    {
+      "agency": "Department of Health and Human Services",
+      "agency_code": "HHS",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 1.3904,
+      "subaward_amount_usd": 2069003371.89
+    },
+    {
+      "agency": "Department of Veterans Affairs",
+      "agency_code": "VA",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 1.0652,
+      "subaward_amount_usd": 1585020986.52
+    },
+    {
+      "agency": "Department of State",
+      "agency_code": "DOS",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.6483,
+      "subaward_amount_usd": 964634256.79
+    },
+    {
+      "agency": "Department of the Interior",
+      "agency_code": "DOI",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.4355,
+      "subaward_amount_usd": 648061059.52
+    },
+    {
+      "agency": "Agency for International Development",
+      "agency_code": "USAID",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.3785,
+      "subaward_amount_usd": 563268958.54
+    },
+    {
+      "agency": "Department of Justice",
+      "agency_code": "DOJ",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.304,
+      "subaward_amount_usd": 452358223.16
+    },
+    {
+      "agency": "Department of the Treasury",
+      "agency_code": "TREAS",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.2842,
+      "subaward_amount_usd": 422931385.04
+    },
+    {
+      "agency": "Department of Commerce",
+      "agency_code": "DOC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.2766,
+      "subaward_amount_usd": 411627016.7
+    },
+    {
+      "agency": "Department of Transportation",
+      "agency_code": "DOT",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.2528,
+      "subaward_amount_usd": 376175839.82
+    },
+    {
+      "agency": "Department of Education",
+      "agency_code": "ED",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.1723,
+      "subaward_amount_usd": 256408324.49
+    },
+    {
+      "agency": "Environmental Protection Agency",
+      "agency_code": "EPA",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.1683,
+      "subaward_amount_usd": 250471965.84
+    },
+    {
+      "agency": "Department of Labor",
+      "agency_code": "DOL",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0427,
+      "subaward_amount_usd": 63557388.38
+    },
+    {
+      "agency": "Department of Agriculture",
+      "agency_code": "USDA",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0356,
+      "subaward_amount_usd": 53033064.66
+    },
+    {
+      "agency": "National Science Foundation",
+      "agency_code": "NSF",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0338,
+      "subaward_amount_usd": 50298335.69
+    },
+    {
+      "agency": "Department of Housing and Urban Development",
+      "agency_code": "HUD",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0315,
+      "subaward_amount_usd": 46833397.85
+    },
+    {
+      "agency": "Social Security Administration",
+      "agency_code": "SSA",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.027,
+      "subaward_amount_usd": 40240425.42
+    },
+    {
+      "agency": "Securities and Exchange Commission",
+      "agency_code": "SEC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.021,
+      "subaward_amount_usd": 31256385.06
+    },
+    {
+      "agency": "Office of Personnel Management",
+      "agency_code": "OPM",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0069,
+      "subaward_amount_usd": 10247435.87
+    },
+    {
+      "agency": "Commodity Futures Trading Commission",
+      "agency_code": "CFTC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0052,
+      "subaward_amount_usd": 7740914.22
+    },
+    {
+      "agency": "Government Accountability Office",
+      "agency_code": "GAO",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0051,
+      "subaward_amount_usd": 7622140.51
+    },
+    {
+      "agency": "Pension Benefit Guaranty Corporation",
+      "agency_code": "PBGC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0045,
+      "subaward_amount_usd": 6743824.7
+    },
+    {
+      "agency": "Corporation for National and Community Service",
+      "agency_code": "CNCS",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0039,
+      "subaward_amount_usd": 5730510.1
+    },
+    {
+      "agency": "Federal Communications Commission",
+      "agency_code": "FCC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0027,
+      "subaward_amount_usd": 3947727.5
+    },
+    {
+      "agency": "National Archives and Records Administration",
+      "agency_code": "NARA",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0025,
+      "subaward_amount_usd": 3698996.0
+    },
+    {
+      "agency": "Nuclear Regulatory Commission",
+      "agency_code": "NRC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0021,
+      "subaward_amount_usd": 3064656.66
+    },
+    {
+      "agency": "Equal Employment Opportunity Commission",
+      "agency_code": "EEOC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0016,
+      "subaward_amount_usd": 2335925.64
+    },
+    {
+      "agency": "Small Business Administration",
+      "agency_code": "SBA",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0015,
+      "subaward_amount_usd": 2211857.82
+    },
+    {
+      "agency": "United States Trade and Development Agency",
+      "agency_code": "USTDA",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0011,
+      "subaward_amount_usd": 1604281.02
+    },
+    {
+      "agency": "Consumer Financial Protection Bureau",
+      "agency_code": "CFPB",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0008,
+      "subaward_amount_usd": 1178117.79
+    },
+    {
+      "agency": "U.S. International Development Finance Corporation",
+      "agency_code": "DFC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0007,
+      "subaward_amount_usd": 1079376.0
+    },
+    {
+      "agency": "Railroad Retirement Board",
+      "agency_code": "RRB",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0007,
+      "subaward_amount_usd": 1006819.23
+    },
+    {
+      "agency": "Executive Office of the President",
+      "agency_code": "EOP",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0006,
+      "subaward_amount_usd": 964824.0
+    },
+    {
+      "agency": "Defense Nuclear Facilities Safety Board",
+      "agency_code": "DNFSB",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0003,
+      "subaward_amount_usd": 491000.02
+    },
+    {
+      "agency": "Millennium Challenge Corporation",
+      "agency_code": "MCC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0003,
+      "subaward_amount_usd": 477647.92
+    },
+    {
+      "agency": "National Transportation Safety Board",
+      "agency_code": "NTSB",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0002,
+      "subaward_amount_usd": 328902.0
+    },
+    {
+      "agency": "Consumer Product Safety Commission",
+      "agency_code": "CPSC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0001,
+      "subaward_amount_usd": 217640.0
+    },
+    {
+      "agency": "Smithsonian Institution",
+      "agency_code": "SI",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0001,
+      "subaward_amount_usd": 133759.95
+    },
+    {
+      "agency": "Federal Election Commission",
+      "agency_code": "FEC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0001,
+      "subaward_amount_usd": 113632.04
+    },
+    {
+      "agency": "U.S. Agency for Global Media",
+      "agency_code": "USAGM",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0001,
+      "subaward_amount_usd": 103658.57
+    },
+    {
+      "agency": "Export-Import Bank of the United States",
+      "agency_code": "EXIM",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0001,
+      "subaward_amount_usd": 80000.0
+    },
+    {
+      "agency": "Peace Corps",
+      "agency_code": "PC",
+      "fiscal_year": 2025,
+      "pct_of_fy_subawards": 0.0001,
+      "subaward_amount_usd": 75398.4
+    },
+    {
+      "agency": "Department of Defense",
+      "agency_code": "DOD",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 75.4879,
+      "subaward_amount_usd": 72041610222.16
+    },
+    {
+      "agency": "Department of Energy",
+      "agency_code": "DOE",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 7.1227,
+      "subaward_amount_usd": 6797478776.17
+    },
+    {
+      "agency": "General Services Administration",
+      "agency_code": "GSA",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 6.3084,
+      "subaward_amount_usd": 6020357052.95
+    },
+    {
+      "agency": "Department of Homeland Security",
+      "agency_code": "DHS",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 2.312,
+      "subaward_amount_usd": 2206461350.48
+    },
+    {
+      "agency": "Department of Veterans Affairs",
+      "agency_code": "VA",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 1.6857,
+      "subaward_amount_usd": 1608734273.2
+    },
+    {
+      "agency": "National Aeronautics and Space Administration",
+      "agency_code": "NASA",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 1.684,
+      "subaward_amount_usd": 1607118406.84
+    },
+    {
+      "agency": "Department of Health and Human Services",
+      "agency_code": "HHS",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 1.5313,
+      "subaward_amount_usd": 1461344633.5
+    },
+    {
+      "agency": "Department of Transportation",
+      "agency_code": "DOT",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.6165,
+      "subaward_amount_usd": 588312699.44
+    },
+    {
+      "agency": "Department of State",
+      "agency_code": "DOS",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.5763,
+      "subaward_amount_usd": 550007759.47
+    },
+    {
+      "agency": "Department of the Treasury",
+      "agency_code": "TREAS",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.5699,
+      "subaward_amount_usd": 543913562.36
+    },
+    {
+      "agency": "Department of Justice",
+      "agency_code": "DOJ",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.424,
+      "subaward_amount_usd": 404603671.46
+    },
+    {
+      "agency": "Department of the Interior",
+      "agency_code": "DOI",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.4217,
+      "subaward_amount_usd": 402490383.06
+    },
+    {
+      "agency": "Department of Commerce",
+      "agency_code": "DOC",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.2818,
+      "subaward_amount_usd": 268958254.11
+    },
+    {
+      "agency": "Department of Agriculture",
+      "agency_code": "USDA",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.1792,
+      "subaward_amount_usd": 171000985.21
+    },
+    {
+      "agency": "Department of Labor",
+      "agency_code": "DOL",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.1758,
+      "subaward_amount_usd": 167754301.86
+    },
+    {
+      "agency": "Environmental Protection Agency",
+      "agency_code": "EPA",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.1694,
+      "subaward_amount_usd": 161656600.26
+    },
+    {
+      "agency": "National Science Foundation",
+      "agency_code": "NSF",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.1403,
+      "subaward_amount_usd": 133939578.73
+    },
+    {
+      "agency": "Department of Education",
+      "agency_code": "ED",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.1181,
+      "subaward_amount_usd": 112672573.55
+    },
+    {
+      "agency": "Social Security Administration",
+      "agency_code": "SSA",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.104,
+      "subaward_amount_usd": 99291387.37
+    },
+    {
+      "agency": "Department of Housing and Urban Development",
+      "agency_code": "HUD",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0199,
+      "subaward_amount_usd": 19013152.06
+    },
+    {
+      "agency": "Securities and Exchange Commission",
+      "agency_code": "SEC",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0166,
+      "subaward_amount_usd": 15868645.47
+    },
+    {
+      "agency": "Nuclear Regulatory Commission",
+      "agency_code": "NRC",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0101,
+      "subaward_amount_usd": 9616487.32
+    },
+    {
+      "agency": "Commodity Futures Trading Commission",
+      "agency_code": "CFTC",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0069,
+      "subaward_amount_usd": 6628985.3
+    },
+    {
+      "agency": "Government Accountability Office",
+      "agency_code": "GAO",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0056,
+      "subaward_amount_usd": 5307984.42
+    },
+    {
+      "agency": "National Archives and Records Administration",
+      "agency_code": "NARA",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.005,
+      "subaward_amount_usd": 4780366.1
+    },
+    {
+      "agency": "Federal Communications Commission",
+      "agency_code": "FCC",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0043,
+      "subaward_amount_usd": 4142832.96
+    },
+    {
+      "agency": "Agency for International Development",
+      "agency_code": "USAID",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0036,
+      "subaward_amount_usd": 3420921.48
+    },
+    {
+      "agency": "Smithsonian Institution",
+      "agency_code": "SI",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0032,
+      "subaward_amount_usd": 3097319.59
+    },
+    {
+      "agency": "Office of Personnel Management",
+      "agency_code": "OPM",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0032,
+      "subaward_amount_usd": 3070816.8
+    },
+    {
+      "agency": "U.S. International Development Finance Corporation",
+      "agency_code": "DFC",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0031,
+      "subaward_amount_usd": 2920725.49
+    },
+    {
+      "agency": "Corporation for National and Community Service",
+      "agency_code": "CNCS",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0027,
+      "subaward_amount_usd": 2572605.2
+    },
+    {
+      "agency": "Pension Benefit Guaranty Corporation",
+      "agency_code": "PBGC",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0016,
+      "subaward_amount_usd": 1516686.6
+    },
+    {
+      "agency": "National Transportation Safety Board",
+      "agency_code": "NTSB",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0011,
+      "subaward_amount_usd": 1021353.8
+    },
+    {
+      "agency": "National Labor Relations Board",
+      "agency_code": "NLRB",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0009,
+      "subaward_amount_usd": 864940.8
+    },
+    {
+      "agency": "Railroad Retirement Board",
+      "agency_code": "RRB",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0008,
+      "subaward_amount_usd": 729976.48
+    },
+    {
+      "agency": "Millennium Challenge Corporation",
+      "agency_code": "MCC",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0007,
+      "subaward_amount_usd": 706531.0
+    },
+    {
+      "agency": "Defense Nuclear Facilities Safety Board",
+      "agency_code": "DNFSB",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0006,
+      "subaward_amount_usd": 549143.2
+    },
+    {
+      "agency": "Executive Office of the President",
+      "agency_code": "EOP",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0005,
+      "subaward_amount_usd": 455590.51
+    },
+    {
+      "agency": "Equal Employment Opportunity Commission",
+      "agency_code": "EEOC",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0003,
+      "subaward_amount_usd": 262000.0
+    },
+    {
+      "agency": "Consumer Product Safety Commission",
+      "agency_code": "CPSC",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0002,
+      "subaward_amount_usd": 165600.0
+    },
+    {
+      "agency": "National Gallery of Art",
+      "agency_code": "NGA",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0002,
+      "subaward_amount_usd": 160000.0
+    },
+    {
+      "agency": "U.S. Agency for Global Media",
+      "agency_code": "USAGM",
+      "fiscal_year": 2026,
+      "pct_of_fy_subawards": 0.0001,
+      "subaward_amount_usd": 71828.57
+    }
+  ],
+  "by_fy": [
+    {
+      "fiscal_year": 2008,
+      "note": "",
+      "prime_contract_obligations_usd": 536687603943.01,
+      "subaward_amount_usd": 3538700031.76,
+      "subawards_pct_of_prime_obligations": 0.6594
+    },
+    {
+      "fiscal_year": 2009,
+      "note": "",
+      "prime_contract_obligations_usd": 534649786082.31,
+      "subaward_amount_usd": 687824317.48,
+      "subawards_pct_of_prime_obligations": 0.1286
+    },
+    {
+      "fiscal_year": 2010,
+      "note": "",
+      "prime_contract_obligations_usd": 533665190585.07,
+      "subaward_amount_usd": 15313420590.85,
+      "subawards_pct_of_prime_obligations": 2.8695
+    },
+    {
+      "fiscal_year": 2011,
+      "note": "",
+      "prime_contract_obligations_usd": 531958552896.01,
+      "subaward_amount_usd": 44560543678.06,
+      "subawards_pct_of_prime_obligations": 8.3767
+    },
+    {
+      "fiscal_year": 2012,
+      "note": "",
+      "prime_contract_obligations_usd": 513996447097.39,
+      "subaward_amount_usd": 75221526327.21,
+      "subawards_pct_of_prime_obligations": 14.6346
+    },
+    {
+      "fiscal_year": 2013,
+      "note": "",
+      "prime_contract_obligations_usd": 457718414488.87,
+      "subaward_amount_usd": 150174086590.3,
+      "subawards_pct_of_prime_obligations": 32.8093
+    },
+    {
+      "fiscal_year": 2014,
+      "note": "",
+      "prime_contract_obligations_usd": 439479480037.49,
+      "subaward_amount_usd": 129874685223.23,
+      "subawards_pct_of_prime_obligations": 29.5519
+    },
+    {
+      "fiscal_year": 2015,
+      "note": "",
+      "prime_contract_obligations_usd": 429416638151.29,
+      "subaward_amount_usd": 102660680758.64,
+      "subawards_pct_of_prime_obligations": 23.907
+    },
+    {
+      "fiscal_year": 2016,
+      "note": "",
+      "prime_contract_obligations_usd": 461047132161.25,
+      "subaward_amount_usd": 135644907293.55,
+      "subawards_pct_of_prime_obligations": 29.4211
+    },
+    {
+      "fiscal_year": 2017,
+      "note": "",
+      "prime_contract_obligations_usd": 497540356333.8,
+      "subaward_amount_usd": 152800759981.88,
+      "subawards_pct_of_prime_obligations": 30.7112
+    },
+    {
+      "fiscal_year": 2018,
+      "note": "",
+      "prime_contract_obligations_usd": 543957036379.22,
+      "subaward_amount_usd": 187775157894.73,
+      "subawards_pct_of_prime_obligations": 34.5202
+    },
+    {
+      "fiscal_year": 2019,
+      "note": "",
+      "prime_contract_obligations_usd": 576937268822.15,
+      "subaward_amount_usd": 229789830891.05,
+      "subawards_pct_of_prime_obligations": 39.8293
+    },
+    {
+      "fiscal_year": 2020,
+      "note": "",
+      "prime_contract_obligations_usd": 656271533534.61,
+      "subaward_amount_usd": 489521919867.63,
+      "subawards_pct_of_prime_obligations": 74.5914
+    },
+    {
+      "fiscal_year": 2021,
+      "note": "",
+      "prime_contract_obligations_usd": 632422538441.13,
+      "subaward_amount_usd": 344471875142.08,
+      "subawards_pct_of_prime_obligations": 54.4686
+    },
+    {
+      "fiscal_year": 2022,
+      "note": "",
+      "prime_contract_obligations_usd": 680122639491.91,
+      "subaward_amount_usd": 190345667367.87,
+      "subawards_pct_of_prime_obligations": 27.987
+    },
+    {
+      "fiscal_year": 2023,
+      "note": "",
+      "prime_contract_obligations_usd": 746281314217.53,
+      "subaward_amount_usd": 125758822714.46,
+      "subawards_pct_of_prime_obligations": 16.8514
+    },
+    {
+      "fiscal_year": 2024,
+      "note": "",
+      "prime_contract_obligations_usd": 740528418471.51,
+      "subaward_amount_usd": 140557160288.6,
+      "subawards_pct_of_prime_obligations": 18.9807
+    },
+    {
+      "fiscal_year": 2025,
+      "note": "",
+      "prime_contract_obligations_usd": 778966501689.3,
+      "subaward_amount_usd": 148804600980.91,
+      "subawards_pct_of_prime_obligations": 19.1028
+    },
+    {
+      "fiscal_year": 2026,
+      "note": "Latest fiscal year: subaward reports lag, so this total is likely incomplete.",
+      "prime_contract_obligations_usd": 905890949465.08,
+      "subaward_amount_usd": 95434650965.33,
+      "subawards_pct_of_prime_obligations": 10.5349
+    }
+  ],
+  "by_state": [
+    {
+      "fiscal_year": 2024,
+      "name": "Alabama",
+      "note": "",
+      "pct_of_fy_subawards_located": 3.738,
+      "state": "AL",
+      "subaward_amount_usd": 5035267463.18
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Alaska",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2306,
+      "state": "AK",
+      "subaward_amount_usd": 310675077.63
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Arizona",
+      "note": "",
+      "pct_of_fy_subawards_located": -0.1787,
+      "state": "AZ",
+      "subaward_amount_usd": -240781396.33
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Arkansas",
+      "note": "",
+      "pct_of_fy_subawards_located": 3.8265,
+      "state": "AR",
+      "subaward_amount_usd": 5154508607.23
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "California",
+      "note": "",
+      "pct_of_fy_subawards_located": 8.9026,
+      "state": "CA",
+      "subaward_amount_usd": 11992206970.48
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Colorado",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.8958,
+      "state": "CO",
+      "subaward_amount_usd": 2553663470.23
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Connecticut",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.9649,
+      "state": "CT",
+      "subaward_amount_usd": 1299702325.23
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Delaware",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1684,
+      "state": "DE",
+      "subaward_amount_usd": 226868926.81
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "District of Columbia",
+      "note": "",
+      "pct_of_fy_subawards_located": 4.4876,
+      "state": "DC",
+      "subaward_amount_usd": 6045004872.32
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Florida",
+      "note": "",
+      "pct_of_fy_subawards_located": 3.8731,
+      "state": "FL",
+      "subaward_amount_usd": 5217200345.11
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Georgia",
+      "note": "",
+      "pct_of_fy_subawards_located": 4.9062,
+      "state": "GA",
+      "subaward_amount_usd": 6608841075.06
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Hawaii",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2877,
+      "state": "HI",
+      "subaward_amount_usd": 387540508.1
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Idaho",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0883,
+      "state": "ID",
+      "subaward_amount_usd": 118892881.91
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Illinois",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.1278,
+      "state": "IL",
+      "subaward_amount_usd": 1519141166.64
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Indiana",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.0322,
+      "state": "IN",
+      "subaward_amount_usd": 1390451305.54
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Iowa",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.0078,
+      "state": "IA",
+      "subaward_amount_usd": 1357533426.89
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Kansas",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.5795,
+      "state": "KS",
+      "subaward_amount_usd": 780660088.71
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Kentucky",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1344,
+      "state": "KY",
+      "subaward_amount_usd": 181059270.83
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Louisiana",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.3148,
+      "state": "LA",
+      "subaward_amount_usd": 423982831.83
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Maine",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0819,
+      "state": "ME",
+      "subaward_amount_usd": 110347760.34
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Maryland",
+      "note": "",
+      "pct_of_fy_subawards_located": 8.1578,
+      "state": "MD",
+      "subaward_amount_usd": 10988950719.91
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Massachusetts",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.2969,
+      "state": "MA",
+      "subaward_amount_usd": 3093974867.37
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Michigan",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.3879,
+      "state": "MI",
+      "subaward_amount_usd": 1869582548.59
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Minnesota",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.5293,
+      "state": "MN",
+      "subaward_amount_usd": 712954292.61
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Mississippi",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1139,
+      "state": "MS",
+      "subaward_amount_usd": 153407962.83
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Missouri",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.0429,
+      "state": "MO",
+      "subaward_amount_usd": 1404807609.71
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Montana",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0832,
+      "state": "MT",
+      "subaward_amount_usd": 112087037.08
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Nebraska",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2567,
+      "state": "NE",
+      "subaward_amount_usd": 345843990.14
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Nevada",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1628,
+      "state": "NV",
+      "subaward_amount_usd": 219286499.42
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "New Hampshire",
+      "note": "",
+      "pct_of_fy_subawards_located": 4.0258,
+      "state": "NH",
+      "subaward_amount_usd": 5422931544.26
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "New Jersey",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.1978,
+      "state": "NJ",
+      "subaward_amount_usd": 1613494724.39
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "New Mexico",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.67,
+      "state": "NM",
+      "subaward_amount_usd": 902570241.29
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "New York",
+      "note": "",
+      "pct_of_fy_subawards_located": 3.0343,
+      "state": "NY",
+      "subaward_amount_usd": 4087313208.16
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "North Carolina",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.9346,
+      "state": "NC",
+      "subaward_amount_usd": 1258891254.57
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "North Dakota",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0503,
+      "state": "ND",
+      "subaward_amount_usd": 67793484.03
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Ohio",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.8312,
+      "state": "OH",
+      "subaward_amount_usd": 2466645041.57
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Oklahoma",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.6791,
+      "state": "OK",
+      "subaward_amount_usd": 914818219.74
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Oregon",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.3848,
+      "state": "OR",
+      "subaward_amount_usd": 518362172.53
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Pennsylvania",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.4355,
+      "state": "PA",
+      "subaward_amount_usd": 1933679198.62
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Rhode Island",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1442,
+      "state": "RI",
+      "subaward_amount_usd": 194291966.95
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "South Carolina",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.1675,
+      "state": "SC",
+      "subaward_amount_usd": 1572655606.56
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "South Dakota",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2509,
+      "state": "SD",
+      "subaward_amount_usd": 337929316.39
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Tennessee",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.533,
+      "state": "TN",
+      "subaward_amount_usd": 717930565.51
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Texas",
+      "note": "",
+      "pct_of_fy_subawards_located": 6.4099,
+      "state": "TX",
+      "subaward_amount_usd": 8634370301.45
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Utah",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.9249,
+      "state": "UT",
+      "subaward_amount_usd": 1245949435.51
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Vermont",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2164,
+      "state": "VT",
+      "subaward_amount_usd": 291493686.22
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Virginia",
+      "note": "",
+      "pct_of_fy_subawards_located": 18.5095,
+      "state": "VA",
+      "subaward_amount_usd": 24933090599.72
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Washington",
+      "note": "",
+      "pct_of_fy_subawards_located": 4.005,
+      "state": "WA",
+      "subaward_amount_usd": 5394943541.51
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "West Virginia",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.4427,
+      "state": "WV",
+      "subaward_amount_usd": 596310071.7
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Wisconsin",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.232,
+      "state": "WI",
+      "subaward_amount_usd": 1659616181.22
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Wyoming",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0106,
+      "state": "WY",
+      "subaward_amount_usd": 14285277.42
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "American Samoa",
+      "note": "No subaward row returned for this jurisdiction; shown as $0.",
+      "pct_of_fy_subawards_located": 0.0,
+      "state": "AS",
+      "subaward_amount_usd": 0.0
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Guam",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0584,
+      "state": "GU",
+      "subaward_amount_usd": 78617715.56
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Northern Mariana Islands",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0017,
+      "state": "MP",
+      "subaward_amount_usd": 2354535.14
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "Puerto Rico",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.3489,
+      "state": "PR",
+      "subaward_amount_usd": 469922061.29
+    },
+    {
+      "fiscal_year": 2024,
+      "name": "U.S. Virgin Islands",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0005,
+      "state": "VI",
+      "subaward_amount_usd": 677867.92
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Alabama",
+      "note": "",
+      "pct_of_fy_subawards_located": 3.1932,
+      "state": "AL",
+      "subaward_amount_usd": 4561475138.42
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Alaska",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2207,
+      "state": "AK",
+      "subaward_amount_usd": 315230080.37
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Arizona",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.4513,
+      "state": "AZ",
+      "subaward_amount_usd": 2073250394.06
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Arkansas",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.3787,
+      "state": "AR",
+      "subaward_amount_usd": 540935767.56
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "California",
+      "note": "",
+      "pct_of_fy_subawards_located": 15.4718,
+      "state": "CA",
+      "subaward_amount_usd": 22101664311.3
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Colorado",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.473,
+      "state": "CO",
+      "subaward_amount_usd": 2104148383.55
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Connecticut",
+      "note": "",
+      "pct_of_fy_subawards_located": 3.3528,
+      "state": "CT",
+      "subaward_amount_usd": 4789595047.7
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Delaware",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1366,
+      "state": "DE",
+      "subaward_amount_usd": 195087800.39
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "District of Columbia",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.5543,
+      "state": "DC",
+      "subaward_amount_usd": 791833320.71
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Florida",
+      "note": "",
+      "pct_of_fy_subawards_located": 5.6075,
+      "state": "FL",
+      "subaward_amount_usd": 8010409537.0
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Georgia",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.1523,
+      "state": "GA",
+      "subaward_amount_usd": 1646082276.37
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Hawaii",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2272,
+      "state": "HI",
+      "subaward_amount_usd": 324584430.1
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Idaho",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1221,
+      "state": "ID",
+      "subaward_amount_usd": 174397360.32
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Illinois",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.1895,
+      "state": "IL",
+      "subaward_amount_usd": 1699288734.86
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Indiana",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.5883,
+      "state": "IN",
+      "subaward_amount_usd": 840438333.91
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Iowa",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.9416,
+      "state": "IA",
+      "subaward_amount_usd": 4202115672.05
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Kansas",
+      "note": "",
+      "pct_of_fy_subawards_located": 4.2546,
+      "state": "KS",
+      "subaward_amount_usd": 6077817586.97
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Kentucky",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2135,
+      "state": "KY",
+      "subaward_amount_usd": 305036319.63
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Louisiana",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2067,
+      "state": "LA",
+      "subaward_amount_usd": 295306092.56
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Maine",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0778,
+      "state": "ME",
+      "subaward_amount_usd": 111202567.05
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Maryland",
+      "note": "",
+      "pct_of_fy_subawards_located": 4.4828,
+      "state": "MD",
+      "subaward_amount_usd": 6403755741.32
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Massachusetts",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.1218,
+      "state": "MA",
+      "subaward_amount_usd": 3030974457.89
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Michigan",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.7857,
+      "state": "MI",
+      "subaward_amount_usd": 2550928047.31
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Minnesota",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.7344,
+      "state": "MN",
+      "subaward_amount_usd": 1049105302.58
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Mississippi",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1843,
+      "state": "MS",
+      "subaward_amount_usd": 263281895.01
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Missouri",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.5705,
+      "state": "MO",
+      "subaward_amount_usd": 2243494853.0
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Montana",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0672,
+      "state": "MT",
+      "subaward_amount_usd": 95931311.05
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Nebraska",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2535,
+      "state": "NE",
+      "subaward_amount_usd": 362077829.87
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Nevada",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2128,
+      "state": "NV",
+      "subaward_amount_usd": 304035853.67
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "New Hampshire",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.9791,
+      "state": "NH",
+      "subaward_amount_usd": 1398601457.91
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "New Jersey",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.232,
+      "state": "NJ",
+      "subaward_amount_usd": 1759909846.53
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "New Mexico",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.4219,
+      "state": "NM",
+      "subaward_amount_usd": 602631314.01
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "New York",
+      "note": "",
+      "pct_of_fy_subawards_located": 6.2418,
+      "state": "NY",
+      "subaward_amount_usd": 8916557854.9
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "North Carolina",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.7188,
+      "state": "NC",
+      "subaward_amount_usd": 3883917942.84
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "North Dakota",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0561,
+      "state": "ND",
+      "subaward_amount_usd": 80192817.51
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Ohio",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.7737,
+      "state": "OH",
+      "subaward_amount_usd": 3962262699.1
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Oklahoma",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.4417,
+      "state": "OK",
+      "subaward_amount_usd": 630942002.91
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Oregon",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.3086,
+      "state": "OR",
+      "subaward_amount_usd": 440800351.36
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Pennsylvania",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.1117,
+      "state": "PA",
+      "subaward_amount_usd": 3016541758.13
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Rhode Island",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.14,
+      "state": "RI",
+      "subaward_amount_usd": 199966026.47
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "South Carolina",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.3686,
+      "state": "SC",
+      "subaward_amount_usd": 526619351.03
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "South Dakota",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1938,
+      "state": "SD",
+      "subaward_amount_usd": 276797034.36
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Tennessee",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.4018,
+      "state": "TN",
+      "subaward_amount_usd": 574033897.8
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Texas",
+      "note": "",
+      "pct_of_fy_subawards_located": 3.8281,
+      "state": "TX",
+      "subaward_amount_usd": 5468541929.41
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Utah",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.6299,
+      "state": "UT",
+      "subaward_amount_usd": 2328273372.13
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Vermont",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2257,
+      "state": "VT",
+      "subaward_amount_usd": 322473929.18
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Virginia",
+      "note": "",
+      "pct_of_fy_subawards_located": 18.8682,
+      "state": "VA",
+      "subaward_amount_usd": 26953510569.88
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Washington",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.2951,
+      "state": "WA",
+      "subaward_amount_usd": 1850091532.47
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "West Virginia",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.5308,
+      "state": "WV",
+      "subaward_amount_usd": 758320244.29
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Wisconsin",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.8493,
+      "state": "WI",
+      "subaward_amount_usd": 1213306454.99
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Wyoming",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.022,
+      "state": "WY",
+      "subaward_amount_usd": 31429884.87
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "American Samoa",
+      "note": "No subaward row returned for this jurisdiction; shown as $0.",
+      "pct_of_fy_subawards_located": 0.0,
+      "state": "AS",
+      "subaward_amount_usd": 0.0
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Guam",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1103,
+      "state": "GU",
+      "subaward_amount_usd": 157543702.1
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Northern Mariana Islands",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0067,
+      "state": "MP",
+      "subaward_amount_usd": 9630014.64
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "Puerto Rico",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0174,
+      "state": "PR",
+      "subaward_amount_usd": 24808203.64
+    },
+    {
+      "fiscal_year": 2025,
+      "name": "U.S. Virgin Islands",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0004,
+      "state": "VI",
+      "subaward_amount_usd": 500000.0
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Alabama",
+      "note": "",
+      "pct_of_fy_subawards_located": 3.1698,
+      "state": "AL",
+      "subaward_amount_usd": 2872913137.85
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Alaska",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.3045,
+      "state": "AK",
+      "subaward_amount_usd": 275983181.48
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Arizona",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.1319,
+      "state": "AZ",
+      "subaward_amount_usd": 1932182903.49
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Arkansas",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.3767,
+      "state": "AR",
+      "subaward_amount_usd": 341402152.55
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "California",
+      "note": "",
+      "pct_of_fy_subawards_located": 10.4086,
+      "state": "CA",
+      "subaward_amount_usd": 9433585057.36
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Colorado",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.6535,
+      "state": "CO",
+      "subaward_amount_usd": 1498648601.17
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Connecticut",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.729,
+      "state": "CT",
+      "subaward_amount_usd": 1567045809.79
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Delaware",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1583,
+      "state": "DE",
+      "subaward_amount_usd": 143464097.07
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "District of Columbia",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.6654,
+      "state": "DC",
+      "subaward_amount_usd": 603097438.39
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Florida",
+      "note": "",
+      "pct_of_fy_subawards_located": 4.7991,
+      "state": "FL",
+      "subaward_amount_usd": 4349573628.67
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Georgia",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.7496,
+      "state": "GA",
+      "subaward_amount_usd": 1585669913.6
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Hawaii",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1875,
+      "state": "HI",
+      "subaward_amount_usd": 169962816.03
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Idaho",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1331,
+      "state": "ID",
+      "subaward_amount_usd": 120593089.37
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Illinois",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.5654,
+      "state": "IL",
+      "subaward_amount_usd": 1418810101.7
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Indiana",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.0056,
+      "state": "IN",
+      "subaward_amount_usd": 911442939.27
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Iowa",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.0559,
+      "state": "IA",
+      "subaward_amount_usd": 957031584.75
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Kansas",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.0685,
+      "state": "KS",
+      "subaward_amount_usd": 968394401.05
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Kentucky",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1485,
+      "state": "KY",
+      "subaward_amount_usd": 134588239.02
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Louisiana",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.452,
+      "state": "LA",
+      "subaward_amount_usd": 409653828.11
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Maine",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1135,
+      "state": "ME",
+      "subaward_amount_usd": 102838517.28
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Maryland",
+      "note": "",
+      "pct_of_fy_subawards_located": 4.2137,
+      "state": "MD",
+      "subaward_amount_usd": 3818997722.81
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Massachusetts",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.6493,
+      "state": "MA",
+      "subaward_amount_usd": 2401163752.51
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Michigan",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.2288,
+      "state": "MI",
+      "subaward_amount_usd": 2020065250.14
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Minnesota",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.0785,
+      "state": "MN",
+      "subaward_amount_usd": 977504503.28
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Mississippi",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.3113,
+      "state": "MS",
+      "subaward_amount_usd": 282127515.76
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Missouri",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.7099,
+      "state": "MO",
+      "subaward_amount_usd": 1549689069.5
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Montana",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1426,
+      "state": "MT",
+      "subaward_amount_usd": 129222786.35
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Nebraska",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.4085,
+      "state": "NE",
+      "subaward_amount_usd": 370208605.36
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Nevada",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2027,
+      "state": "NV",
+      "subaward_amount_usd": 183732625.35
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "New Hampshire",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.2807,
+      "state": "NH",
+      "subaward_amount_usd": 1160707269.26
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "New Jersey",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.3093,
+      "state": "NJ",
+      "subaward_amount_usd": 1186667087.13
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "New Mexico",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.5176,
+      "state": "NM",
+      "subaward_amount_usd": 469074523.85
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "New York",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.6435,
+      "state": "NY",
+      "subaward_amount_usd": 2395884012.09
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "North Carolina",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.8718,
+      "state": "NC",
+      "subaward_amount_usd": 790149740.21
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "North Dakota",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0401,
+      "state": "ND",
+      "subaward_amount_usd": 36374114.82
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Ohio",
+      "note": "",
+      "pct_of_fy_subawards_located": 4.3929,
+      "state": "OH",
+      "subaward_amount_usd": 3981411897.65
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Oklahoma",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.196,
+      "state": "OK",
+      "subaward_amount_usd": 1083935880.02
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Oregon",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.4004,
+      "state": "OR",
+      "subaward_amount_usd": 362909966.4
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Pennsylvania",
+      "note": "",
+      "pct_of_fy_subawards_located": 2.4533,
+      "state": "PA",
+      "subaward_amount_usd": 2223485613.15
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Rhode Island",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1449,
+      "state": "RI",
+      "subaward_amount_usd": 131311988.79
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "South Carolina",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.8568,
+      "state": "SC",
+      "subaward_amount_usd": 776579309.72
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "South Dakota",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.2636,
+      "state": "SD",
+      "subaward_amount_usd": 238896360.08
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Tennessee",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.625,
+      "state": "TN",
+      "subaward_amount_usd": 566479192.99
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Texas",
+      "note": "",
+      "pct_of_fy_subawards_located": 5.1212,
+      "state": "TX",
+      "subaward_amount_usd": 4641475981.49
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Utah",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.7841,
+      "state": "UT",
+      "subaward_amount_usd": 710680379.54
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Vermont",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.225,
+      "state": "VT",
+      "subaward_amount_usd": 203921519.27
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Virginia",
+      "note": "",
+      "pct_of_fy_subawards_located": 20.7262,
+      "state": "VA",
+      "subaward_amount_usd": 18784729192.37
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Washington",
+      "note": "",
+      "pct_of_fy_subawards_located": 7.7138,
+      "state": "WA",
+      "subaward_amount_usd": 6991234775.37
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "West Virginia",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.4215,
+      "state": "WV",
+      "subaward_amount_usd": 382014296.64
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Wisconsin",
+      "note": "",
+      "pct_of_fy_subawards_located": 1.8891,
+      "state": "WI",
+      "subaward_amount_usd": 1712117050.08
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Wyoming",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0305,
+      "state": "WY",
+      "subaward_amount_usd": 27606646.24
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "American Samoa",
+      "note": "No subaward row returned for this jurisdiction; shown as $0.",
+      "pct_of_fy_subawards_located": 0.0,
+      "state": "AS",
+      "subaward_amount_usd": 0.0
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Guam",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0771,
+      "state": "GU",
+      "subaward_amount_usd": 69866523.36
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Northern Mariana Islands",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.0356,
+      "state": "MP",
+      "subaward_amount_usd": 32300240.24
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "Puerto Rico",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.1482,
+      "state": "PR",
+      "subaward_amount_usd": 134353867.78
+    },
+    {
+      "fiscal_year": 2026,
+      "name": "U.S. Virgin Islands",
+      "note": "",
+      "pct_of_fy_subawards_located": 0.01,
+      "state": "VI",
+      "subaward_amount_usd": 9055750.0
+    }
+  ],
+  "demographics": "not available",
+  "latest_fy": 2026,
+  "provenance": {
+    "agency_FY2024": {
+      "cache_file": "data/raw/subawards/subawards_by_agency__FY2024.json",
+      "dataset_or_table": "search/spending_by_category/awarding_agency (subawards under prime contracts A-D)",
+      "retrieved_at_utc": "2026-12-29T09:31:09Z",
+      "sha256": "65e04195b9de37c79127fd304938c8ee32fdf0b0f841e1daea07c5c56f7c628e",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/",
+      "vintage": "FY2024"
+    },
+    "agency_FY2025": {
+      "cache_file": "data/raw/subawards/subawards_by_agency__FY2025.json",
+      "dataset_or_table": "search/spending_by_category/awarding_agency (subawards under prime contracts A-D)",
+      "retrieved_at_utc": "2026-12-29T09:31:17Z",
+      "sha256": "a2d2fb5b06d2ad66a69013a956a671d58ffc963c3c04f7380586a94f79d1a2a2",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/",
+      "vintage": "FY2025"
+    },
+    "agency_FY2026": {
+      "cache_file": "data/raw/subawards/subawards_by_agency__FY2026.json",
+      "dataset_or_table": "search/spending_by_category/awarding_agency (subawards under prime contracts A-D)",
+      "retrieved_at_utc": "2026-12-29T09:31:31Z",
+      "sha256": "852b42e552c52a32c761daf08b545b801ad8a11dd6911e506452a29dc424ce68",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/",
+      "vintage": "FY2026"
+    },
+    "by_fy": {
+      "cache_file": "data/raw/subawards/subawards_over_time__govwide.json",
+      "dataset_or_table": "search/spending_over_time (subawards under prime contracts A-D)",
+      "retrieved_at_utc": "2026-12-29T09:31:06Z",
+      "sha256": "080821507a03b216e14d08da5a4815ee43d08acac5bde9e62f72702867a89acf",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    "state_FY2024": {
+      "cache_file": "data/raw/subawards/subawards_by_state__FY2024.json",
+      "dataset_or_table": "search/spending_by_geography (subrecipient location, state; subawards under prime contracts A-D)",
+      "retrieved_at_utc": "2026-12-29T09:31:12Z",
+      "sha256": "36e004d22619379c5f19e7729f753dad742f355be1bc7d6c32e6eb6dec449274",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "vintage": "FY2024"
+    },
+    "state_FY2025": {
+      "cache_file": "data/raw/subawards/subawards_by_state__FY2025.json",
+      "dataset_or_table": "search/spending_by_geography (subrecipient location, state; subawards under prime contracts A-D)",
+      "retrieved_at_utc": "2026-12-29T09:31:27Z",
+      "sha256": "89f2a0c242d4a4238b0287b96c47f8bf48402ce5d7cc6dd80b0c7aa032297bcd",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "vintage": "FY2025"
+    },
+    "state_FY2026": {
+      "cache_file": "data/raw/subawards/subawards_by_state__FY2026.json",
+      "dataset_or_table": "search/spending_by_geography (subrecipient location, state; subawards under prime contracts A-D)",
+      "retrieved_at_utc": "2026-12-29T09:31:37Z",
+      "sha256": "4c5248c4674a1593c4d43e3e45548731f5e1080a39f752e81285107e90ece2da",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "vintage": "FY2026"
+    }
+  }
+}
