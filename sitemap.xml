@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://anatracker.org/about/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/about/"/>
+  </url>
+  <url>
     <loc>https://anatracker.org/claims.html</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/claims.html"/>
@@ -15,6 +22,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/compare/"/>
   </url>
   <url>
+    <loc>https://anatracker.org/es/about/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/about/"/>
+  </url>
+  <url>
     <loc>https://anatracker.org/es/claims.html</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/claims.html"/>
@@ -27,6 +41,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/compare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/compare/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/es/fba/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/fba/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/fba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/fba/"/>
   </url>
   <url>
     <loc>https://anatracker.org/es/feedback/</loc>
@@ -596,6 +617,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/support/"/>
   </url>
   <url>
+    <loc>https://anatracker.org/es/verify/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/verify/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/verify/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/verify/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/fba/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/fba/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/fba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/fba/"/>
+  </url>
+  <url>
     <loc>https://anatracker.org/feedback/</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/feedback/"/>
@@ -1154,5 +1189,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/support/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/support/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/support/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/verify/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/verify/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/verify/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/verify/"/>
   </url>
 </urlset>
