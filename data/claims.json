@@ -1,5 +1,5 @@
 {
-  "citation": "American Native Assistance ANA Corporation (2026). ANA Disparity Tracker, version 0.2.5. Built by Global Based Electronics LLC (GBE). Aggregate public statistics from USAspending.gov and the U.S. Census Bureau. Free public service.",
+  "citation": "American Native Assistance ANA Corporation (2026). ANA Disparity Tracker, version 0.2.6. Built by Global Based Electronics LLC (GBE). Aggregate public statistics from USAspending.gov and the U.S. Census Bureau. Free public service.",
   "claims": [
     {
       "claim_id": "C-BLACK-SHARE-TOTAL-FY2024",
@@ -5066,6 +5066,215 @@
       "status": "MEASURED",
       "unit": "USD",
       "value": 95434650965.33
+    },
+    {
+      "claim_id": "E-FBA-PROXY-SHARE-OF-USBORN-BLACK-SELFEMP",
+      "formula": "sum(MARSUPWT | Black alone, self-employed, self and both parents U.S.-born) / sum(MARSUPWT | Black alone, self-employed, U.S.-born)",
+      "inputs": {
+        "n_unweighted_self_employed": 2770,
+        "neff_us_born": 1564.9,
+        "years": [
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "notes": "ESTIMATE, aggregate proxy only. No federal dataset records lineage; nobody is classified. Proxy = Black alone, U.S.-born, both parents U.S.-born, among self-employed workers (CPS ASEC). Third-generation-or-later Black Americans include some families with immigrant grandparents, so the proxy is approximate.",
+      "period": "CPS ASEC 2022-2026",
+      "plain_language": "Estimate: among U.S.-born Black self-employed workers in the Census CPS ASEC survey, about 91.3% (range 89.6% to 95.1%) have both parents born in the U.S.",
+      "sensitivity": {
+        "basis": "90% interval (z=1.645) from the Kish effective sample size with standard errors multiplied by a design factor of 1.5 (an assumption: the Census API does not provide replicate weights), widened to cover every single-year estimate and both self-employment definitions (all self-employed; incorporated only)",
+        "high": 95.0575,
+        "low": 89.5708
+      },
+      "sources": [
+        {
+          "cache_file": "data/raw/census/cps_asec_2022_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2022 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:56Z",
+          "sha256": "c193e75fb8985eaf7a8844283b5643267cf069168fa491437a8c788e1896a684",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2022/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2022"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2023_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2023 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:56Z",
+          "sha256": "94613ac4355bdc9ef4e31df9795454853a42ff0b0f7191c06c78fb6469c64a51",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2023/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2023"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2024_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2024 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:56Z",
+          "sha256": "938d41e1fc81c70d67ae84d3f317d9aaf6628a5e2d7d45d2c9c98de5f2594da8",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2024/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2024"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2025_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2025 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:57Z",
+          "sha256": "d2eab00e058068b06d427a40265c565b12328e3b49110e94ff01475b073800d8",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2025/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2025"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2026_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2026 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:57Z",
+          "sha256": "39a09ae3d6c7ee0f2070019f38c367ebb60fdfbead9a2137bbae54e980428c65",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2026/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2026"
+        }
+      ],
+      "statement": "ESTIMATE: share of U.S.-born Black-alone self-employed workers whose parents were both born in the U.S. (CPS ASEC 2022-2026, pooled, weighted)",
+      "status": "ESTIMATED",
+      "unit": "percent",
+      "value": 91.3263
+    },
+    {
+      "claim_id": "E-FBA-SHARE-OF-BLACK-OWNERS",
+      "formula": "abs_us_born_share_of_black_owners x cps_fba_share_of_us_born",
+      "inputs": {
+        "abs_us_born_share_of_black_owners": 0.702965,
+        "cps_fba_share_of_us_born": 0.913263
+      },
+      "notes": "ESTIMATE, aggregate proxy only. No federal dataset records lineage; nobody is classified. Proxy = Black alone, U.S.-born, both parents U.S.-born, among self-employed workers (CPS ASEC). Third-generation-or-later Black Americans include some families with immigrant grandparents, so the proxy is approximate.",
+      "period": "ABS 2024 / CPS ASEC 2022-2026",
+      "plain_language": "Estimate: about 64.2% of Black employer-business owners (range 63.0% to 66.8%) fit the FBA proxy. It combines the Census ABS U.S.-born share with Census CPS ASEC parental birthplace data.",
+      "sensitivity": {
+        "basis": "CPS range applied to the ABS U.S.-born share (70.3% is the upper bound)",
+        "high": 66.8221,
+        "low": 62.9651
+      },
+      "sources": [
+        {
+          "cache_file": "data/raw/census/cps_asec_2022_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2022 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:56Z",
+          "sha256": "c193e75fb8985eaf7a8844283b5643267cf069168fa491437a8c788e1896a684",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2022/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2022"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2023_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2023 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:56Z",
+          "sha256": "94613ac4355bdc9ef4e31df9795454853a42ff0b0f7191c06c78fb6469c64a51",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2023/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2023"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2024_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2024 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:56Z",
+          "sha256": "938d41e1fc81c70d67ae84d3f317d9aaf6628a5e2d7d45d2c9c98de5f2594da8",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2024/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2024"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2025_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2025 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:57Z",
+          "sha256": "d2eab00e058068b06d427a40265c565b12328e3b49110e94ff01475b073800d8",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2025/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2025"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2026_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2026 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:57Z",
+          "sha256": "39a09ae3d6c7ee0f2070019f38c367ebb60fdfbead9a2137bbae54e980428c65",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2026/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2026"
+        }
+      ],
+      "statement": "ESTIMATE: FBA proxy share of Black employer-business owners = ABS U.S.-born share x CPS both-parents-U.S.-born share (CPS ASEC 2022-2026)",
+      "status": "ESTIMATED",
+      "unit": "percent",
+      "value": 64.1992
+    },
+    {
+      "claim_id": "E-FBA-CONTRACT-SHARE-FY2026",
+      "formula": "est_us_born_black_pct_of_contract_dollars x cps_fba_share_of_us_born",
+      "inputs": {
+        "black_pct_of_total_MEASURED": 1.097948,
+        "cps_fba_share_of_us_born": 0.913263,
+        "est_us_born_black_pct_of_contract_dollars": 0.771819
+      },
+      "notes": "ESTIMATE, aggregate proxy only. No federal dataset records lineage; nobody is classified. Proxy = Black alone, U.S.-born, both parents U.S.-born, among self-employed workers (CPS ASEC). Third-generation-or-later Black Americans include some families with immigrant grandparents, so the proxy is approximate. Assumes contract dollars split in proportion to owner counts, which is not measured.",
+      "period": "FY2026",
+      "plain_language": "Estimate, not a measurement: in FY2026, firms owned by Foundational Black Americans (FBA, approximated as U.S.-born Black people whose parents were both born in the U.S.) are estimated to have received about 0.70% of federal prime contract dollars, within a range of 0.68% to 0.75%. No federal record says which owners are FBA; this is an aggregate proxy and nobody is classified.",
+      "sensitivity": {
+        "basis": "low = U.S.-born 90% low x CPS range low; high = U.S.-born 90% high x CPS range high, capped at the U.S.-born upper bound",
+        "high": 0.7474,
+        "low": 0.6784
+      },
+      "sources": [
+        {
+          "cache_file": "data/raw/census/cps_asec_2022_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2022 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:56Z",
+          "sha256": "c193e75fb8985eaf7a8844283b5643267cf069168fa491437a8c788e1896a684",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2022/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2022"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2023_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2023 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:56Z",
+          "sha256": "94613ac4355bdc9ef4e31df9795454853a42ff0b0f7191c06c78fb6469c64a51",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2023/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2023"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2024_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2024 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:56Z",
+          "sha256": "938d41e1fc81c70d67ae84d3f317d9aaf6628a5e2d7d45d2c9c98de5f2594da8",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2024/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2024"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2025_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2025 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:57Z",
+          "sha256": "d2eab00e058068b06d427a40265c565b12328e3b49110e94ff01475b073800d8",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2025/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2025"
+        },
+        {
+          "cache_file": "data/raw/census/cps_asec_2026_black_alone_api.json",
+          "dataset_or_table": "CPS ASEC 2026 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+          "retrieved_at_utc": "2026-12-30T06:56:57Z",
+          "sha256": "39a09ae3d6c7ee0f2070019f38c367ebb60fdfbead9a2137bbae54e980428c65",
+          "source_agency": "U.S. Census Bureau",
+          "url": "https://api.census.gov/data/2026/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+          "vintage": "CPS ASEC 2026"
+        }
+      ],
+      "statement": "ESTIMATE: FBA proxy owners' share of federal prime contract dollars, FY2026 (range; assumption-based)",
+      "status": "ESTIMATED",
+      "unit": "percent",
+      "value": 0.7049
     }
   ],
   "publisher": {
