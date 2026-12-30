@@ -1,0 +1,272 @@
+{
+  "note": "Third-party and SBA published figures are CONTEXT cross-checks. They are not inputs to any tracker claim. Our figures are MEASURED from USAspending prime contracts (award types A-D), government-wide, by fiscal year of action date, net of deobligations.",
+  "pending": [],
+  "rows": [
+    {
+      "difference_pp": 0.04,
+      "explanation": "Black American-owned dollars are close (within about 1%). The gap is mostly the denominator: GovSpend's FY2022 total ($706.67B) is larger than our prime-contract total (award types A-D, $680.12B). Adding IDV award types raises our total by roughly $14B, still short of theirs; grants carry no Black American-owned flag. GovSpend does not state its award-type or deobligation rules on the page, so their denominator could not be reproduced exactly.",
+      "fiscal_year": 2022,
+      "our_black_pct": 1.57,
+      "our_black_usd_b": 10.65,
+      "our_total_usd_b": 680.12,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/govspend_black_fy25.html",
+        "publisher": "GovSpend",
+        "retrieved_at_utc": "2026-12-29T22:03:35Z",
+        "sha256": "ced883f3f5814856df58d2b374229884ecd911477f7ac39d6951a7de80bd3d2b",
+        "title": "The State of Black American-Owned Businesses in FY25 (GovSpend blog, Feb 26, 2026)",
+        "url": "https://govspend.com/blog/the-state-of-black-american-owned-businesses-in-fy25/"
+      },
+      "reproduced_under_their_definition": "No: numerator close, denominator not reproduced from the public USAspending aggregate API.",
+      "source": "GovSpend",
+      "status": "CONTEXT",
+      "their_black_pct": 1.53,
+      "their_black_usd_b": 10.79,
+      "their_total_usd_b": 706.67
+    },
+    {
+      "difference_pp": 0.04,
+      "explanation": "Black American-owned dollars are close (within about 1%). The gap is mostly the denominator: GovSpend's FY2023 total ($777.01B) is larger than our prime-contract total (award types A-D, $746.28B). Adding IDV award types raises our total by roughly $14B, still short of theirs; grants carry no Black American-owned flag. GovSpend does not state its award-type or deobligation rules on the page, so their denominator could not be reproduced exactly.",
+      "fiscal_year": 2023,
+      "our_black_pct": 1.49,
+      "our_black_usd_b": 11.14,
+      "our_total_usd_b": 746.28,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/govspend_black_fy25.html",
+        "publisher": "GovSpend",
+        "retrieved_at_utc": "2026-12-29T22:03:35Z",
+        "sha256": "ced883f3f5814856df58d2b374229884ecd911477f7ac39d6951a7de80bd3d2b",
+        "title": "The State of Black American-Owned Businesses in FY25 (GovSpend blog, Feb 26, 2026)",
+        "url": "https://govspend.com/blog/the-state-of-black-american-owned-businesses-in-fy25/"
+      },
+      "reproduced_under_their_definition": "No: numerator close, denominator not reproduced from the public USAspending aggregate API.",
+      "source": "GovSpend",
+      "status": "CONTEXT",
+      "their_black_pct": 1.45,
+      "their_black_usd_b": 11.25,
+      "their_total_usd_b": 777.01
+    },
+    {
+      "difference_pp": 0.06,
+      "explanation": "Black American-owned dollars are close (within about 1%). The gap is mostly the denominator: GovSpend's FY2024 total ($775.84B) is larger than our prime-contract total (award types A-D, $740.53B). Adding IDV award types raises our total by roughly $14B, still short of theirs; grants carry no Black American-owned flag. GovSpend does not state its award-type or deobligation rules on the page, so their denominator could not be reproduced exactly.",
+      "fiscal_year": 2024,
+      "our_black_pct": 1.47,
+      "our_black_usd_b": 10.87,
+      "our_total_usd_b": 740.53,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/govspend_black_fy25.html",
+        "publisher": "GovSpend",
+        "retrieved_at_utc": "2026-12-29T22:03:35Z",
+        "sha256": "ced883f3f5814856df58d2b374229884ecd911477f7ac39d6951a7de80bd3d2b",
+        "title": "The State of Black American-Owned Businesses in FY25 (GovSpend blog, Feb 26, 2026)",
+        "url": "https://govspend.com/blog/the-state-of-black-american-owned-businesses-in-fy25/"
+      },
+      "reproduced_under_their_definition": "No: numerator close, denominator not reproduced from the public USAspending aggregate API.",
+      "source": "GovSpend",
+      "status": "CONTEXT",
+      "their_black_pct": 1.41,
+      "their_black_usd_b": 10.96,
+      "their_total_usd_b": 775.84
+    },
+    {
+      "difference_pp": 0.08,
+      "explanation": "Black American-owned dollars are close (within about 1%). The gap is mostly the denominator: GovSpend's FY2025 total ($834.43B) is larger than our prime-contract total (award types A-D, $778.97B). Adding IDV award types raises our total by roughly $14B, still short of theirs; grants carry no Black American-owned flag. GovSpend does not state its award-type or deobligation rules on the page, so their denominator could not be reproduced exactly.",
+      "fiscal_year": 2025,
+      "our_black_pct": 1.31,
+      "our_black_usd_b": 10.2,
+      "our_total_usd_b": 778.97,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/govspend_black_fy25.html",
+        "publisher": "GovSpend",
+        "retrieved_at_utc": "2026-12-29T22:03:35Z",
+        "sha256": "ced883f3f5814856df58d2b374229884ecd911477f7ac39d6951a7de80bd3d2b",
+        "title": "The State of Black American-Owned Businesses in FY25 (GovSpend blog, Feb 26, 2026)",
+        "url": "https://govspend.com/blog/the-state-of-black-american-owned-businesses-in-fy25/"
+      },
+      "reproduced_under_their_definition": "No: numerator close, denominator not reproduced from the public USAspending aggregate API.",
+      "source": "GovSpend",
+      "status": "CONTEXT",
+      "their_black_pct": 1.23,
+      "their_black_usd_b": 10.23,
+      "their_total_usd_b": 834.43
+    },
+    {
+      "difference_pp": -0.07,
+      "explanation": "SBA reports dollars and percent of prime contracts awarded, rounded, with Dept. of Energy M&O data not included; its implied base for FY2024 is about $638B, the small-business goaling base, versus our all-prime-contract total of $741B. SBA's demographic dollars are also lower than ours, consistent with goaling exclusions and small-business scope. The public aggregate API cannot restrict to the goaling base or intersect the Black American-owned and small-business flags (recipient-type filters combine as OR), so the SBA figure is not reproduced here.",
+      "fiscal_year": 2024,
+      "our_black_pct": 1.47,
+      "our_black_usd_b": 10.87,
+      "our_total_usd_b": 740.53,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/sba_fy24_demographic_release.html",
+        "publisher": "U.S. Small Business Administration",
+        "retrieved_at_utc": "2026-12-29T22:03:36Z",
+        "sha256": "f11c08605648a0eab8fc7b1f7cc0db3db064acc9bfcddd086ef4f942b1fc1d21",
+        "title": "SBA release, Jan 10, 2025: FY24 prime contracting, disaggregated by ownership demographic",
+        "url": "https://www.sba.gov/article/2025/01/10/biden-harris-administration-awards-record-breaking-183b-federal-contracts-small-businesses-marking"
+      },
+      "reproduced_under_their_definition": "No: SBA goaling base and exclusions are not reproducible from the aggregate endpoint used here.",
+      "source": "SBA (FY24 release, ownership demographic table)",
+      "status": "CONTEXT",
+      "their_black_pct": 1.54,
+      "their_black_usd_b": 9.83,
+      "their_total_usd_b": 638.3
+    },
+    {
+      "difference_pp": -0.12,
+      "explanation": "SBA reports dollars and percent of prime contracts awarded, rounded, with Dept. of Energy M&O data not included; its implied base for FY2023 is about $632B, the small-business goaling base, versus our all-prime-contract total of $746B. SBA's demographic dollars are also lower than ours, consistent with goaling exclusions and small-business scope. The public aggregate API cannot restrict to the goaling base or intersect the Black American-owned and small-business flags (recipient-type filters combine as OR), so the SBA figure is not reproduced here.",
+      "fiscal_year": 2023,
+      "our_black_pct": 1.49,
+      "our_black_usd_b": 11.14,
+      "our_total_usd_b": 746.28,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/sba_fy24_demographic_release.html",
+        "publisher": "U.S. Small Business Administration",
+        "retrieved_at_utc": "2026-12-29T22:03:36Z",
+        "sha256": "f11c08605648a0eab8fc7b1f7cc0db3db064acc9bfcddd086ef4f942b1fc1d21",
+        "title": "SBA release, Jan 10, 2025: FY24 prime contracting, disaggregated by ownership demographic",
+        "url": "https://www.sba.gov/article/2025/01/10/biden-harris-administration-awards-record-breaking-183b-federal-contracts-small-businesses-marking"
+      },
+      "reproduced_under_their_definition": "No: SBA goaling base and exclusions are not reproducible from the aggregate endpoint used here.",
+      "source": "SBA (FY24 release, ownership demographic table)",
+      "status": "CONTEXT",
+      "their_black_pct": 1.61,
+      "their_black_usd_b": 10.17,
+      "their_total_usd_b": 631.7
+    },
+    {
+      "difference_pp": 0.02,
+      "explanation": "SBA reports dollars and percent of prime contracts awarded, rounded, with Dept. of Energy M&O data not included; its implied base for FY2022 is about $615B, the small-business goaling base, versus our all-prime-contract total of $680B. SBA's demographic dollars are also lower than ours, consistent with goaling exclusions and small-business scope. The public aggregate API cannot restrict to the goaling base or intersect the Black American-owned and small-business flags (recipient-type filters combine as OR), so the SBA figure is not reproduced here.",
+      "fiscal_year": 2022,
+      "our_black_pct": 1.57,
+      "our_black_usd_b": 10.65,
+      "our_total_usd_b": 680.12,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/sba_fy24_demographic_release.html",
+        "publisher": "U.S. Small Business Administration",
+        "retrieved_at_utc": "2026-12-29T22:03:36Z",
+        "sha256": "f11c08605648a0eab8fc7b1f7cc0db3db064acc9bfcddd086ef4f942b1fc1d21",
+        "title": "SBA release, Jan 10, 2025: FY24 prime contracting, disaggregated by ownership demographic",
+        "url": "https://www.sba.gov/article/2025/01/10/biden-harris-administration-awards-record-breaking-183b-federal-contracts-small-businesses-marking"
+      },
+      "reproduced_under_their_definition": "No: SBA goaling base and exclusions are not reproducible from the aggregate endpoint used here.",
+      "source": "SBA (FY24 release, ownership demographic table)",
+      "status": "CONTEXT",
+      "their_black_pct": 1.55,
+      "their_black_usd_b": 9.54,
+      "their_total_usd_b": 615.5
+    },
+    {
+      "difference_pp": -0.03,
+      "explanation": "SBA reports dollars and percent of prime contracts awarded, rounded, with Dept. of Energy M&O data not included; its implied base for FY2021 is about $566B, the small-business goaling base, versus our all-prime-contract total of $632B. SBA's demographic dollars are also lower than ours, consistent with goaling exclusions and small-business scope. The public aggregate API cannot restrict to the goaling base or intersect the Black American-owned and small-business flags (recipient-type filters combine as OR), so the SBA figure is not reproduced here.",
+      "fiscal_year": 2021,
+      "our_black_pct": 1.57,
+      "our_black_usd_b": 9.92,
+      "our_total_usd_b": 632.42,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/sba_fy24_demographic_release.html",
+        "publisher": "U.S. Small Business Administration",
+        "retrieved_at_utc": "2026-12-29T22:03:36Z",
+        "sha256": "f11c08605648a0eab8fc7b1f7cc0db3db064acc9bfcddd086ef4f942b1fc1d21",
+        "title": "SBA release, Jan 10, 2025: FY24 prime contracting, disaggregated by ownership demographic",
+        "url": "https://www.sba.gov/article/2025/01/10/biden-harris-administration-awards-record-breaking-183b-federal-contracts-small-businesses-marking"
+      },
+      "reproduced_under_their_definition": "No: SBA goaling base and exclusions are not reproducible from the aggregate endpoint used here.",
+      "source": "SBA (FY24 release, ownership demographic table)",
+      "status": "CONTEXT",
+      "their_black_pct": 1.6,
+      "their_black_usd_b": 9.05,
+      "their_total_usd_b": 565.6
+    },
+    {
+      "difference_pp": -0.06,
+      "explanation": "SBA reports dollars and percent of prime contracts awarded, rounded, with Dept. of Energy M&O data not included; its implied base for FY2020 is about $561B, the small-business goaling base, versus our all-prime-contract total of $656B. SBA's demographic dollars are also lower than ours, consistent with goaling exclusions and small-business scope. The public aggregate API cannot restrict to the goaling base or intersect the Black American-owned and small-business flags (recipient-type filters combine as OR), so the SBA figure is not reproduced here.",
+      "fiscal_year": 2020,
+      "our_black_pct": 1.61,
+      "our_black_usd_b": 10.54,
+      "our_total_usd_b": 656.27,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/sba_fy24_demographic_release.html",
+        "publisher": "U.S. Small Business Administration",
+        "retrieved_at_utc": "2026-12-29T22:03:36Z",
+        "sha256": "f11c08605648a0eab8fc7b1f7cc0db3db064acc9bfcddd086ef4f942b1fc1d21",
+        "title": "SBA release, Jan 10, 2025: FY24 prime contracting, disaggregated by ownership demographic",
+        "url": "https://www.sba.gov/article/2025/01/10/biden-harris-administration-awards-record-breaking-183b-federal-contracts-small-businesses-marking"
+      },
+      "reproduced_under_their_definition": "No: SBA goaling base and exclusions are not reproducible from the aggregate endpoint used here.",
+      "source": "SBA (FY24 release, ownership demographic table)",
+      "status": "CONTEXT",
+      "their_black_pct": 1.67,
+      "their_black_usd_b": 9.37,
+      "their_total_usd_b": 561.1
+    },
+    {
+      "difference_pp": -0.03,
+      "explanation": "Brookings cites SBA data for 2024: roughly 1.5% of a $637 billion contracting budget went to small Black-owned businesses. That matches the SBA FY24 release (Black American $9.83B, 1.54%). It is an SBA goaling-base figure for small Black-owned firms, not an independent measurement, and differs from our all-prime-contract share for the same reasons as the SBA row.",
+      "fiscal_year": 2024,
+      "our_black_pct": 1.47,
+      "our_black_usd_b": 10.87,
+      "our_total_usd_b": 740.53,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/brookings_black_businesses.html",
+        "publisher": "Brookings Institution",
+        "retrieved_at_utc": "2026-12-29T22:03:36Z",
+        "sha256": "186619993f44245188f79fbfed0c150bc53fc66b4f6d129845165ee4f069b923",
+        "title": "Reaping the unrealized gains of Black businesses (Brookings)",
+        "url": "https://www.brookings.edu/articles/reaping-the-unrealized-gains-of-black-businesses/"
+      },
+      "reproduced_under_their_definition": "Indirect: consistent with the SBA FY24 release; not reproduced independently.",
+      "source": "Brookings (citing SBA)",
+      "status": "CONTEXT",
+      "their_black_pct": 1.5,
+      "their_black_usd_b": null,
+      "their_total_usd_b": 637.0
+    },
+    {
+      "difference_pp": null,
+      "explanation": "The SupplierDiversity.com federal spending data page (latest fiscal year FY2026) reports agency spending with 8(a), WOSB, SDVOSB, HUBZone and SDB firms, read from USAspending. It does not publish a Black American-owned figure, so there is no Black-owned number to reconcile. Consistency check: its USDA small-business amount is $7.78B; our USDA small-business obligations for FY2026 are $7.78B. ",
+      "fiscal_year": 2026,
+      "our_black_pct": 1.1,
+      "our_black_usd_b": 9.95,
+      "our_total_usd_b": 905.89,
+      "our_usda_small_business_usd_b": 7.78,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/supplierdiversity_data.html",
+        "publisher": "SupplierDiversity.com (BaileyFinch LLC)",
+        "retrieved_at_utc": "2026-12-29T22:03:36Z",
+        "sha256": "27e8534bb4a629ca0b598e81e5f3dcf5ce1893ca1dd2db754dc6356503680c62",
+        "title": "Federal Contract Spending With Diverse Suppliers by Agency, FY2026 (SupplierDiversity.com)",
+        "url": "https://www.supplierdiversity.com/data/"
+      },
+      "reproduced_under_their_definition": "Not applicable to Black-owned share. USDA small-business amount agrees.",
+      "source": "SupplierDiversity.com",
+      "status": "CONTEXT",
+      "their_black_pct": null,
+      "their_black_usd_b": null,
+      "their_total_usd_b": null,
+      "their_usda_small_business_usd_b": 7.78
+    },
+    {
+      "difference_pp": null,
+      "explanation": "The former SBA scorecard document URL (https://www.sba.gov/document/support-small-business-procurement-scorecard) now returns HTTP 404. The current official SBA page is the Small business procurement scorecard overview, which links to the interactive scorecards (scorecard summary: https://www.sba.gov/certifications/scorecard-summary/, fiscal years 2021-2025). Scorecards grade agencies on small business, small disadvantaged business, women-owned, service-disabled veteran-owned, and HUBZone goals. They do not report a Black American-owned share, so there is no Black-owned figure to reconcile. CONTEXT only; not an input to any tracker claim.",
+      "fiscal_year": 2025,
+      "our_black_pct": null,
+      "our_black_usd_b": null,
+      "our_total_usd_b": null,
+      "provenance": {
+        "cache_file": "data/raw/crosscheck/sba_scorecard_overview.html",
+        "publisher": "U.S. Small Business Administration",
+        "retrieved_at_utc": "2026-12-29T22:03:36Z",
+        "sha256": "4bff82b0fedcbe8fd63e91dddbb819fe7f8a09c82853f4f69ac5ced247805f7a",
+        "title": "Small business procurement scorecard overview (SBA)",
+        "url": "https://www.sba.gov/document/support-small-business-procurement-scorecard-overview/"
+      },
+      "reproduced_under_their_definition": "Not applicable: the scorecard does not publish a Black American-owned share.",
+      "source": "SBA small business procurement scorecard",
+      "status": "CONTEXT",
+      "their_black_pct": null,
+      "their_black_usd_b": null,
+      "their_total_usd_b": null
+    }
+  ]
+}
