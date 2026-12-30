@@ -1,0 +1,179 @@
+table,variable,label,level,estimate,margin_of_error_90pct,share_of_table_total_pct,universe,vintage,status
+B05006,B05006_001E,Total,0,50234841,162666,100,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_002E,Europe,1,4861535,55103,9.6776,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_003E,Europe > Northern Europe,2,913864,18215,1.8192,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_004E,Europe > Northern Europe > Denmark,3,25182,3083,0.0501,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_005E,Europe > Northern Europe > Ireland,3,116641,7555,0.2322,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_006E,Europe > Northern Europe > Norway,3,19842,2424,0.0395,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_007E,Europe > Northern Europe > Sweden,3,45280,4069,0.0901,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_008E,Europe > Northern Europe > United Kingdom (inc. Crown Dependencies),3,682714,16505,1.359,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_009E,"Europe > Northern Europe > United Kingdom (inc. Crown Dependencies) > United Kingdom, excluding England and Scotland",4,330823,11285,0.6586,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_010E,Europe > Northern Europe > United Kingdom (inc. Crown Dependencies) > England,4,298535,10517,0.5943,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_011E,Europe > Northern Europe > United Kingdom (inc. Crown Dependencies) > Scotland,4,53356,4417,0.1062,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_012E,Europe > Northern Europe > Other Northern Europe,3,24205,3475,0.0482,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_013E,Europe > Western Europe,2,890617,18515,1.7729,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_014E,Europe > Western Europe > Austria,3,37622,3127,0.0749,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_015E,Europe > Western Europe > Belgium,3,38468,4018,0.0766,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_016E,Europe > Western Europe > France,3,179804,9686,0.3579,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_017E,Europe > Western Europe > Germany,3,519159,13461,1.0335,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_018E,Europe > Western Europe > Netherlands,3,74774,4495,0.1488,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_019E,Europe > Western Europe > Switzerland,3,38004,4272,0.0757,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_020E,Europe > Western Europe > Other Western Europe,3,2786,964,0.0055,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_021E,Europe > Southern Europe,2,693689,19163,1.3809,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_022E,Europe > Southern Europe > Greece,3,117468,6760,0.2338,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_023E,Europe > Southern Europe > Italy,3,284510,10458,0.5664,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_024E,Europe > Southern Europe > Portugal,3,150049,8659,0.2987,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_025E,Europe > Southern Europe > Portugal > Azores Islands,4,22167,2535,0.0441,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_026E,Europe > Southern Europe > Spain,3,136202,10954,0.2711,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_027E,Europe > Southern Europe > Other Southern Europe,3,5460,1358,0.0109,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_028E,Europe > Eastern Europe,2,2348723,39543,4.6755,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_029E,Europe > Eastern Europe > Albania,3,117128,10175,0.2332,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_030E,Europe > Eastern Europe > Belarus,3,72513,6496,0.1443,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_031E,Europe > Eastern Europe > Bosnia and Herzegovina,3,108665,8657,0.2163,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_032E,Europe > Eastern Europe > Bulgaria,3,70116,6140,0.1396,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_033E,Europe > Eastern Europe > Croatia,3,40180,3981,0.08,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_034E,Europe > Eastern Europe > Czechoslovakia (includes Czech Republic and Slovakia),3,67865,5707,0.1351,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_035E,Europe > Eastern Europe > Hungary,3,59578,4796,0.1186,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_036E,Europe > Eastern Europe > Latvia,3,20381,2636,0.0406,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_037E,Europe > Eastern Europe > Lithuania,3,36300,4854,0.0723,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_038E,Europe > Eastern Europe > Moldova,3,55810,6686,0.1111,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_039E,Europe > Eastern Europe > North Macedonia (Macedonia),3,31740,5724,0.0632,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_040E,Europe > Eastern Europe > Poland,3,390226,14035,0.7768,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_041E,Europe > Eastern Europe > Romania,3,156722,10043,0.312,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_042E,Europe > Eastern Europe > Russia,3,424059,15313,0.8442,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_043E,Europe > Eastern Europe > Serbia,3,35585,3852,0.0708,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_044E,Europe > Eastern Europe > Ukraine,3,510016,22720,1.0153,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_045E,Europe > Eastern Europe > Other Eastern Europe,3,151839,8735,0.3023,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_046E,"Europe > Europe, n.e.c.",2,14642,3153,0.0291,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_047E,Asia,1,15471414,68123,30.7982,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_048E,Asia > Eastern Asia,2,4473722,47739,8.9056,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_049E,Asia > Eastern Asia > China,3,3023085,37321,6.0179,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_050E,"Asia > Eastern Asia > China > China, excluding Hong Kong and Taiwan",4,2380223,33365,4.7382,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_051E,Asia > Eastern Asia > China > Hong Kong,4,242493,9352,0.4827,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_052E,Asia > Eastern Asia > China > Taiwan,4,400369,12551,0.797,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_053E,Asia > Eastern Asia > Japan,3,342968,12644,0.6827,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_054E,Asia > Eastern Asia > Korea,3,1087657,24372,2.1651,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_055E,Asia > Eastern Asia > Other Eastern Asia,3,20012,3374,0.0398,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_056E,Asia > South Central Asia,2,5075329,62003,10.1032,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_057E,Asia > South Central Asia > Afghanistan,3,233938,17888,0.4657,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_058E,Asia > South Central Asia > Bangladesh,3,353701,14795,0.7041,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_059E,Asia > South Central Asia > Bhutan,3,50080,7563,0.0997,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_060E,Asia > South Central Asia > India,3,3162885,49783,6.2962,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_061E,Asia > South Central Asia > Iran,3,420227,16192,0.8365,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_062E,Asia > South Central Asia > Kazakhstan,3,47270,6855,0.0941,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_063E,Asia > South Central Asia > Nepal,3,208406,12646,0.4149,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_064E,Asia > South Central Asia > Pakistan,3,418535,19116,0.8332,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_065E,Asia > South Central Asia > Sri Lanka,3,58331,5722,0.1161,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_066E,Asia > South Central Asia > Uzbekistan,3,81552,9091,0.1623,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_067E,Asia > South Central Asia > Other South Central Asia,3,40404,5698,0.0804,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_068E,Asia > South Eastern Asia,2,4520778,40266,8.9993,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_069E,Asia > South Eastern Asia > Burma (Myanmar),3,157626,10002,0.3138,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_070E,Asia > South Eastern Asia > Cambodia,3,145915,8765,0.2905,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_071E,Asia > South Eastern Asia > Indonesia,3,107266,7908,0.2135,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_072E,Asia > South Eastern Asia > Laos,3,163820,8517,0.3261,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_073E,Asia > South Eastern Asia > Malaysia,3,84684,6370,0.1686,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_074E,Asia > South Eastern Asia > Philippines,3,2157523,33540,4.2949,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_075E,Asia > South Eastern Asia > Singapore,3,39527,3956,0.0787,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_076E,Asia > South Eastern Asia > Thailand,3,268180,10105,0.5339,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_077E,Asia > South Eastern Asia > Vietnam,3,1395775,28270,2.7785,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_078E,Asia > South Eastern Asia > Other South Eastern Asia,3,462,290,0.0009,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_079E,Asia > Western Asia,2,1332277,34643,2.6521,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_080E,Asia > Western Asia > Armenia,3,113871,9815,0.2267,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_081E,Asia > Western Asia > Azerbaijan,3,33476,5090,0.0666,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_082E,Asia > Western Asia > Georgia,3,35886,4921,0.0714,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_083E,Asia > Western Asia > Iraq,3,224492,17802,0.4469,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_084E,Asia > Western Asia > Israel,3,153622,9469,0.3058,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_085E,Asia > Western Asia > Jordan,3,91008,7265,0.1812,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_086E,Asia > Western Asia > Kuwait,3,36120,3554,0.0719,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_087E,Asia > Western Asia > Lebanon,3,138062,9177,0.2748,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_088E,Asia > Western Asia > Saudi Arabia,3,59727,7412,0.1189,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_089E,Asia > Western Asia > Syria,3,121907,11893,0.2427,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_090E,Asia > Western Asia > Turkey,3,184010,12961,0.3663,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_091E,Asia > Western Asia > United Arab Emirates,3,33913,3601,0.0675,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_092E,Asia > Western Asia > Yemen,3,79819,10007,0.1589,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_093E,Asia > Western Asia > Other Western Asia,3,26364,3135,0.0525,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_094E,"Asia > Asia, n.e.c.",2,69308,8400,0.138,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_095E,Africa,1,2968817,50968,5.9099,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_096E,Africa > Eastern Africa,2,859918,31860,1.7118,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_097E,Africa > Eastern Africa > Eritrea,3,45170,7416,0.0899,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_098E,Africa > Eastern Africa > Ethiopia,3,304073,18341,0.6053,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_099E,Africa > Eastern Africa > Kenya,3,181766,12929,0.3618,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_100E,Africa > Eastern Africa > Somalia,3,98079,9741,0.1952,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_101E,Africa > Eastern Africa > Tanzania,3,45689,6645,0.091,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_102E,Africa > Eastern Africa > Uganda,3,43611,6122,0.0868,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_103E,Africa > Eastern Africa > Zimbabwe,3,35156,5296,0.07,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_104E,Africa > Eastern Africa > Other Eastern Africa,3,106374,13135,0.2118,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_105E,Africa > Middle Africa,2,236919,17488,0.4716,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_106E,Africa > Middle Africa > Cameroon,3,98249,11402,0.1956,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_107E,Africa > Middle Africa > Congo,3,53143,9087,0.1058,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_108E,Africa > Middle Africa > Democratic Republic of Congo (Zaire),3,61093,8133,0.1216,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_109E,Africa > Middle Africa > Other Middle Africa,3,24434,4393,0.0486,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_110E,Africa > Northern Africa,2,453064,19656,0.9019,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_111E,Africa > Northern Africa > Algeria,3,36031,4977,0.0717,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_112E,Africa > Northern Africa > Egypt,3,225321,14146,0.4485,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_113E,Africa > Northern Africa > Morocco,3,97640,9250,0.1944,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_114E,Africa > Northern Africa > Sudan,3,62305,8371,0.124,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_115E,Africa > Northern Africa > Other Northern Africa,3,31767,5463,0.0632,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_116E,Africa > Southern Africa,2,162737,10428,0.324,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_117E,Africa > Southern Africa > South Africa,3,156094,9945,0.3107,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_118E,Africa > Southern Africa > Other Southern Africa,3,6643,2028,0.0132,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_119E,Africa > Western Africa,2,1146928,35971,2.2831,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_120E,Africa > Western Africa > Cabo Verde,3,47699,7326,0.095,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_121E,Africa > Western Africa > Ghana,3,222781,13085,0.4435,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_122E,Africa > Western Africa > Ivory Coast,3,33355,6176,0.0664,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_123E,Africa > Western Africa > Liberia,3,83875,8161,0.167,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_124E,Africa > Western Africa > Nigeria,3,532602,26797,1.0602,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_125E,Africa > Western Africa > Senegal,3,42478,6448,0.0846,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_126E,Africa > Western Africa > Sierra Leone,3,47627,6924,0.0948,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_127E,Africa > Western Africa > Togo,3,37507,6748,0.0747,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_128E,Africa > Western Africa > Other Western Africa,3,99004,11271,0.1971,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_129E,"Africa > Africa, n.e.c.",2,109251,12099,0.2175,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_130E,Oceania,1,303835,13393,0.6048,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_131E,Oceania > Australia and New Zealand Subregion,2,142945,7346,0.2846,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_132E,Oceania > Australia and New Zealand Subregion > Australia,3,112037,7058,0.223,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_133E,Oceania > Australia and New Zealand Subregion > Other Australian and New Zealand Subregion,3,30908,2779,0.0615,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_134E,Oceania > Fiji,2,43872,4561,0.0873,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_135E,Oceania > Marshall Islands,2,20654,3530,0.0411,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_136E,Oceania > Micronesia,2,37336,6193,0.0743,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_137E,"Oceania > Oceania, n.e.c.",2,59028,6238,0.1175,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_138E,Americas,1,26629240,122763,53.0095,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_139E,Americas > Latin America,2,25798758,124090,51.3563,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_140E,Americas > Latin America > Caribbean,3,5253901,67390,10.4587,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_141E,Americas > Latin America > Caribbean > Bahamas,4,41246,5836,0.0821,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_142E,Americas > Latin America > Caribbean > Barbados,4,48573,5492,0.0967,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_143E,Americas > Latin America > Caribbean > Cuba,4,1688798,38400,3.3618,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_144E,Americas > Latin America > Caribbean > Dominica,4,28766,4848,0.0573,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_145E,Americas > Latin America > Caribbean > Dominican Republic,4,1299961,31233,2.5878,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_146E,Americas > Latin America > Caribbean > Grenada,4,29471,4814,0.0587,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_147E,Americas > Latin America > Caribbean > Haiti,4,858650,31968,1.7093,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_148E,Americas > Latin America > Caribbean > Jamaica,4,888406,27278,1.7685,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_149E,Americas > Latin America > Caribbean > St. Lucia,4,29688,5437,0.0591,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_150E,Americas > Latin America > Caribbean > St. Vincent and the Grenadines,4,20871,3954,0.0415,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_151E,Americas > Latin America > Caribbean > Trinidad and Tobago,4,228549,12861,0.455,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_152E,Americas > Latin America > Caribbean > West Indies,4,19878,3482,0.0396,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_153E,Americas > Latin America > Caribbean > Other Caribbean,4,71044,6705,0.1414,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_154E,Americas > Latin America > Central America,3,15711024,103282,31.2752,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_155E,Americas > Latin America > Central America > Belize,4,46299,5112,0.0922,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_156E,Americas > Latin America > Central America > Costa Rica,4,107652,8295,0.2143,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_157E,Americas > Latin America > Central America > El Salvador,4,1539716,35166,3.065,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_158E,Americas > Latin America > Central America > Guatemala,4,1365684,41387,2.7186,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_159E,Americas > Latin America > Central America > Honduras,4,993829,30864,1.9784,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_160E,Americas > Latin America > Central America > Mexico,4,11143711,77843,22.1832,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_161E,Americas > Latin America > Central America > Nicaragua,4,392764,20553,0.7819,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_162E,Americas > Latin America > Central America > Panama,4,107163,7141,0.2133,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_163E,Americas > Latin America > Central America > Other Central America,4,14206,4200,0.0283,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_164E,Americas > Latin America > South America,3,4833833,60682,9.6225,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_165E,Americas > Latin America > South America > Argentina,4,210909,10712,0.4198,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_166E,Americas > Latin America > South America > Bolivia,4,90698,8199,0.1805,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_167E,Americas > Latin America > South America > Brazil,4,725419,26280,1.4441,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_168E,Americas > Latin America > South America > Chile,4,137579,10963,0.2739,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_169E,Americas > Latin America > South America > Colombia,4,1153648,30166,2.2965,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_170E,Americas > Latin America > South America > Ecuador,4,621915,23794,1.238,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_171E,Americas > Latin America > South America > Guyana,4,273423,13880,0.5443,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_172E,Americas > Latin America > South America > Peru,4,535912,21665,1.0668,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_173E,Americas > Latin America > South America > Uruguay,4,55742,6469,0.111,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_174E,Americas > Latin America > South America > Venezuela,4,987647,36850,1.9661,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_175E,Americas > Latin America > South America > Other South America,4,40941,5379,0.0815,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_176E,Americas > Northern America,2,830482,19750,1.6532,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_177E,Americas > Northern America > Canada,3,823843,19482,1.64,Foreign-born population,ACS 2024 1-year,MEASURED
+B05006,B05006_178E,Americas > Northern America > Other Northern America,3,6639,1715,0.0132,Foreign-born population,ACS 2024 1-year,MEASURED
