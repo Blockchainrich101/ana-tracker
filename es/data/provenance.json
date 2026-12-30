@@ -1,0 +1,2970 @@
+{
+  "records": [
+    {
+      "api_version": null,
+      "bytes": 19928817,
+      "cache_file": "data/raw/bea/FlatFiles.zip",
+      "dataset_or_table": "NIPA flat files; series A191RD Gross domestic product, implicit price deflator (quarterly)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:37Z",
+      "sha256": "b15b6292f7d438d8b9e9414c4dced63afb0302b359000d956adf4599390ea3a7",
+      "source_agency": "U.S. Bureau of Economic Analysis",
+      "url": "https://apps.bea.gov/national/Release/TXT/FlatFiles.zip",
+      "vintage": "BEA NIPA current release"
+    },
+    {
+      "api_version": null,
+      "bytes": 8496338,
+      "cache_file": "data/raw/census/abs_firms_cbsa_2024_api.json",
+      "dataset_or_table": "ABS 2024 Company Summary (abscs), firms by owner race, CBSA",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T09:00:57Z",
+      "sha256": "3616b57874b3c1a068543277241dad81e3ca1e76c71ea00ed922d5272f1dd17b",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/abscs?get=GEO_ID%2CNAME%2CNAICS2022%2CSEX%2CETH_GROUP%2CRACE_GROUP%2CVET_GROUP%2CFIRMPDEMP%2CFIRMPDEMP_S%2CRCPPDEMP&for=metropolitan+statistical+area%2Fmicropolitan+statistical+area%3A%2A&NAICS2022=00&key=REDACTED",
+      "vintage": "ABS 2024"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 873146,
+      "cache_file": "data/raw/census/abs_firms_state_2024_api.json",
+      "dataset_or_table": "ABS 2024 abscs company summary (states, all sectors)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:32Z",
+      "sha256": "8dbe06a3d66c91f6e920b568f969c4f5449ce8e9eabdcfd52a4464264705524e",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/abscs?get=GEO_ID%2CNAICS2022%2CSEX%2CETH_GROUP%2CRACE_GROUP%2CVET_GROUP%2CFIRMPDEMP%2CFIRMPDEMP_S%2CRCPPDEMP&for=state%3A%2A&NAICS2022=00&key=REDACTED",
+      "vintage": "ABS 2024 (reference year 2023)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 4658856,
+      "cache_file": "data/raw/census/abs_firms_us_2017_api.json",
+      "dataset_or_table": "ABS 2017 abscs (table AB1700CSA01)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:13:18Z",
+      "sha256": "a3b9a8b3e5a02159bcb81710c64a31b8dbf924d84d0fa614e1513f612f90ed15",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2017/abscs?get=GEO_ID%2CNAICS2017%2CSEX%2CETH_GROUP%2CETH_GROUP_LABEL%2CRACE_GROUP%2CRACE_GROUP_LABEL%2CVET_GROUP%2CFIRMPDEMP%2CFIRMPDEMP_S%2CRCPPDEMP%2CRCPPDEMP_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2017 (reference year 2016)"
+    },
+    {
+      "access_route": "www2.census.gov bulk file",
+      "api_version": null,
+      "bytes": 23803736,
+      "cache_file": "data/raw/census/abs_firms_us_2017_bulk.zip",
+      "dataset_or_table": "ABS 2017 abscs bulk file",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T07:40:59Z",
+      "sha256": "5bdf57e2f289ac086c4235e5f92060f4f16dd8b3eea5a14c3ac44bcefe054993",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/abs/data/2017/AB1700CSA01.zip",
+      "vintage": "ABS 2017 (reference year 2016)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 430104,
+      "cache_file": "data/raw/census/abs_firms_us_2018_api.json",
+      "dataset_or_table": "ABS 2018 abscs (table AB1800CSA01)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:13:30Z",
+      "sha256": "b09ffc56bf547b777454b09b8d2121e15250f310a5c3ed9a20d4e560ef95ee10",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2018/abscs?get=GEO_ID%2CNAICS2017%2CSEX%2CETH_GROUP%2CETH_GROUP_LABEL%2CRACE_GROUP%2CRACE_GROUP_LABEL%2CVET_GROUP%2CFIRMPDEMP%2CFIRMPDEMP_S%2CRCPPDEMP%2CRCPPDEMP_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2018 (reference year 2017)"
+    },
+    {
+      "access_route": "www2.census.gov bulk file",
+      "api_version": null,
+      "bytes": 2967343,
+      "cache_file": "data/raw/census/abs_firms_us_2018_bulk.zip",
+      "dataset_or_table": "ABS 2018 abscs bulk file",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T07:43:03Z",
+      "sha256": "7a5bfe160eb7788d48f9aa5cb894e25cc36e3ee3e4102f31324511640c726472",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/abs/data/2018/AB1800CSA01.zip",
+      "vintage": "ABS 2018 (reference year 2017)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 1153865,
+      "cache_file": "data/raw/census/abs_firms_us_2019_api.json",
+      "dataset_or_table": "ABS 2019 abscs (table AB1900CSA01)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:13:50Z",
+      "sha256": "3af93aaa9a7fb51fb6b6117021826cca30628b8a3c2fc57e03ac18f19d40b244",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2019/abscs?get=GEO_ID%2CNAICS2017%2CSEX%2CETH_GROUP%2CETH_GROUP_LABEL%2CRACE_GROUP%2CRACE_GROUP_LABEL%2CVET_GROUP%2CFIRMPDEMP%2CFIRMPDEMP_S%2CRCPPDEMP%2CRCPPDEMP_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2019 (reference year 2018)"
+    },
+    {
+      "access_route": "www2.census.gov bulk file",
+      "api_version": null,
+      "bytes": 3909451,
+      "cache_file": "data/raw/census/abs_firms_us_2019_bulk.zip",
+      "dataset_or_table": "ABS 2019 abscs bulk file",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T07:43:09Z",
+      "sha256": "c9689d75eb35ffbf1842c3df5c5f99beff97505a539d18c3dce536669bc8a5b1",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/abs/data/2019/AB1900CSA01.zip",
+      "vintage": "ABS 2019 (reference year 2018)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 3307345,
+      "cache_file": "data/raw/census/abs_firms_us_2020_api.json",
+      "dataset_or_table": "ABS 2020 abscs (table AB2000CSA01)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:14:39Z",
+      "sha256": "b1a8145b4bc08347cc26614f1ac85bd20aec562cd2f505d401a85741fdf02e74",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2020/abscs?get=GEO_ID%2CNAICS2017%2CSEX%2CETH_GROUP%2CETH_GROUP_LABEL%2CRACE_GROUP%2CRACE_GROUP_LABEL%2CVET_GROUP%2CFIRMPDEMP%2CFIRMPDEMP_S%2CRCPPDEMP%2CRCPPDEMP_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2020 (reference year 2019)"
+    },
+    {
+      "access_route": "www2.census.gov bulk file",
+      "api_version": null,
+      "bytes": 6749600,
+      "cache_file": "data/raw/census/abs_firms_us_2020_bulk.zip",
+      "dataset_or_table": "ABS 2020 abscs bulk file",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T07:43:20Z",
+      "sha256": "9dd73dd22d1b3544c15d2029a575d87203ce7e108eae6176ac714d1034854eb8",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/abs/data/2020/AB2000CSA01.zip",
+      "vintage": "ABS 2020 (reference year 2019)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 3371746,
+      "cache_file": "data/raw/census/abs_firms_us_2021_api.json",
+      "dataset_or_table": "ABS 2021 abscs (table AB2100CSA01)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:15:36Z",
+      "sha256": "2524d462eab6808967186e074d8ec84b0cce4a83a59075dc0fa5226253caf05e",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2021/abscs?get=GEO_ID%2CNAICS2017%2CSEX%2CETH_GROUP%2CETH_GROUP_LABEL%2CRACE_GROUP%2CRACE_GROUP_LABEL%2CVET_GROUP%2CFIRMPDEMP%2CFIRMPDEMP_S%2CRCPPDEMP%2CRCPPDEMP_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2021 (reference year 2020)"
+    },
+    {
+      "access_route": "www2.census.gov bulk file",
+      "api_version": null,
+      "bytes": 7033678,
+      "cache_file": "data/raw/census/abs_firms_us_2021_bulk.zip",
+      "dataset_or_table": "ABS 2021 abscs bulk file",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T07:43:33Z",
+      "sha256": "04d611497eb7d5a2364bfed4ff5774ce179692dfedb6bcfe0582409bfca02336",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/abs/data/2021/AB2100CSA01.zip",
+      "vintage": "ABS 2021 (reference year 2020)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 8964817,
+      "cache_file": "data/raw/census/abs_firms_us_2022_api.json",
+      "dataset_or_table": "ABS 2022 abscs (table AB2200CSA01)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:17:40Z",
+      "sha256": "a7efe69bfdd0caf26bce14e4138bcc80a4ed5464fe58b876757c4b96f3b69e9e",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2022/abscs?get=GEO_ID%2CNAICS2022%2CSEX%2CETH_GROUP%2CETH_GROUP_LABEL%2CRACE_GROUP%2CRACE_GROUP_LABEL%2CVET_GROUP%2CFIRMPDEMP%2CFIRMPDEMP_S%2CRCPPDEMP%2CRCPPDEMP_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2022 (reference year 2021)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 3641406,
+      "cache_file": "data/raw/census/abs_firms_us_2023_api.json",
+      "dataset_or_table": "ABS 2023 abscs (table AB2300CSA01)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:18:54Z",
+      "sha256": "3ce6b68d62ecd2dce045c5ae1e6964acf25182b4e6606e45383262d8a6ccf6b5",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2023/abscs?get=GEO_ID%2CNAICS2022%2CSEX%2CETH_GROUP%2CETH_GROUP_LABEL%2CRACE_GROUP%2CRACE_GROUP_LABEL%2CVET_GROUP%2CFIRMPDEMP%2CFIRMPDEMP_S%2CRCPPDEMP%2CRCPPDEMP_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2023 (reference year 2022)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 6883524,
+      "cache_file": "data/raw/census/abs_firms_us_2024_api.json",
+      "dataset_or_table": "ABS 2024 abscs (table AB2400CSA01)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:25Z",
+      "sha256": "a6de958aef0534b895bca1fbd2a3b89da83aee128b573d93347b140f033e46ee",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/abscs?get=GEO_ID%2CNAICS2022%2CSEX%2CETH_GROUP%2CETH_GROUP_LABEL%2CRACE_GROUP%2CRACE_GROUP_LABEL%2CVET_GROUP%2CFIRMPDEMP%2CFIRMPDEMP_S%2CRCPPDEMP%2CRCPPDEMP_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2024 (reference year 2023)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 14449519,
+      "cache_file": "data/raw/census/abs_owners_state_2024_api.json",
+      "dataset_or_table": "ABS 2024 abscbo (states)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:30Z",
+      "sha256": "9f36faadfa7f7a4e78069c2e38d93935c296f6d07987f7f046dc03dffab0717d",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/abscbo?get=GEO_ID%2CNAICS2022%2COWNER_SEX%2COWNER_ETH%2COWNER_RACE%2COWNER_RACE_LABEL%2COWNER_VET%2CQDESC%2COWNCHAR%2COWNCHAR_LABEL%2COWNPDEMP%2COWNPDEMP_S%2COWNPDEMP_PCT%2COWNPDEMP_PCT_S&for=state%3A%2A&key=REDACTED",
+      "vintage": "ABS 2024 (reference year 2023)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 20811530,
+      "cache_file": "data/raw/census/abs_owners_us_2017_api.json",
+      "dataset_or_table": "ABS 2017 abscbo (table AB1700CSCBO)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:13:15Z",
+      "sha256": "ddecdaa5cd0c135fbffe4cddbae3b632afa36f70db7492da34f5b249a2c30e52",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2017/abscbo?get=GEO_ID%2CNAICS2017%2COWNER_SEX%2COWNER_ETH%2COWNER_RACE%2COWNER_RACE_LABEL%2COWNER_VET%2CQDESC%2COWNCHAR%2COWNCHAR_LABEL%2COWNPDEMP%2COWNPDEMP_S%2COWNPDEMP_PCT%2COWNPDEMP_PCT_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2017 (reference year 2016)"
+    },
+    {
+      "access_route": "www2.census.gov bulk file",
+      "api_version": null,
+      "bytes": 38480674,
+      "cache_file": "data/raw/census/abs_owners_us_2017_bulk.zip",
+      "dataset_or_table": "ABS 2017 abscbo bulk file",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T07:40:52Z",
+      "sha256": "87bc3bc05aac170c8140ce86829e8d3aa023430713e58eb0756e7c08c0a13d2d",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/abs/data/2017/AB1700CSCBO.zip",
+      "vintage": "ABS 2017 (reference year 2016)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 14865772,
+      "cache_file": "data/raw/census/abs_owners_us_2018_api.json",
+      "dataset_or_table": "ABS 2018 abscbo (table AB1800CSCBO)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:13:29Z",
+      "sha256": "4666ce2301d9cc3fc64146147de2355e3fd8232d75246a394f64b2c7444df456",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2018/abscbo?get=GEO_ID%2CNAICS2017%2COWNER_SEX%2COWNER_ETH%2COWNER_RACE%2COWNER_RACE_LABEL%2COWNER_VET%2CQDESC%2COWNCHAR%2COWNCHAR_LABEL%2COWNPDEMP%2COWNPDEMP_S%2COWNPDEMP_PCT%2COWNPDEMP_PCT_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2018 (reference year 2017)"
+    },
+    {
+      "access_route": "www2.census.gov bulk file",
+      "api_version": null,
+      "bytes": 2014924,
+      "cache_file": "data/raw/census/abs_owners_us_2018_bulk.zip",
+      "dataset_or_table": "ABS 2018 abscbo bulk file",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T07:43:02Z",
+      "sha256": "c8016577561fcbecd02f05e894bbdfc4ae6f0828bed372c3a757031385e925ea",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/abs/data/2018/AB1800CSCBO.zip",
+      "vintage": "ABS 2018 (reference year 2017)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 60659554,
+      "cache_file": "data/raw/census/abs_owners_us_2019_api.json",
+      "dataset_or_table": "ABS 2019 abscbo (table AB1900CSCBO)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:13:48Z",
+      "sha256": "8071e8ff5945b3dfd54cbecc50f0c1b622fcacf84daae49a1d7798a6ab5cd0b3",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2019/abscbo?get=GEO_ID%2CNAICS2017%2COWNER_SEX%2COWNER_ETH%2COWNER_RACE%2COWNER_RACE_LABEL%2COWNER_VET%2CQDESC%2COWNCHAR%2COWNCHAR_LABEL%2COWNPDEMP%2COWNPDEMP_S%2COWNPDEMP_PCT%2COWNPDEMP_PCT_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2019 (reference year 2018)"
+    },
+    {
+      "access_route": "www2.census.gov bulk file",
+      "api_version": null,
+      "bytes": 6039510,
+      "cache_file": "data/raw/census/abs_owners_us_2019_bulk.zip",
+      "dataset_or_table": "ABS 2019 abscbo bulk file",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T07:43:06Z",
+      "sha256": "e0cad057c403a50d014d1dd4faa88579ac7c3a0fbf2e17587b693310e6b4fe8a",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/abs/data/2019/AB1900CSCBO.zip",
+      "vintage": "ABS 2019 (reference year 2018)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 185863988,
+      "cache_file": "data/raw/census/abs_owners_us_2020_api.json",
+      "dataset_or_table": "ABS 2020 abscbo (table AB2000CSCBO)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:14:38Z",
+      "sha256": "cf15fd095ff0219f80600a170ab7d7765234fe704dafc9eb3f7c4a37d5f57d6d",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2020/abscbo?get=GEO_ID%2CNAICS2017%2COWNER_SEX%2COWNER_ETH%2COWNER_RACE%2COWNER_RACE_LABEL%2COWNER_VET%2CQDESC%2COWNCHAR%2COWNCHAR_LABEL%2COWNPDEMP%2COWNPDEMP_S%2COWNPDEMP_PCT%2COWNPDEMP_PCT_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2020 (reference year 2019)"
+    },
+    {
+      "access_route": "www2.census.gov bulk file",
+      "api_version": null,
+      "bytes": 17292713,
+      "cache_file": "data/raw/census/abs_owners_us_2020_bulk.zip",
+      "dataset_or_table": "ABS 2020 abscbo bulk file",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T07:43:18Z",
+      "sha256": "3ad7471cce0d694bcfd30c8a4ff7aa66b5be948ff001de5453a15ab4905c0190",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/abs/data/2020/AB2000CSCBO.zip",
+      "vintage": "ABS 2020 (reference year 2019)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 215786437,
+      "cache_file": "data/raw/census/abs_owners_us_2021_api.json",
+      "dataset_or_table": "ABS 2021 abscbo (table AB2100CSCBO)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:15:33Z",
+      "sha256": "05ab2636b359a6da43b75cb70bc16efba0e4bcf7c176243d037d5cb0557edf32",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2021/abscbo?get=GEO_ID%2CNAICS2017%2COWNER_SEX%2COWNER_ETH%2COWNER_RACE%2COWNER_RACE_LABEL%2COWNER_VET%2CQDESC%2COWNCHAR%2COWNCHAR_LABEL%2COWNPDEMP%2COWNPDEMP_S%2COWNPDEMP_PCT%2COWNPDEMP_PCT_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2021 (reference year 2020)"
+    },
+    {
+      "access_route": "www2.census.gov bulk file",
+      "api_version": null,
+      "bytes": 21034961,
+      "cache_file": "data/raw/census/abs_owners_us_2021_bulk.zip",
+      "dataset_or_table": "ABS 2021 abscbo bulk file",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T07:43:29Z",
+      "sha256": "a95140e088077e9c7a4171f7432701e219c863c68dfff733b3211ae08ebd2edd",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/abs/data/2021/AB2100CSCBO.zip",
+      "vintage": "ABS 2021 (reference year 2020)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 242968852,
+      "cache_file": "data/raw/census/abs_owners_us_2022_api.json",
+      "dataset_or_table": "ABS 2022 abscbo (table AB2200CSCBO)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:17:35Z",
+      "sha256": "3378df912bccbe674cf1ea2e664ba1243d9e8d52584fa774d61c5e406073377c",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2022/abscbo?get=GEO_ID%2CNAICS2022%2COWNER_SEX%2COWNER_ETH%2COWNER_RACE%2COWNER_RACE_LABEL%2COWNER_VET%2CQDESC%2COWNCHAR%2COWNCHAR_LABEL%2COWNPDEMP%2COWNPDEMP_S%2COWNPDEMP_PCT%2COWNPDEMP_PCT_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2022 (reference year 2021)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 212898918,
+      "cache_file": "data/raw/census/abs_owners_us_2023_api.json",
+      "dataset_or_table": "ABS 2023 abscbo (table AB2300CSCBO)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:18:51Z",
+      "sha256": "3d6bb5f71a15c8330b057872e3602f9ce6509348a5400cd6378aebb8e56566d0",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2023/abscbo?get=GEO_ID%2CNAICS2022%2COWNER_SEX%2COWNER_ETH%2COWNER_RACE%2COWNER_RACE_LABEL%2COWNER_VET%2CQDESC%2COWNCHAR%2COWNCHAR_LABEL%2COWNPDEMP%2COWNPDEMP_S%2COWNPDEMP_PCT%2COWNPDEMP_PCT_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2023 (reference year 2022)"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 173974929,
+      "cache_file": "data/raw/census/abs_owners_us_2024_api.json",
+      "dataset_or_table": "ABS 2024 abscbo (table AB2400CSCBO)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:23Z",
+      "sha256": "bb1aea2378213a6f44bfdcda82cba4df2c99fb9b01d4c4a5fad61738053e71b9",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/abscbo?get=GEO_ID%2CNAICS2022%2COWNER_SEX%2COWNER_ETH%2COWNER_RACE%2COWNER_RACE_LABEL%2COWNER_VET%2CQDESC%2COWNCHAR%2COWNCHAR_LABEL%2COWNPDEMP%2COWNPDEMP_S%2COWNPDEMP_PCT%2COWNPDEMP_PCT_S&for=us%3A%2A&key=REDACTED",
+      "vintage": "ABS 2024 (reference year 2023)"
+    },
+    {
+      "api_version": null,
+      "bytes": 357592,
+      "cache_file": "data/raw/census/acs1_2024_B04006_group.json",
+      "dataset_or_table": "ACS 2024 1-year group B04006 variable labels",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T09:01:03Z",
+      "sha256": "4fee87b45788eadd0acc6278e1ea0cb9662e7c61377a550210fa9daeb8949a14",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/acs/acs1/groups/B04006.json",
+      "vintage": "ACS 2024 1-year"
+    },
+    {
+      "api_version": null,
+      "bytes": 508098,
+      "cache_file": "data/raw/census/acs1_2024_B05006_group.json",
+      "dataset_or_table": "ACS 2024 1-year group B05006 variable labels",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T09:01:03Z",
+      "sha256": "7c2892a0a26e5512fad7936effeb4d049dd345fcbcc41ad585272853a72dedb5",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/acs/acs1/groups/B05006.json",
+      "vintage": "ACS 2024 1-year"
+    },
+    {
+      "api_version": null,
+      "bytes": 9315,
+      "cache_file": "data/raw/census/acs1_b04006_us_2024_api.json",
+      "dataset_or_table": "ACS 2024 1-year B04006 People Reporting Ancestry",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T09:01:10Z",
+      "sha256": "ba2fea754f7c772bda34ab62ccd1aaf8e0739639500e6ab6a8fdbcd1791533d4",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/acs/acs1?get=group%28B04006%29&for=us%3A%2A&key=REDACTED",
+      "vintage": "ACS 2024 1-year"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 214,
+      "cache_file": "data/raw/census/acs1_b05003b_us_2017_api.json",
+      "dataset_or_table": "ACS 1-year B05003B Sex by Age by Nativity and Citizenship Status (Black or African American Alone)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:33Z",
+      "sha256": "a42716465cc9a99a1c7e12c325108aab1eec3dc0a941a48bdf76a4854308101b",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2017/acs/acs1?get=NAME%2CB05003B_001E%2CB05003B_005E%2CB05003B_010E%2CB05003B_016E%2CB05003B_021E%2CB05003B_008E%2CB05003B_019E&for=us%3A%2A&key=REDACTED",
+      "vintage": "ACS 1-year 2017"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 214,
+      "cache_file": "data/raw/census/acs1_b05003b_us_2018_api.json",
+      "dataset_or_table": "ACS 1-year B05003B Sex by Age by Nativity and Citizenship Status (Black or African American Alone)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:34Z",
+      "sha256": "0d47e4e2c831b88e8e5c0dfdce2deb4ab22f84e2086fba24b90d3970d72b3985",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2018/acs/acs1?get=NAME%2CB05003B_001E%2CB05003B_005E%2CB05003B_010E%2CB05003B_016E%2CB05003B_021E%2CB05003B_008E%2CB05003B_019E&for=us%3A%2A&key=REDACTED",
+      "vintage": "ACS 1-year 2018"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 214,
+      "cache_file": "data/raw/census/acs1_b05003b_us_2019_api.json",
+      "dataset_or_table": "ACS 1-year B05003B Sex by Age by Nativity and Citizenship Status (Black or African American Alone)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:34Z",
+      "sha256": "207dfa8c95c5910f73629176d935db3f7ebcbfb25baf6daf1760bc1f0d4e2638",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2019/acs/acs1?get=NAME%2CB05003B_001E%2CB05003B_005E%2CB05003B_010E%2CB05003B_016E%2CB05003B_021E%2CB05003B_008E%2CB05003B_019E&for=us%3A%2A&key=REDACTED",
+      "vintage": "ACS 1-year 2019"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 214,
+      "cache_file": "data/raw/census/acs1_b05003b_us_2021_api.json",
+      "dataset_or_table": "ACS 1-year B05003B Sex by Age by Nativity and Citizenship Status (Black or African American Alone)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:35Z",
+      "sha256": "b255b20b7ad84e981bb20b9e69f24c19da10b5279c8d853b4aee602c5bba3735",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2021/acs/acs1?get=NAME%2CB05003B_001E%2CB05003B_005E%2CB05003B_010E%2CB05003B_016E%2CB05003B_021E%2CB05003B_008E%2CB05003B_019E&for=us%3A%2A&key=REDACTED",
+      "vintage": "ACS 1-year 2021"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 214,
+      "cache_file": "data/raw/census/acs1_b05003b_us_2022_api.json",
+      "dataset_or_table": "ACS 1-year B05003B Sex by Age by Nativity and Citizenship Status (Black or African American Alone)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:35Z",
+      "sha256": "b56f3f8b8be643deadc2a778e08146d1744e1ce7badf4b890ddaffda5e98cd51",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2022/acs/acs1?get=NAME%2CB05003B_001E%2CB05003B_005E%2CB05003B_010E%2CB05003B_016E%2CB05003B_021E%2CB05003B_008E%2CB05003B_019E&for=us%3A%2A&key=REDACTED",
+      "vintage": "ACS 1-year 2022"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 214,
+      "cache_file": "data/raw/census/acs1_b05003b_us_2023_api.json",
+      "dataset_or_table": "ACS 1-year B05003B Sex by Age by Nativity and Citizenship Status (Black or African American Alone)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:36Z",
+      "sha256": "c68ac27b0f073e3f4e0d9fa5e0b082f2fe79c2b3a515139e3cbe03b7ada42f0f",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2023/acs/acs1?get=NAME%2CB05003B_001E%2CB05003B_005E%2CB05003B_010E%2CB05003B_016E%2CB05003B_021E%2CB05003B_008E%2CB05003B_019E&for=us%3A%2A&key=REDACTED",
+      "vintage": "ACS 1-year 2023"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 214,
+      "cache_file": "data/raw/census/acs1_b05003b_us_2024_api.json",
+      "dataset_or_table": "ACS 1-year B05003B Sex by Age by Nativity and Citizenship Status (Black or African American Alone)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:36Z",
+      "sha256": "dfd8e57ece29027cb9879ba28c5dfe99c0a411a269263bc32e814ffaec17de59",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/acs/acs1?get=NAME%2CB05003B_001E%2CB05003B_005E%2CB05003B_010E%2CB05003B_016E%2CB05003B_021E%2CB05003B_008E%2CB05003B_019E&for=us%3A%2A&key=REDACTED",
+      "vintage": "ACS 1-year 2024"
+    },
+    {
+      "api_version": null,
+      "bytes": 15041,
+      "cache_file": "data/raw/census/acs1_b05006_us_2024_api.json",
+      "dataset_or_table": "ACS 2024 1-year B05006 Place of Birth for the Foreign-Born Population",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T09:01:09Z",
+      "sha256": "d3c1786c6f9607fa713281839d8ba111ece5240c846b30e3bb3f6ed21f42116d",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/acs/acs1?get=group%28B05006%29&for=us%3A%2A&key=REDACTED",
+      "vintage": "ACS 2024 1-year"
+    },
+    {
+      "access_route": "api.census.gov",
+      "api_version": null,
+      "bytes": 4904,
+      "cache_file": "data/raw/census/sbo2012_owners_citizenship_birth_us_api.json",
+      "dataset_or_table": "2012 Survey of Business Owners, Characteristics of Business Owners (sbo/cscbo), USBORNCIT",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:20:37Z",
+      "sha256": "a47cb9bee9508fe603a4fdba8b4d6cea1f91da76d23950ec6459b1b578bbbd55",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2012/sbo/cscbo?get=CBOGROUP%2CCBOGROUP_TTL%2CUSBORNCIT%2CUSBORNCIT_TTL%2COWNPDEMP%2COWNPDEMP_S%2COWNPDEMP_PCT&for=us%3A%2A&NAICS2012=00&key=REDACTED",
+      "vintage": "SBO 2012 (reference year 2012)"
+    },
+    {
+      "api_version": null,
+      "bytes": 298580,
+      "cache_file": "data/raw/crosscheck/brookings_black_businesses.html",
+      "dataset_or_table": "Reaping the unrealized gains of Black businesses (Brookings)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T22:03:36Z",
+      "role": "CONTEXT cross-check only",
+      "sha256": "186619993f44245188f79fbfed0c150bc53fc66b4f6d129845165ee4f069b923",
+      "source_agency": "Brookings Institution",
+      "url": "https://www.brookings.edu/articles/reaping-the-unrealized-gains-of-black-businesses/",
+      "vintage": "page as retrieved"
+    },
+    {
+      "api_version": null,
+      "bytes": 258169,
+      "cache_file": "data/raw/crosscheck/govspend_black_fy25.html",
+      "dataset_or_table": "The State of Black American-Owned Businesses in FY25 (GovSpend blog, Feb 26, 2026)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T22:03:35Z",
+      "role": "CONTEXT cross-check only",
+      "sha256": "ced883f3f5814856df58d2b374229884ecd911477f7ac39d6951a7de80bd3d2b",
+      "source_agency": "GovSpend",
+      "url": "https://govspend.com/blog/the-state-of-black-american-owned-businesses-in-fy25/",
+      "vintage": "page as retrieved"
+    },
+    {
+      "api_version": null,
+      "bytes": 44255,
+      "cache_file": "data/raw/crosscheck/sba_fy24_demographic_release.html",
+      "dataset_or_table": "SBA release, Jan 10, 2025: FY24 prime contracting, disaggregated by ownership demographic",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T22:03:36Z",
+      "role": "CONTEXT cross-check only",
+      "sha256": "f11c08605648a0eab8fc7b1f7cc0db3db064acc9bfcddd086ef4f942b1fc1d21",
+      "source_agency": "U.S. Small Business Administration",
+      "url": "https://www.sba.gov/article/2025/01/10/biden-harris-administration-awards-record-breaking-183b-federal-contracts-small-businesses-marking",
+      "vintage": "page as retrieved"
+    },
+    {
+      "api_version": null,
+      "bytes": 159094,
+      "cache_file": "data/raw/crosscheck/sba_scorecard_overview.html",
+      "dataset_or_table": "Small business procurement scorecard overview (SBA)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T22:03:36Z",
+      "role": "CONTEXT cross-check only",
+      "sha256": "4bff82b0fedcbe8fd63e91dddbb819fe7f8a09c82853f4f69ac5ced247805f7a",
+      "source_agency": "U.S. Small Business Administration",
+      "url": "https://www.sba.gov/document/support-small-business-procurement-scorecard-overview/",
+      "vintage": "page as retrieved"
+    },
+    {
+      "api_version": null,
+      "bytes": 155862,
+      "cache_file": "data/raw/crosscheck/supplierdiversity_data.html",
+      "dataset_or_table": "Federal Contract Spending With Diverse Suppliers by Agency, FY2026 (SupplierDiversity.com)",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T22:03:36Z",
+      "role": "CONTEXT cross-check only",
+      "sha256": "27e8534bb4a629ca0b598e81e5f3dcf5ce1893ca1dd2db754dc6356503680c62",
+      "source_agency": "SupplierDiversity.com (BaileyFinch LLC)",
+      "url": "https://www.supplierdiversity.com/data/",
+      "vintage": "page as retrieved"
+    },
+    {
+      "api_version": null,
+      "bytes": 7824,
+      "cache_file": "data/raw/subawards/subawards_by_agency__FY2024.json",
+      "dataset_or_table": "search/spending_by_category/awarding_agency (subawards under prime contracts A-D)",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2024-09-30",
+              "start_date": "2023-10-01"
+            }
+          ]
+        },
+        "limit": 100,
+        "page": 1,
+        "spending_level": "subawards"
+      },
+      "retrieved_at_utc": "2026-12-29T09:31:09Z",
+      "sha256": "65e04195b9de37c79127fd304938c8ee32fdf0b0f841e1daea07c5c56f7c628e",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/",
+      "vintage": "FY2024"
+    },
+    {
+      "api_version": null,
+      "bytes": 7767,
+      "cache_file": "data/raw/subawards/subawards_by_agency__FY2025.json",
+      "dataset_or_table": "search/spending_by_category/awarding_agency (subawards under prime contracts A-D)",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2025-09-30",
+              "start_date": "2024-10-01"
+            }
+          ]
+        },
+        "limit": 100,
+        "page": 1,
+        "spending_level": "subawards"
+      },
+      "retrieved_at_utc": "2026-12-29T09:31:17Z",
+      "sha256": "a2d2fb5b06d2ad66a69013a956a671d58ffc963c3c04f7380586a94f79d1a2a2",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/",
+      "vintage": "FY2025"
+    },
+    {
+      "api_version": null,
+      "bytes": 7114,
+      "cache_file": "data/raw/subawards/subawards_by_agency__FY2026.json",
+      "dataset_or_table": "search/spending_by_category/awarding_agency (subawards under prime contracts A-D)",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2025-10-01"
+            }
+          ]
+        },
+        "limit": 100,
+        "page": 1,
+        "spending_level": "subawards"
+      },
+      "retrieved_at_utc": "2026-12-29T09:31:31Z",
+      "sha256": "852b42e552c52a32c761daf08b545b801ad8a11dd6911e506452a29dc424ce68",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/",
+      "vintage": "FY2026"
+    },
+    {
+      "api_version": null,
+      "bytes": 7335,
+      "cache_file": "data/raw/subawards/subawards_by_state__FY2024.json",
+      "dataset_or_table": "search/spending_by_geography (subrecipient location, state; subawards under prime contracts A-D)",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2024-09-30",
+              "start_date": "2023-10-01"
+            }
+          ]
+        },
+        "geo_layer": "state",
+        "scope": "recipient_location",
+        "spending_level": "subawards"
+      },
+      "retrieved_at_utc": "2026-12-29T09:31:12Z",
+      "sha256": "36e004d22619379c5f19e7729f753dad742f355be1bc7d6c32e6eb6dec449274",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "vintage": "FY2024"
+    },
+    {
+      "api_version": null,
+      "bytes": 7319,
+      "cache_file": "data/raw/subawards/subawards_by_state__FY2025.json",
+      "dataset_or_table": "search/spending_by_geography (subrecipient location, state; subawards under prime contracts A-D)",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2025-09-30",
+              "start_date": "2024-10-01"
+            }
+          ]
+        },
+        "geo_layer": "state",
+        "scope": "recipient_location",
+        "spending_level": "subawards"
+      },
+      "retrieved_at_utc": "2026-12-29T09:31:27Z",
+      "sha256": "89f2a0c242d4a4238b0287b96c47f8bf48402ce5d7cc6dd80b0c7aa032297bcd",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "vintage": "FY2025"
+    },
+    {
+      "api_version": null,
+      "bytes": 7315,
+      "cache_file": "data/raw/subawards/subawards_by_state__FY2026.json",
+      "dataset_or_table": "search/spending_by_geography (subrecipient location, state; subawards under prime contracts A-D)",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2025-10-01"
+            }
+          ]
+        },
+        "geo_layer": "state",
+        "scope": "recipient_location",
+        "spending_level": "subawards"
+      },
+      "retrieved_at_utc": "2026-12-29T09:31:37Z",
+      "sha256": "4c5248c4674a1593c4d43e3e45548731f5e1080a39f752e81285107e90ece2da",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "vintage": "FY2026"
+    },
+    {
+      "api_version": null,
+      "bytes": 4581,
+      "cache_file": "data/raw/subawards/subawards_over_time__govwide.json",
+      "dataset_or_table": "search/spending_over_time (subawards under prime contracts A-D)",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year",
+        "spending_level": "subawards"
+      },
+      "retrieved_at_utc": "2026-12-29T09:31:06Z",
+      "sha256": "080821507a03b216e14d08da5a4815ee43d08acac5bde9e62f72702867a89acf",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "bytes": 11668,
+      "cache_file": "data/raw/usaspending/by_agency__FY2025__all_contracts.json",
+      "dataset_or_table": "search/spending_by_category/awarding_agency (prime contracts A-D)",
+      "request_body": {
+        "category": "awarding_agency",
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2025-09-30",
+              "start_date": "2024-10-01"
+            }
+          ]
+        },
+        "limit": 100,
+        "page": 1
+      },
+      "retrieved_at_utc": "2026-12-29T08:20:48Z",
+      "sha256": "b47842d62530b062baa6d5988016ac34cf67a63ca4e7b3ca9b50280f2605be0c",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/",
+      "vintage": "FY2025"
+    },
+    {
+      "api_version": null,
+      "bytes": 11673,
+      "cache_file": "data/raw/usaspending/by_agency__FY2026__all_contracts.json",
+      "dataset_or_table": "search/spending_by_category/awarding_agency (prime contracts A-D)",
+      "request_body": {
+        "category": "awarding_agency",
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2025-10-01"
+            }
+          ]
+        },
+        "limit": 100,
+        "page": 1
+      },
+      "retrieved_at_utc": "2026-12-29T08:21:02Z",
+      "sha256": "c1c198f7e173693f1889ae3a9fdf3400e0c125ab2b574b11b9d1affffc5e0b47",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/",
+      "vintage": "FY2026"
+    },
+    {
+      "api_version": null,
+      "bytes": 7535,
+      "cache_file": "data/raw/usaspending/by_state__govwide__FY2025__all_contracts.json",
+      "dataset_or_table": "search/spending_by_geography (recipient location, state)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2025-09-30",
+              "start_date": "2024-10-01"
+            }
+          ]
+        },
+        "geo_layer": "state",
+        "scope": "recipient_location"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:33Z",
+      "sha256": "e7625b7e82814189b159e17d9678b02be8abe8892366a074314f2712100cc531",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "vintage": "FY2025"
+    },
+    {
+      "api_version": null,
+      "bytes": 6817,
+      "cache_file": "data/raw/usaspending/by_state__govwide__FY2025__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_by_geography (recipient location, state)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2025-09-30",
+              "start_date": "2024-10-01"
+            }
+          ]
+        },
+        "geo_layer": "state",
+        "scope": "recipient_location"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:38Z",
+      "sha256": "538b8e48fbe4b7419a1e3efcc9cd38be865ecf9b3fa7e5441b1548428b560f5c",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "vintage": "FY2025"
+    },
+    {
+      "api_version": null,
+      "bytes": 7539,
+      "cache_file": "data/raw/usaspending/by_state__govwide__FY2026__all_contracts.json",
+      "dataset_or_table": "search/spending_by_geography (recipient location, state)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2025-10-01"
+            }
+          ]
+        },
+        "geo_layer": "state",
+        "scope": "recipient_location"
+      },
+      "retrieved_at_utc": "2026-12-29T08:13:00Z",
+      "sha256": "c9b37373a7da611b654be59715f21bdf8f0681abe6aad1e61fae8f4a83fc4a59",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "vintage": "FY2026"
+    },
+    {
+      "api_version": null,
+      "bytes": 6704,
+      "cache_file": "data/raw/usaspending/by_state__govwide__FY2026__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_by_geography (recipient location, state)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2025-10-01"
+            }
+          ]
+        },
+        "geo_layer": "state",
+        "scope": "recipient_location"
+      },
+      "retrieved_at_utc": "2026-12-29T08:13:09Z",
+      "sha256": "0e513fc903b25c8c9a9311bfc5f374e5fcda733feb11e3fbf3f5a0501367706d",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "vintage": "FY2026"
+    },
+    {
+      "api_version": null,
+      "bytes": 29,
+      "cache_file": "data/raw/usaspending/last_updated.json",
+      "dataset_or_table": "awards/last_updated",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-29T08:43:52Z",
+      "sha256": "7d95921eed606b60b74bd16f2d37f14b2bb499ca09811c978055e422c69e00b7",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/awards/last_updated/",
+      "vintage": "current"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Homeland Security",
+      "awarding_agency_code": "070",
+      "bytes": 7722,
+      "cache_file": "data/raw/usaspending/over_time__DHS__8a_program_participant.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "8a_program_participant",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Homeland Security",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "8a_program_participant"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:24Z",
+      "sha256": "f5e0e19c76550c50167ec465d9497a3faae1c9fbc8662ea44c054514174557d2",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Homeland Security",
+      "awarding_agency_code": "070",
+      "bytes": 7754,
+      "cache_file": "data/raw/usaspending/over_time__DHS__all_contracts.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Homeland Security",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:22Z",
+      "sha256": "d6f478e8a3ee21b380d71b3a85656f77cad77f3e8a7dcaef6b4c6b1354c04e5b",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Homeland Security",
+      "awarding_agency_code": "070",
+      "bytes": 7680,
+      "cache_file": "data/raw/usaspending/over_time__DHS__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Homeland Security",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:23Z",
+      "sha256": "c0c79c814b6c3d7736ccebf034ad0836f79ff60f5f1e46c228bbedf87e4c6720",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Homeland Security",
+      "awarding_agency_code": "070",
+      "bytes": 7718,
+      "cache_file": "data/raw/usaspending/over_time__DHS__minority_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "minority_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Homeland Security",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "minority_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:23Z",
+      "sha256": "c985c8553e6cc164da60c3a754384dd8b5182ce1625ed9c91661886bede454bd",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Homeland Security",
+      "awarding_agency_code": "070",
+      "bytes": 7716,
+      "cache_file": "data/raw/usaspending/over_time__DHS__small_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "small_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Homeland Security",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "small_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:23Z",
+      "sha256": "45b83cf8737a3317ee3a65e7f4a85dff33d8709c401a7dd89b46c16632c794cd",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Defense",
+      "awarding_agency_code": "097",
+      "bytes": 7758,
+      "cache_file": "data/raw/usaspending/over_time__DOD__8a_program_participant.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "8a_program_participant",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Defense",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "8a_program_participant"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:22Z",
+      "sha256": "29434d725f3c8e09fbdf64b4c9f1afdfe5e9c9c74f18b83465c57535a1ba9ea6",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Defense",
+      "awarding_agency_code": "097",
+      "bytes": 7796,
+      "cache_file": "data/raw/usaspending/over_time__DOD__all_contracts.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Defense",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:21Z",
+      "sha256": "129933c31ce3bad48e7ca9a776bb70d57493ccf71b5c21f7f5c8464464429307",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Defense",
+      "awarding_agency_code": "097",
+      "bytes": 7718,
+      "cache_file": "data/raw/usaspending/over_time__DOD__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Defense",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:22Z",
+      "sha256": "34a9cf5ee0e7227392175956f9dc8f367be1dd03a894a6996387ded5a9fe375f",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Defense",
+      "awarding_agency_code": "097",
+      "bytes": 7758,
+      "cache_file": "data/raw/usaspending/over_time__DOD__minority_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "minority_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Defense",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "minority_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:22Z",
+      "sha256": "a7451feba76ca260de43dda12ef7876170e92582d7a253ff6d83ae99e631bd02",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Defense",
+      "awarding_agency_code": "097",
+      "bytes": 7758,
+      "cache_file": "data/raw/usaspending/over_time__DOD__small_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "small_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Defense",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "small_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:22Z",
+      "sha256": "4470a75ad65e68cfe9f64233a8bc726e3d694996c5502141fb50f95273a1dfea",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Energy",
+      "awarding_agency_code": "089",
+      "bytes": 7682,
+      "cache_file": "data/raw/usaspending/over_time__DOE__8a_program_participant.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "8a_program_participant",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Energy",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "8a_program_participant"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:26Z",
+      "sha256": "2d75d043440c4efd6555ba43c7f3cb9374afc4e2cec76c97b8d4b55dd46c6aca",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Energy",
+      "awarding_agency_code": "089",
+      "bytes": 7754,
+      "cache_file": "data/raw/usaspending/over_time__DOE__all_contracts.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Energy",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:25Z",
+      "sha256": "cb12e5a4a3dfcc69b34aca2403812193e7df46249d2e942c820b70902ed7c11d",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Energy",
+      "awarding_agency_code": "089",
+      "bytes": 7668,
+      "cache_file": "data/raw/usaspending/over_time__DOE__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Energy",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:25Z",
+      "sha256": "5917c8a353f98f24cac81119bc6b09d7ae10b32c427a63dec675c8ed87060a18",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Energy",
+      "awarding_agency_code": "089",
+      "bytes": 7716,
+      "cache_file": "data/raw/usaspending/over_time__DOE__minority_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "minority_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Energy",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "minority_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:25Z",
+      "sha256": "1218bd77e4bfe5c63abecc39c17470eac58bb7cf708de28104ee53e2025369eb",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Energy",
+      "awarding_agency_code": "089",
+      "bytes": 7718,
+      "cache_file": "data/raw/usaspending/over_time__DOE__small_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "small_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Energy",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "small_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:25Z",
+      "sha256": "99ae9f76580ba96a288c058afff0faf5ad64756d3b225d95841d30367522731a",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Transportation",
+      "awarding_agency_code": "069",
+      "bytes": 7674,
+      "cache_file": "data/raw/usaspending/over_time__DOT__8a_program_participant.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "8a_program_participant",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Transportation",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "8a_program_participant"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:10Z",
+      "sha256": "05b27f15bc14a7994651abe9cbaa76ea7809ed807fc5ddb2e71c90238bd062c5",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Transportation",
+      "awarding_agency_code": "069",
+      "bytes": 7722,
+      "cache_file": "data/raw/usaspending/over_time__DOT__all_contracts.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Transportation",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:08Z",
+      "sha256": "348ba57979327c4442fc0bc1fcd751861e7adbab035b02d0622287ef7f9a9f66",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Transportation",
+      "awarding_agency_code": "069",
+      "bytes": 7680,
+      "cache_file": "data/raw/usaspending/over_time__DOT__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Transportation",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:09Z",
+      "sha256": "a57605609d219d3a35e775b3d9325693e103c5861eaa04d48a8f1ca6ed078d50",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Transportation",
+      "awarding_agency_code": "069",
+      "bytes": 7710,
+      "cache_file": "data/raw/usaspending/over_time__DOT__minority_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "minority_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Transportation",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "minority_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:09Z",
+      "sha256": "8bba2618ad2ab597f317c60883305b44de005bd4ca839b3a8fa9aa351c137c96",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Transportation",
+      "awarding_agency_code": "069",
+      "bytes": 7714,
+      "cache_file": "data/raw/usaspending/over_time__DOT__small_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "small_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Transportation",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "small_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:08Z",
+      "sha256": "4d2d7e4eb62f2d7b82ab6224ccf796509ce8b1cea913f294c0f511824cfa991e",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Health and Human Services",
+      "awarding_agency_code": "075",
+      "bytes": 7718,
+      "cache_file": "data/raw/usaspending/over_time__HHS__8a_program_participant.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "8a_program_participant",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Health and Human Services",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "8a_program_participant"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:21Z",
+      "sha256": "aa33cf1427d0713aee4f110527cb472dcdd2f07a6f0636dd4da6dacfb4c2e37b",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Health and Human Services",
+      "awarding_agency_code": "075",
+      "bytes": 7754,
+      "cache_file": "data/raw/usaspending/over_time__HHS__all_contracts.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Health and Human Services",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:10Z",
+      "sha256": "c4f70f40b0d18acfd63b5088b04642305677fbf15cbab89dc0a529bb277cc73a",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Health and Human Services",
+      "awarding_agency_code": "075",
+      "bytes": 7682,
+      "cache_file": "data/raw/usaspending/over_time__HHS__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Health and Human Services",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:19Z",
+      "sha256": "3bb4ba817314f4061c9834a94713373d06c52196d6681efb1ce55a10e627bb42",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Health and Human Services",
+      "awarding_agency_code": "075",
+      "bytes": 7718,
+      "cache_file": "data/raw/usaspending/over_time__HHS__minority_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "minority_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Health and Human Services",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "minority_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:21Z",
+      "sha256": "245e707191cd951acb3f0ca2df373c98d22911f448fef5ec79b45ca5d54d6a0b",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Health and Human Services",
+      "awarding_agency_code": "075",
+      "bytes": 7718,
+      "cache_file": "data/raw/usaspending/over_time__HHS__small_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "small_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Health and Human Services",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "small_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:10Z",
+      "sha256": "e44bf02534132877890b2557a0e7c5d2921de559b62ed972e4542e3a4b12d7d2",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Small Business Administration",
+      "awarding_agency_code": "073",
+      "bytes": 7656,
+      "cache_file": "data/raw/usaspending/over_time__SBA__8a_program_participant.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "8a_program_participant",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Small Business Administration",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "8a_program_participant"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:08Z",
+      "sha256": "3d6168d728e2f16cbee2f2447901da2c8a483a73fbbebbbcdb4c0322107d0281",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Small Business Administration",
+      "awarding_agency_code": "073",
+      "bytes": 7680,
+      "cache_file": "data/raw/usaspending/over_time__SBA__all_contracts.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Small Business Administration",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:57Z",
+      "sha256": "b0b364abee427314693cf1e1771f0b13dbdeac23ca5cb153f3bb3831620fe7d8",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Small Business Administration",
+      "awarding_agency_code": "073",
+      "bytes": 7628,
+      "cache_file": "data/raw/usaspending/over_time__SBA__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Small Business Administration",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:07Z",
+      "sha256": "dbac71eb872e9e6db773ca42dafd857a4e499fbf0ab59a4dbbe6cd8cd4ede997",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Small Business Administration",
+      "awarding_agency_code": "073",
+      "bytes": 7658,
+      "cache_file": "data/raw/usaspending/over_time__SBA__minority_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "minority_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Small Business Administration",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "minority_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:07Z",
+      "sha256": "ac4a20cb53b94d821730be84c1a8a475b2872fadbf74923513ff63af1739396e",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Small Business Administration",
+      "awarding_agency_code": "073",
+      "bytes": 7664,
+      "cache_file": "data/raw/usaspending/over_time__SBA__small_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "small_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Small Business Administration",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "small_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:07Z",
+      "sha256": "ef0e9e77b4fd6555c213eed75d81789c1e9019bff090551c3e83269ab770cfd9",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Agriculture",
+      "awarding_agency_code": "012",
+      "bytes": 7686,
+      "cache_file": "data/raw/usaspending/over_time__USDA__8a_program_participant.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "8a_program_participant",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Agriculture",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "8a_program_participant"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:49Z",
+      "sha256": "10d1bcf8559f359a58a3356ba8b4c67971846dafc3d0085c1e1db07a7741a27e",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Agriculture",
+      "awarding_agency_code": "012",
+      "bytes": 7728,
+      "cache_file": "data/raw/usaspending/over_time__USDA__all_contracts.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Agriculture",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:47Z",
+      "sha256": "4ce0af3b5489b4528f56fb95220043e781adfefa6edea4eeab2c522813b881c1",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Agriculture",
+      "awarding_agency_code": "012",
+      "bytes": 7682,
+      "cache_file": "data/raw/usaspending/over_time__USDA__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Agriculture",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:49Z",
+      "sha256": "0ce6a22645f8bf86049f947b84792542b34b188a5309b7312c2af86d6f1636c4",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Agriculture",
+      "awarding_agency_code": "012",
+      "bytes": 7698,
+      "cache_file": "data/raw/usaspending/over_time__USDA__minority_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "minority_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Agriculture",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "minority_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:49Z",
+      "sha256": "7386b86fd93f1a5c5e0ff12fd306df557d410c1e39490d8766dbecc795f003d5",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Agriculture",
+      "awarding_agency_code": "012",
+      "bytes": 7718,
+      "cache_file": "data/raw/usaspending/over_time__USDA__small_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "small_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Agriculture",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "small_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:47Z",
+      "sha256": "8af0cb0235f627cbf67d30d87c3584822557c7508b6c01eab8b3785d7c063525",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Veterans Affairs",
+      "awarding_agency_code": "036",
+      "bytes": 7678,
+      "cache_file": "data/raw/usaspending/over_time__VA__8a_program_participant.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "8a_program_participant",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Veterans Affairs",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "8a_program_participant"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:25Z",
+      "sha256": "3eb342b891600bc1ef747a7b3e4db80dd8faae251f6b9ade64b352b975099dd5",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Veterans Affairs",
+      "awarding_agency_code": "036",
+      "bytes": 7750,
+      "cache_file": "data/raw/usaspending/over_time__VA__all_contracts.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Veterans Affairs",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:24Z",
+      "sha256": "e39f851f07445ba4487337b9856492bf5ca8f1ba6478e26cc9bfc887f65eb55b",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Veterans Affairs",
+      "awarding_agency_code": "036",
+      "bytes": 7676,
+      "cache_file": "data/raw/usaspending/over_time__VA__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Veterans Affairs",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:24Z",
+      "sha256": "f3e33a5844861d85f604ec90c6bea8bf3ef152d5cde1d5fe12441ad5ca715fc2",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Veterans Affairs",
+      "awarding_agency_code": "036",
+      "bytes": 7720,
+      "cache_file": "data/raw/usaspending/over_time__VA__minority_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "minority_owned_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Veterans Affairs",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "minority_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:24Z",
+      "sha256": "b28180d1946f117ad7de8339437d64dcd422b89f4460f3a2ce279b10b6b6a4b4",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Department of Veterans Affairs",
+      "awarding_agency_code": "036",
+      "bytes": 7734,
+      "cache_file": "data/raw/usaspending/over_time__VA__small_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "small_business",
+      "request_body": {
+        "filters": {
+          "agencies": [
+            {
+              "name": "Department of Veterans Affairs",
+              "tier": "toptier",
+              "type": "awarding"
+            }
+          ],
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "small_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:45:24Z",
+      "sha256": "695accb636267afc2bbae0af13300adfccfbec77d7b0c82f2558152c8680d761",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Government-wide",
+      "awarding_agency_code": null,
+      "bytes": 7756,
+      "cache_file": "data/raw/usaspending/over_time__govwide__8a_program_participant.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "8a_program_participant",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "8a_program_participant"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:47Z",
+      "sha256": "11d0cb9892e3576f0377ae0f17fd129abd8349604d3859f4d2c4c28f20e0648b",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Government-wide",
+      "awarding_agency_code": null,
+      "bytes": 7794,
+      "cache_file": "data/raw/usaspending/over_time__govwide__all_contracts.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "all_contracts",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:07Z",
+      "sha256": "9829e35bda2d4d5b8e4f811695ef2a3129e3c7ac47b09306a66ff02ef0339a3b",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Government-wide",
+      "awarding_agency_code": null,
+      "bytes": 7716,
+      "cache_file": "data/raw/usaspending/over_time__govwide__asian_pacific_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "asian_pacific_american_owned_business",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "asian_pacific_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:23Z",
+      "sha256": "6edf33ed418ba83d327d5a473ca7ffc181f5619a458133f9b23941a4dc01b24a",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Government-wide",
+      "awarding_agency_code": null,
+      "bytes": 7728,
+      "cache_file": "data/raw/usaspending/over_time__govwide__black_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "black_american_owned_business",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "black_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:22Z",
+      "sha256": "8917f2f4043ec16d4bec1291921a63650259e3be8aa83d2034548199b5ae70af",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Government-wide",
+      "awarding_agency_code": null,
+      "bytes": 7734,
+      "cache_file": "data/raw/usaspending/over_time__govwide__hispanic_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "hispanic_american_owned_business",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "hispanic_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:23Z",
+      "sha256": "68e456d9951aefcd1ae88037ef178c56cea734649e414bb7e6eb4f691f7891f7",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Government-wide",
+      "awarding_agency_code": null,
+      "bytes": 7758,
+      "cache_file": "data/raw/usaspending/over_time__govwide__minority_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "minority_owned_business",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "minority_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:09Z",
+      "sha256": "a478b158767e8f43ed87df14eae11ed097bcfe6bd173916e28c50a30c8ee1a16",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Government-wide",
+      "awarding_agency_code": null,
+      "bytes": 7754,
+      "cache_file": "data/raw/usaspending/over_time__govwide__native_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "native_american_owned_business",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "native_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:44Z",
+      "sha256": "bd1058a2a912df63ceae9158a1e4633c004bb742f4a4213fe024df43f9195c02",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Government-wide",
+      "awarding_agency_code": null,
+      "bytes": 7788,
+      "cache_file": "data/raw/usaspending/over_time__govwide__small_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "small_business",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "small_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:07Z",
+      "sha256": "db98f7203564721b27f058886bb14dcfbab1fcf285a173b43d18d0f539fbb425",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Government-wide",
+      "awarding_agency_code": null,
+      "bytes": 7266,
+      "cache_file": "data/raw/usaspending/over_time__govwide__subcontinent_asian_asian_indian_american_owned_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "subcontinent_asian_asian_indian_american_owned_business",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "subcontinent_asian_asian_indian_american_owned_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:32Z",
+      "sha256": "23875e51671e18774b2532510771c6779ef8b6c6f03116344afaaaf2584642e6",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    },
+    {
+      "api_version": null,
+      "awarding_agency": "Government-wide",
+      "awarding_agency_code": null,
+      "bytes": 7728,
+      "cache_file": "data/raw/usaspending/over_time__govwide__women_owned_small_business.json",
+      "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
+      "recipient_category": "women_owned_small_business",
+      "request_body": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "recipient_type_names": [
+            "women_owned_small_business"
+          ],
+          "time_period": [
+            {
+              "end_date": "2026-09-30",
+              "start_date": "2007-10-01"
+            }
+          ]
+        },
+        "group": "fiscal_year"
+      },
+      "retrieved_at_utc": "2026-12-29T08:44:45Z",
+      "sha256": "0e9444907daff66968aac67860a0806929e80d8aeff8c5ca6a258feb29d3be2e",
+      "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+      "vintage": "FY2008-FY2026"
+    }
+  ],
+  "schema_version": "1.0.0"
+}
