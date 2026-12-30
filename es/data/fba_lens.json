@@ -1,0 +1,205 @@
+{
+  "contract": {
+    "abs_us_born_share_of_black_owners": 0.702965,
+    "abs_vintage": 2024,
+    "black_obligations_usd": 9946211926.59,
+    "black_pct_of_total_MEASURED": 1.097948,
+    "est_us_born_pct_90ci": [
+      0.75737,
+      0.786268
+    ],
+    "est_us_born_pct_upper_bound": 0.771819,
+    "fba_pct_high": 0.7474070708674392,
+    "fba_pct_low": 0.6783822797597219,
+    "fba_pct_point": 0.7048738755434865,
+    "fba_share_of_black_owners_high": 0.6682212827844061,
+    "fba_share_of_black_owners_low": 0.6296512923555103,
+    "fba_share_of_black_owners_point": 0.6419920524390135,
+    "fba_usd_high": 6770693010.650188,
+    "fba_usd_low": 6145403675.118199,
+    "fba_usd_point": 6385388643.692196,
+    "fiscal_year": 2026,
+    "total_contract_obligations_usd": 905890949465.08
+  },
+  "errors": {},
+  "method": {
+    "ci_z": 1.645,
+    "design_factor": 1.5,
+    "interval": "90% interval (z=1.645) from the Kish effective sample size with standard errors multiplied by a design factor of 1.5 (an assumption: the Census API does not provide replicate weights), widened to cover every single-year estimate and both self-employment definitions (all self-employed; incorporated only)",
+    "proxy": "Black alone (PRDTRACE=2), born in the United States (PENATVTY=57), father born in the United States (PEFNTVTY=57), mother born in the United States (PEMNTVTY=57)",
+    "universe": "self-employed workers, current class of worker A_CLSWKR = 5 (incorporated) or 6 (not incorporated)",
+    "weight": "MARSUPWT (ASEC person weight); pooled years each weighted 1/number of years"
+  },
+  "pooled": {
+    "all": {
+      "ci_high": 0.9308184796149405,
+      "ci_low": 0.8957078835440034,
+      "direct_range_high": 0.7052294384881936,
+      "direct_range_low": 0.6318684519224315,
+      "n_unweighted": 2770,
+      "neff_us_born": 1564.93875610489,
+      "pooled_fba_share_of_all": 0.6799076075099489,
+      "pooled_fba_share_of_us_born": 0.913263181579472,
+      "pooled_us_born_share": 0.7444815702895864,
+      "range_high": 0.9308184796149405,
+      "range_low": 0.8957078835440034
+    },
+    "combined": {
+      "point": 0.913263181579472,
+      "range_high": 0.9505754664661912,
+      "range_low": 0.8957078835440034
+    },
+    "inc": {
+      "ci_high": 0.9505754664661912,
+      "ci_low": 0.8978491680442369,
+      "direct_range_high": 0.7739216915766712,
+      "direct_range_low": 0.6789301447044084,
+      "n_unweighted": 1059,
+      "neff_us_born": 613.6067493197664,
+      "pooled_fba_share_of_all": 0.7190537091016302,
+      "pooled_fba_share_of_us_born": 0.924212317255214,
+      "pooled_us_born_share": 0.7780178814724336,
+      "range_high": 0.9505754664661912,
+      "range_low": 0.8978491680442369
+    }
+  },
+  "query_urls": {
+    "2022": "https://api.census.gov/data/2022/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2",
+    "2023": "https://api.census.gov/data/2023/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2",
+    "2024": "https://api.census.gov/data/2024/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2",
+    "2025": "https://api.census.gov/data/2025/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2",
+    "2026": "https://api.census.gov/data/2026/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2"
+  },
+  "sources": [
+    {
+      "cache_file": "data/raw/census/cps_asec_2022_black_alone_api.json",
+      "dataset_or_table": "CPS ASEC 2022 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+      "retrieved_at_utc": "2026-12-30T06:56:56Z",
+      "sha256": "c193e75fb8985eaf7a8844283b5643267cf069168fa491437a8c788e1896a684",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2022/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+      "vintage": "CPS ASEC 2022"
+    },
+    {
+      "cache_file": "data/raw/census/cps_asec_2023_black_alone_api.json",
+      "dataset_or_table": "CPS ASEC 2023 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+      "retrieved_at_utc": "2026-12-30T06:56:56Z",
+      "sha256": "94613ac4355bdc9ef4e31df9795454853a42ff0b0f7191c06c78fb6469c64a51",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2023/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+      "vintage": "CPS ASEC 2023"
+    },
+    {
+      "cache_file": "data/raw/census/cps_asec_2024_black_alone_api.json",
+      "dataset_or_table": "CPS ASEC 2024 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+      "retrieved_at_utc": "2026-12-30T06:56:56Z",
+      "sha256": "938d41e1fc81c70d67ae84d3f317d9aaf6628a5e2d7d45d2c9c98de5f2594da8",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+      "vintage": "CPS ASEC 2024"
+    },
+    {
+      "cache_file": "data/raw/census/cps_asec_2025_black_alone_api.json",
+      "dataset_or_table": "CPS ASEC 2025 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+      "retrieved_at_utc": "2026-12-30T06:56:57Z",
+      "sha256": "d2eab00e058068b06d427a40265c565b12328e3b49110e94ff01475b073800d8",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2025/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+      "vintage": "CPS ASEC 2025"
+    },
+    {
+      "cache_file": "data/raw/census/cps_asec_2026_black_alone_api.json",
+      "dataset_or_table": "CPS ASEC 2026 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+      "retrieved_at_utc": "2026-12-30T06:56:57Z",
+      "sha256": "39a09ae3d6c7ee0f2070019f38c367ebb60fdfbead9a2137bbae54e980428c65",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2026/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+      "vintage": "CPS ASEC 2026"
+    }
+  ],
+  "status": "ESTIMATED",
+  "years": [
+    {
+      "all_fba_share_of_all": 0.6944536252852785,
+      "all_fba_share_of_us_born": 0.9302256454249134,
+      "all_n_unweighted": 600,
+      "all_n_us_born_unweighted": 455,
+      "all_us_born_share": 0.7465431948697375,
+      "all_weighted_total": 1490846.26,
+      "cps_asec_year": 2022,
+      "inc_fba_share_of_all": 0.7739216915766712,
+      "inc_fba_share_of_us_born": 0.9423148139945665,
+      "inc_n_unweighted": 227,
+      "inc_n_us_born_unweighted": 184,
+      "inc_us_born_share": 0.821298445151191,
+      "inc_weighted_total": 560776.71
+    },
+    {
+      "all_fba_share_of_all": 0.702850616036133,
+      "all_fba_share_of_us_born": 0.9064777088158087,
+      "all_n_unweighted": 566,
+      "all_n_us_born_unweighted": 451,
+      "all_us_born_share": 0.775364478575334,
+      "all_weighted_total": 1525012.82,
+      "cps_asec_year": 2023,
+      "inc_fba_share_of_all": 0.7567452691426858,
+      "inc_fba_share_of_us_born": 0.9111363413582649,
+      "inc_n_unweighted": 214,
+      "inc_n_us_born_unweighted": 179,
+      "inc_us_born_share": 0.8305510764882645,
+      "inc_weighted_total": 581966.4
+    },
+    {
+      "all_fba_share_of_all": 0.670268045309388,
+      "all_fba_share_of_us_born": 0.9019840889999396,
+      "all_n_unweighted": 534,
+      "all_n_us_born_unweighted": 400,
+      "all_us_born_share": 0.7431040674481708,
+      "all_weighted_total": 1550540.47,
+      "cps_asec_year": 2024,
+      "inc_fba_share_of_all": 0.6800510721092072,
+      "inc_fba_share_of_us_born": 0.904221473474929,
+      "inc_n_unweighted": 202,
+      "inc_n_us_born_unweighted": 150,
+      "inc_us_born_share": 0.7520846297708088,
+      "inc_weighted_total": 575680.16
+    },
+    {
+      "all_fba_share_of_all": 0.7008249243140544,
+      "all_fba_share_of_us_born": 0.9158212108640121,
+      "all_n_unweighted": 549,
+      "all_n_us_born_unweighted": 428,
+      "all_us_born_share": 0.7652420756370951,
+      "all_weighted_total": 1597704.15,
+      "cps_asec_year": 2025,
+      "inc_fba_share_of_all": 0.6789301447044084,
+      "inc_fba_share_of_us_born": 0.9285189052871916,
+      "inc_n_unweighted": 205,
+      "inc_n_us_born_unweighted": 157,
+      "inc_us_born_share": 0.7311968995336877,
+      "inc_weighted_total": 602825.45
+    },
+    {
+      "all_fba_share_of_all": 0.6318684519224315,
+      "all_fba_share_of_us_born": 0.9123520644962148,
+      "all_n_unweighted": 521,
+      "all_n_us_born_unweighted": 383,
+      "all_us_born_share": 0.692570857798561,
+      "all_weighted_total": 1564295.0,
+      "cps_asec_year": 2026,
+      "inc_fba_share_of_all": 0.7092120855465267,
+      "inc_fba_share_of_us_born": 0.9343480459130271,
+      "inc_n_unweighted": 211,
+      "inc_n_us_born_unweighted": 163,
+      "inc_us_born_share": 0.7590448641153824,
+      "inc_weighted_total": 616093.28
+    }
+  ],
+  "years_used": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ]
+}
