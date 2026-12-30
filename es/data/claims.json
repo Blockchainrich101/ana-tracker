@@ -1,5 +1,5 @@
 {
-  "citation": "American Native Assistance ANA Corporation (2026). ANA Disparity Tracker, version 0.2.7. Built by Global Based Electronics LLC (GBE). Aggregate public statistics from USAspending.gov and the U.S. Census Bureau. Free public service.",
+  "citation": "American Native Assistance ANA Corporation (2026). ANA Disparity Tracker, version 0.2.8. Built by Global Based Electronics LLC (GBE). Aggregate public statistics from USAspending.gov and the U.S. Census Bureau. Free public service.",
   "claims": [
     {
       "claim_id": "C-BLACK-SHARE-TOTAL-FY2024",
@@ -5282,7 +5282,7 @@
     "footer": "Published by American Native Assistance ANA Corporation · Built by Global Based Electronics LLC (GBE)",
     "free_service": true,
     "free_service_sms": "Free service. Standard message and data rates from your carrier may apply.",
-    "free_service_statement": "The ANA Disparity Tracker is free to use. There is no charge for the site, search, reports, downloads, plain-language explanations, or text access. All data comes from free public government sources.",
+    "free_service_statement": "The ANA Disparity Tracker is free to use. There is no charge for the site, search, reports, downloads, or plain-language explanations. All data comes from free public government sources.",
     "program_name": "ANA Disparity Tracker",
     "publisher_name": "American Native Assistance ANA Corporation",
     "publisher_short": "ANA",
