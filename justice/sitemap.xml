@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://anatracker.org/justice/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/federal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/federal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/federal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/federal/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/es/federal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/federal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/federal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/federal/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/citizenship/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/citizenship/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/citizenship/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/citizenship/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/es/citizenship/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/citizenship/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/citizenship/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/citizenship/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/pipeline/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/pipeline/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/pipeline/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/pipeline/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/es/pipeline/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/pipeline/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/pipeline/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/pipeline/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/wisconsin/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/wisconsin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/wisconsin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/wisconsin/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/es/wisconsin/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/wisconsin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/wisconsin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/wisconsin/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/judges/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/judges/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/judges/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/judges/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/es/judges/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/judges/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/judges/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/judges/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/verify/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/verify/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/verify/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/verify/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/es/verify/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/verify/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/verify/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/verify/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/methodology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/methodology/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/methodology/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/methodology/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/es/methodology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/methodology/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/methodology/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/methodology/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/about/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/justice/es/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/justice/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/justice/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/justice/about/"/>
+  </url>
+</urlset>

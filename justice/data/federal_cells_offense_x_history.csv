@@ -1,0 +1,674 @@
+offense,crimhist,race,n,n_prison_known,prison_rate,n_months,mean_months,median_months,n_trial_known,trial_share,n_detained_known,detained_share,offense_label,suppressed
+1,1,White,1058,1058,0.5784,612,16.9778,10.0,1058,0.172,1039,0.1992,Administration of Justice,
+1,1,Black,490,490,0.5367,263,16.4962,10.0,490,0.0735,474,0.2426,Administration of Justice,
+1,1,Hispanic,1212,1212,0.7426,900,11.8915,10.335,1212,0.0338,1170,0.5231,Administration of Justice,
+1,1,Other,331,331,0.6707,222,14.5679,8.86,331,0.0604,314,0.379,Administration of Justice,
+1,2,White,139,139,0.741,103,14.8268,11.0,139,0.0791,133,0.4511,Administration of Justice,
+1,2,Black,128,128,0.7812,100,15.0158,11.0,128,0.0547,122,0.4344,Administration of Justice,
+1,2,Hispanic,148,148,0.8784,130,15.7459,12.39,148,0.0541,146,0.7534,Administration of Justice,
+1,2,Other,74,74,0.7973,59,12.2502,10.0,74,0.0676,73,0.6849,Administration of Justice,
+1,3,White,152,152,0.7895,120,15.8885,12.03,152,0.0526,146,0.5685,Administration of Justice,
+1,3,Black,132,132,0.8636,114,17.6045,13.195,132,0.0758,127,0.6614,Administration of Justice,
+1,3,Hispanic,166,166,0.9277,154,17.0231,15.0,166,0.0361,158,0.7911,Administration of Justice,
+1,3,Other,79,79,0.9114,72,13.4964,12.03,79,0.0127,74,0.7703,Administration of Justice,
+1,4,White,82,82,0.9024,74,19.7495,14.5,82,0.0366,80,0.7875,Administration of Justice,
+1,4,Black,105,105,0.9143,96,25.1324,21.0,105,0.0286,102,0.8039,Administration of Justice,
+1,4,Hispanic,83,83,0.9518,79,16.9837,15.0,83,0.012,82,0.9268,Administration of Justice,
+1,4,Other,34,34,0.9412,32,13.3831,14.5,34,0.0,34,0.8824,Administration of Justice,
+1,5,White,55,55,0.9091,50,18.521,20.5,55,0.0545,53,0.7547,Administration of Justice,
+1,5,Black,71,71,0.9577,68,25.2457,20.5,71,0.0845,71,0.7746,Administration of Justice,
+1,5,Hispanic,54,54,0.9444,51,27.3553,24.0,54,0.037,51,0.9216,Administration of Justice,
+1,5,Other,,25,,24,,,25,,24,,Administration of Justice,True
+1,6,White,101,101,0.9505,96,40.4548,30.0,101,0.0594,96,0.9375,Administration of Justice,
+1,6,Black,106,106,0.9434,100,34.7826,33.0,106,0.066,103,0.8447,Administration of Justice,
+1,6,Hispanic,65,65,0.9692,63,34.8227,24.0,65,0.0923,64,0.9531,Administration of Justice,
+1,6,Other,33,33,0.9697,32,30.9356,25.83,33,0.0909,33,0.9091,Administration of Justice,
+2,1,White,107,107,0.4019,43,8.9347,6.0,107,0.0748,105,0.0095,Antitrust,
+2,1,Black,,2,,2,,,2,,2,,Antitrust,True
+2,1,Hispanic,,9,,5,,,9,,9,,Antitrust,True
+2,1,Other,,18,,9,,,18,,18,,Antitrust,True
+2,2,White,,2,,2,,,2,,2,,Antitrust,True
+2,2,Hispanic,,1,,1,,,1,,1,,Antitrust,True
+2,3,White,,1,,0,,,1,,1,,Antitrust,True
+2,5,Black,,1,,1,,,1,,1,,Antitrust,True
+3,1,White,117,117,0.906,106,67.6838,60.0,117,0.094,116,0.6034,Arson,
+3,1,Black,66,66,0.9091,60,56.1453,31.15,66,0.0606,65,0.4,Arson,
+3,1,Hispanic,35,35,1.0,35,69.2597,60.0,35,0.1429,35,0.7143,Arson,
+3,1,Other,54,54,0.9444,51,34.8333,24.0,54,0.0926,54,0.6481,Arson,
+3,2,White,33,33,0.9697,32,73.4094,60.0,33,0.0909,33,0.8182,Arson,
+3,2,Black,,26,,26,,,26,,26,,Arson,True
+3,2,Hispanic,,7,,7,,,7,,7,,Arson,True
+3,2,Other,,17,,17,,,17,,17,,Arson,True
+3,3,White,,27,,27,,,27,,27,,Arson,True
+3,3,Black,43,43,0.9767,42,52.5369,44.5,43,0.0,43,0.6512,Arson,
+3,3,Hispanic,,17,,17,,,17,,17,,Arson,True
+3,3,Other,,14,,14,,,14,,14,,Arson,True
+3,4,White,,20,,20,,,20,,20,,Arson,True
+3,4,Black,,20,,20,,,20,,20,,Arson,True
+3,4,Hispanic,,12,,12,,,12,,11,,Arson,True
+3,4,Other,,6,,6,,,6,,6,,Arson,True
+3,5,White,,10,,10,,,10,,10,,Arson,True
+3,5,Black,,14,,14,,,14,,14,,Arson,True
+3,5,Hispanic,,1,,1,,,1,,1,,Arson,True
+3,5,Other,,5,,5,,,5,,5,,Arson,True
+3,6,White,37,37,1.0,37,116.0546,84.0,37,0.027,37,0.9189,Arson,
+3,6,Black,31,31,1.0,31,94.0448,90.0,31,0.0968,31,0.9355,Arson,
+3,6,Hispanic,,6,,6,,,6,,6,,Arson,True
+3,6,Other,,4,,4,,,4,,4,,Arson,True
+4,1,White,489,489,0.7648,374,47.9274,30.0,489,0.1472,429,0.4522,Assault,
+4,1,Black,299,299,0.7926,237,87.9653,54.0,299,0.0769,269,0.6729,Assault,
+4,1,Hispanic,428,428,0.8505,364,64.8146,33.0,428,0.0607,359,0.7632,Assault,
+4,1,Other,1143,1143,0.8749,1000,35.006,24.0,1143,0.0341,1075,0.72,Assault,
+4,2,White,98,98,0.9184,90,54.2178,37.0,98,0.102,93,0.7312,Assault,
+4,2,Black,149,149,0.953,142,91.5988,70.0,149,0.094,143,0.8741,Assault,
+4,2,Hispanic,152,152,0.9474,144,71.1919,51.5,152,0.0789,143,0.8531,Assault,
+4,2,Other,363,363,0.9118,331,38.746,33.0,363,0.0193,342,0.8187,Assault,
+4,3,White,129,129,0.9147,118,65.9871,42.0,129,0.0543,123,0.813,Assault,
+4,3,Black,368,368,0.9918,365,97.7996,75.0,368,0.0652,364,0.9231,Assault,
+4,3,Hispanic,185,185,0.9784,181,82.766,60.0,185,0.0757,177,0.9379,Assault,
+4,3,Other,333,333,0.967,322,44.0379,36.5,333,0.048,320,0.9156,Assault,
+4,4,White,88,88,0.9205,81,105.7036,52.0,88,0.0909,80,0.8375,Assault,
+4,4,Black,265,265,0.9925,263,121.4462,96.0,265,0.1208,258,0.9535,Assault,
+4,4,Hispanic,107,107,0.9907,106,80.6555,64.5,107,0.0935,103,0.9515,Assault,
+4,4,Other,212,212,0.9858,209,59.3081,46.0,212,0.0708,206,0.9417,Assault,
+4,5,White,72,72,0.9861,71,98.0938,72.0,72,0.1111,69,0.9275,Assault,
+4,5,Black,184,184,1.0,184,126.859,103.245,184,0.1413,182,0.978,Assault,
+4,5,Hispanic,87,87,1.0,87,85.0767,72.0,87,0.0345,84,0.9643,Assault,
+4,5,Other,114,114,1.0,114,65.0532,51.0,114,0.0439,113,0.9469,Assault,
+4,6,White,187,187,0.9947,186,122.5663,84.0,187,0.123,183,0.9781,Assault,
+4,6,Black,304,304,0.9934,302,136.136,120.0,304,0.1382,302,0.9834,Assault,
+4,6,Hispanic,142,142,0.993,141,112.623,78.0,142,0.0563,137,0.9562,Assault,
+4,6,Other,135,135,0.9926,134,85.9424,72.0,135,0.0889,135,0.9704,Assault,
+5,1,White,932,932,0.6931,646,28.2493,19.0,932,0.1223,927,0.068,Bribery/Corruption,
+5,1,Black,582,582,0.7131,415,22.11,14.0,582,0.067,577,0.0728,Bribery/Corruption,
+5,1,Hispanic,497,497,0.7626,379,24.0294,18.0,497,0.0785,497,0.0986,Bribery/Corruption,
+5,1,Other,261,261,0.7471,195,22.2084,15.0,261,0.0613,259,0.1313,Bribery/Corruption,
+5,2,White,38,38,0.9211,35,35.3783,20.0,38,0.0526,38,0.2632,Bribery/Corruption,
+5,2,Black,36,36,0.8056,29,,,36,0.1111,36,0.1944,Bribery/Corruption,
+5,2,Hispanic,,22,,19,,,22,,22,,Bribery/Corruption,True
+5,2,Other,,11,,8,,,11,,11,,Bribery/Corruption,True
+5,3,White,,22,,18,,,22,,22,,Bribery/Corruption,True
+5,3,Black,31,31,0.8065,25,,,31,0.0,30,0.5333,Bribery/Corruption,
+5,3,Hispanic,,17,,15,,,17,,17,,Bribery/Corruption,True
+5,3,Other,,7,,5,,,7,,7,,Bribery/Corruption,True
+5,4,White,,2,,2,,,2,,2,,Bribery/Corruption,True
+5,4,Black,,16,,15,,,16,,16,,Bribery/Corruption,True
+5,4,Hispanic,,7,,7,,,7,,7,,Bribery/Corruption,True
+5,4,Other,,1,,1,,,1,,1,,Bribery/Corruption,True
+5,5,Black,,11,,10,,,11,,10,,Bribery/Corruption,True
+5,5,Hispanic,,7,,7,,,7,,7,,Bribery/Corruption,True
+5,6,White,,3,,3,,,3,,3,,Bribery/Corruption,True
+5,6,Black,,19,,19,,,19,,19,,Bribery/Corruption,True
+5,6,Hispanic,,9,,9,,,9,,9,,Bribery/Corruption,True
+5,6,Other,,1,,1,,,1,,1,,Bribery/Corruption,True
+6,1,White,126,126,0.5238,66,4.0245,1.97,126,0.0714,120,0.175,Burglary/Trespass,
+6,1,Black,36,36,0.6667,24,,,36,0.0556,31,0.5484,Burglary/Trespass,
+6,1,Hispanic,,24,,16,,,24,,22,,Burglary/Trespass,True
+6,1,Other,57,57,0.9298,53,23.1494,15.0,57,0.0,55,0.6727,Burglary/Trespass,
+6,2,White,,19,,13,,,19,,17,,Burglary/Trespass,True
+6,2,Black,,12,,10,,,12,,12,,Burglary/Trespass,True
+6,2,Hispanic,,11,,9,,,11,,11,,Burglary/Trespass,True
+6,2,Other,,13,,12,,,13,,13,,Burglary/Trespass,True
+6,3,White,,14,,12,,,14,,13,,Burglary/Trespass,True
+6,3,Black,31,31,0.9355,29,,,31,0.0,31,0.8065,Burglary/Trespass,
+6,3,Hispanic,,9,,9,,,9,,9,,Burglary/Trespass,True
+6,3,Other,,20,,19,,,20,,20,,Burglary/Trespass,True
+6,4,White,,11,,10,,,11,,10,,Burglary/Trespass,True
+6,4,Black,,18,,18,,,18,,18,,Burglary/Trespass,True
+6,4,Hispanic,,6,,5,,,6,,6,,Burglary/Trespass,True
+6,4,Other,,7,,5,,,7,,7,,Burglary/Trespass,True
+6,5,White,,15,,13,,,15,,15,,Burglary/Trespass,True
+6,5,Black,,19,,18,,,19,,19,,Burglary/Trespass,True
+6,5,Hispanic,,5,,5,,,5,,5,,Burglary/Trespass,True
+6,5,Other,,8,,7,,,8,,8,,Burglary/Trespass,True
+6,6,White,,26,,25,,,26,,26,,Burglary/Trespass,True
+6,6,Black,,29,,29,,,29,,27,,Burglary/Trespass,True
+6,6,Hispanic,,10,,9,,,10,,10,,Burglary/Trespass,True
+6,6,Other,,14,,13,,,14,,14,,Burglary/Trespass,True
+7,1,White,5879,5879,0.9893,5816,96.8531,78.0,5879,0.0245,5865,0.5971,Child Pornography,
+7,1,Black,419,419,0.9881,414,95.2278,78.0,419,0.0501,418,0.634,Child Pornography,
+7,1,Hispanic,1176,1176,0.9872,1161,95.6434,78.0,1176,0.0213,1175,0.606,Child Pornography,
+7,1,Other,329,329,0.9696,319,93.6922,72.0,329,0.0426,328,0.5884,Child Pornography,
+7,2,White,966,966,0.9969,963,141.9404,120.0,966,0.0331,964,0.8558,Child Pornography,
+7,2,Black,48,48,1.0,48,126.3333,120.0,48,0.0833,48,0.8542,Child Pornography,
+7,2,Hispanic,96,96,1.0,96,136.9165,120.0,96,0.0,96,0.8854,Child Pornography,
+7,2,Other,31,31,1.0,31,109.3226,115.0,31,0.0323,31,0.8065,Child Pornography,
+7,3,White,918,918,0.9967,915,145.4011,120.0,918,0.0468,914,0.9245,Child Pornography,
+7,3,Black,49,49,1.0,49,125.8163,120.0,49,0.0204,49,0.9592,Child Pornography,
+7,3,Hispanic,78,78,1.0,78,156.7114,159.5,78,0.0641,78,0.9231,Child Pornography,
+7,3,Other,,24,,23,,,24,,24,,Child Pornography,True
+7,4,White,288,288,1.0,288,161.6109,128.5,288,0.0382,284,0.9718,Child Pornography,
+7,4,Black,,17,,17,,,17,,17,,Child Pornography,True
+7,4,Hispanic,,19,,19,,,19,,19,,Child Pornography,True
+7,4,Other,,13,,13,,,13,,13,,Child Pornography,True
+7,5,White,157,157,0.9936,156,201.3342,180.0,157,0.0764,157,0.9554,Child Pornography,
+7,5,Black,,12,,12,,,12,,12,,Child Pornography,True
+7,5,Hispanic,,12,,12,,,12,,12,,Child Pornography,True
+7,5,Other,,7,,7,,,7,,7,,Child Pornography,True
+7,6,White,104,104,1.0,104,175.019,153.5,104,0.0481,102,0.9804,Child Pornography,
+7,6,Black,,8,,8,,,8,,8,,Child Pornography,True
+7,6,Hispanic,,6,,6,,,6,,6,,Child Pornography,True
+7,6,Other,,3,,3,,,3,,3,,Child Pornography,True
+8,1,White,203,203,0.5074,103,19.1485,12.03,203,0.0246,197,0.1218,Commercialized Vice,
+8,1,Black,79,79,0.8354,66,20.1764,18.0,79,0.0633,79,0.2785,Commercialized Vice,
+8,1,Hispanic,82,82,0.7073,58,14.5676,12.03,82,0.0122,79,0.2911,Commercialized Vice,
+8,1,Other,75,75,0.68,51,15.1843,12.03,75,0.0,75,0.2533,Commercialized Vice,
+8,2,White,30,30,0.7333,22,,,30,0.0667,30,0.2667,Commercialized Vice,
+8,2,Black,49,49,0.9592,47,31.1306,21.0,49,0.0612,49,0.5102,Commercialized Vice,
+8,2,Hispanic,,7,,6,,,7,,7,,Commercialized Vice,True
+8,2,Other,,5,,4,,,5,,5,,Commercialized Vice,True
+8,3,White,,25,,17,,,25,,25,,Commercialized Vice,True
+8,3,Black,47,47,0.9574,45,31.2489,24.0,47,0.0213,46,0.5652,Commercialized Vice,
+8,3,Hispanic,,4,,4,,,4,,4,,Commercialized Vice,True
+8,3,Other,,4,,3,,,4,,4,,Commercialized Vice,True
+8,4,White,,7,,7,,,7,,7,,Commercialized Vice,True
+8,4,Black,31,31,1.0,31,29.7652,27.0,31,0.0,31,0.7419,Commercialized Vice,
+8,4,Other,,3,,3,,,3,,3,,Commercialized Vice,True
+8,5,White,,2,,2,,,2,,2,,Commercialized Vice,True
+8,5,Black,,18,,18,,,18,,18,,Commercialized Vice,True
+8,5,Other,,2,,2,,,2,,2,,Commercialized Vice,True
+8,6,White,,5,,5,,,5,,5,,Commercialized Vice,True
+8,6,Black,,25,,25,,,25,,25,,Commercialized Vice,True
+8,6,Other,,4,,4,,,4,,4,,Commercialized Vice,True
+9,1,White,424,424,0.2759,117,1.6219,0.03,424,0.0071,231,0.0909,Drug Possession,
+9,1,Black,251,251,0.255,64,0.6048,0.03,251,0.008,104,0.1442,Drug Possession,
+9,1,Hispanic,760,760,0.8276,629,5.0238,5.91,760,0.0039,207,0.4686,Drug Possession,
+9,1,Other,64,64,0.3125,20,,,64,0.0,37,0.1622,Drug Possession,
+9,2,White,87,87,0.4483,39,2.0446,0.03,87,0.0115,63,0.2698,Drug Possession,
+9,2,Black,53,53,0.4717,25,,,53,0.0,33,0.2727,Drug Possession,
+9,2,Hispanic,,22,,10,,,22,,15,,Drug Possession,True
+9,2,Other,,11,,6,,,11,,4,,Drug Possession,True
+9,3,White,97,97,0.4845,47,1.9755,0.66,97,0.0309,63,0.1746,Drug Possession,
+9,3,Black,57,57,0.6842,39,4.4379,1.97,57,0.0175,38,0.5,Drug Possession,
+9,3,Hispanic,,26,,16,,,26,,15,,Drug Possession,True
+9,3,Other,,12,,3,,,12,,8,,Drug Possession,True
+9,4,White,48,48,0.6042,29,,,48,0.0,34,0.4706,Drug Possession,
+9,4,Black,,22,,15,,,22,,16,,Drug Possession,True
+9,4,Hispanic,,12,,11,,,12,,8,,Drug Possession,True
+9,4,Other,,5,,4,,,5,,4,,Drug Possession,True
+9,5,White,,18,,13,,,18,,11,,Drug Possession,True
+9,5,Black,,19,,17,,,19,,16,,Drug Possession,True
+9,5,Hispanic,,8,,6,,,8,,4,,Drug Possession,True
+9,5,Other,,5,,3,,,5,,2,,Drug Possession,True
+9,6,White,40,40,0.775,31,26.7829,9.0,40,0.05,30,0.7,Drug Possession,
+9,6,Black,39,39,0.9231,36,14.1906,8.545,39,0.0256,29,,Drug Possession,
+9,6,Hispanic,,8,,7,,,8,,7,,Drug Possession,True
+9,6,Other,,5,,3,,,5,,4,,Drug Possession,True
+10,1,White,10716,10716,0.8854,9488,53.5646,37.0,10716,0.0192,10667,0.5217,Drug Trafficking,
+10,1,Black,9443,9443,0.8994,8493,56.4861,42.0,9443,0.0301,9401,0.5086,Drug Trafficking,
+10,1,Hispanic,41891,41891,0.9713,40687,57.745,42.0,41891,0.014,41669,0.7577,Drug Trafficking,
+10,1,Other,2144,2144,0.9104,1952,45.7145,32.0,2144,0.0308,2132,0.4986,Drug Trafficking,
+10,2,White,4625,4625,0.9468,4379,70.5939,60.0,4625,0.0121,4612,0.6975,Drug Trafficking,
+10,2,Black,5473,5473,0.96,5254,76.6056,60.0,5473,0.0322,5456,0.6983,Drug Trafficking,
+10,2,Hispanic,7314,7314,0.9824,7185,77.9627,60.0,7314,0.0156,7283,0.8038,Drug Trafficking,
+10,2,Other,607,607,0.9671,587,66.7083,55.0,607,0.0231,605,0.676,Drug Trafficking,
+10,3,White,6268,6268,0.9667,6059,83.3626,70.0,6268,0.0134,6254,0.7899,Drug Trafficking,
+10,3,Black,7967,7967,0.9819,7823,85.6501,70.0,7967,0.035,7922,0.8016,Drug Trafficking,
+10,3,Hispanic,6548,6548,0.9879,6469,89.0232,70.0,6548,0.0162,6523,0.8605,Drug Trafficking,
+10,3,Other,687,687,0.9753,670,80.0119,61.0,687,0.0175,685,0.7883,Drug Trafficking,
+10,4,White,4100,4100,0.9851,4039,99.978,87.0,4100,0.0127,4093,0.8734,Drug Trafficking,
+10,4,Black,5077,5077,0.9892,5022,95.3422,81.0,5077,0.0343,5047,0.8627,Drug Trafficking,
+10,4,Hispanic,3301,3301,0.9924,3276,99.6483,84.0,3301,0.0161,3288,0.8957,Drug Trafficking,
+10,4,Other,381,381,0.9816,374,97.0664,84.0,381,0.0236,379,0.8522,Drug Trafficking,
+10,5,White,3193,3193,0.9894,3159,113.7187,110.0,3193,0.0163,3184,0.9099,Drug Trafficking,
+10,5,Black,3356,3356,0.9949,3339,107.7775,90.0,3356,0.0399,3344,0.9052,Drug Trafficking,
+10,5,Hispanic,1898,1898,0.9953,1889,113.5208,96.0,1898,0.0169,1891,0.9164,Drug Trafficking,
+10,5,Other,253,253,0.9881,250,107.7561,100.0,253,0.0237,251,0.9124,Drug Trafficking,
+10,6,White,7529,7529,0.994,7484,134.3853,120.0,7529,0.0177,7509,0.9321,Drug Trafficking,
+10,6,Black,8727,8727,0.9947,8681,132.9926,120.0,8727,0.0494,8686,0.9156,Drug Trafficking,
+10,6,Hispanic,3633,3633,0.9912,3601,124.7149,120.0,3633,0.0248,3624,0.9329,Drug Trafficking,
+10,6,Other,508,508,0.9921,504,120.8274,109.0,508,0.0433,508,0.9114,Drug Trafficking,
+11,1,White,562,562,0.1797,101,8.4176,5.0,562,0.0214,480,0.025,Environmental,
+11,1,Black,30,30,0.3333,10,,,30,0.0333,26,,Environmental,
+11,1,Hispanic,224,224,0.5179,116,6.8935,4.2,224,0.0223,219,0.1826,Environmental,
+11,1,Other,172,172,0.3663,63,7.0092,4.0,172,0.0,142,0.1197,Environmental,
+11,2,White,51,51,0.2941,15,,,51,0.0392,47,0.0638,Environmental,
+11,2,Black,,1,,0,,,1,,1,,Environmental,True
+11,2,Hispanic,,16,,10,,,16,,16,,Environmental,True
+11,2,Other,,9,,4,,,9,,7,,Environmental,True
+11,3,White,34,34,0.4118,14,,,34,0.0294,30,0.2,Environmental,
+11,3,Black,,6,,6,,,6,,5,,Environmental,True
+11,3,Hispanic,,13,,9,,,13,,12,,Environmental,True
+11,3,Other,,7,,5,,,7,,7,,Environmental,True
+11,4,White,,12,,7,,,12,,11,,Environmental,True
+11,4,Hispanic,,1,,1,,,1,,1,,Environmental,True
+11,5,White,,4,,3,,,4,,3,,Environmental,True
+11,5,Black,,3,,3,,,3,,2,,Environmental,True
+11,5,Hispanic,,1,,0,,,1,,1,,Environmental,True
+11,5,Other,,3,,3,,,3,,3,,Environmental,True
+11,6,White,,5,,5,,,5,,4,,Environmental,True
+11,6,Other,,1,,1,,,1,,0,,Environmental,True
+12,1,White,318,318,0.7233,230,32.6348,21.715,318,0.0597,311,0.2926,Extortion/Racketeering,
+12,1,Black,121,121,0.8182,99,24.1143,17.0,121,0.0413,115,0.287,Extortion/Racketeering,
+12,1,Hispanic,110,110,0.7455,82,35.5641,24.0,110,0.0727,107,0.4112,Extortion/Racketeering,
+12,1,Other,85,85,0.4706,40,34.0305,24.0,85,0.0588,83,0.1807,Extortion/Racketeering,
+12,2,White,50,50,0.86,43,36.1733,30.0,50,0.06,49,0.3061,Extortion/Racketeering,
+12,2,Black,36,36,0.9444,34,37.7365,24.0,36,0.0556,36,0.6111,Extortion/Racketeering,
+12,2,Hispanic,,24,,21,,,24,,22,,Extortion/Racketeering,True
+12,2,Other,,6,,6,,,6,,6,,Extortion/Racketeering,True
+12,3,White,46,46,0.913,42,56.0305,35.0,46,0.0435,44,0.6364,Extortion/Racketeering,
+12,3,Black,62,62,0.9677,60,41.6377,28.0,62,0.0645,60,0.8,Extortion/Racketeering,
+12,3,Hispanic,,24,,24,,,24,,22,,Extortion/Racketeering,True
+12,3,Other,,5,,5,,,5,,4,,Extortion/Racketeering,True
+12,4,White,,16,,16,,,16,,16,,Extortion/Racketeering,True
+12,4,Black,42,42,0.9762,41,42.099,33.0,42,0.0238,42,0.8333,Extortion/Racketeering,
+12,4,Hispanic,,17,,17,,,17,,15,,Extortion/Racketeering,True
+12,4,Other,,5,,5,,,5,,5,,Extortion/Racketeering,True
+12,5,White,,9,,9,,,9,,9,,Extortion/Racketeering,True
+12,5,Black,,27,,27,,,27,,27,,Extortion/Racketeering,True
+12,5,Hispanic,,11,,10,,,11,,11,,Extortion/Racketeering,True
+12,6,White,,12,,12,,,12,,11,,Extortion/Racketeering,True
+12,6,Black,48,48,1.0,48,72.2087,54.5,48,0.0208,47,0.9149,Extortion/Racketeering,
+12,6,Hispanic,33,33,1.0,33,64.1194,42.0,33,0.0606,30,0.8333,Extortion/Racketeering,
+13,1,White,3183,3183,0.7132,2270,25.1058,18.0,3183,0.0251,3165,0.4076,Firearms,
+13,1,Black,3818,3818,0.7742,2956,31.1807,24.0,3818,0.0202,3787,0.4637,Firearms,
+13,1,Hispanic,4040,4040,0.8656,3497,26.66,18.0,4040,0.0151,4010,0.6232,Firearms,
+13,1,Other,420,420,0.8071,339,32.1074,18.0,420,0.0286,412,0.5534,Firearms,
+13,2,White,1561,1561,0.8828,1378,31.882,24.0,1561,0.0192,1554,0.6544,Firearms,
+13,2,Black,3730,3730,0.9295,3467,37.4188,30.0,3730,0.0214,3716,0.708,Firearms,
+13,2,Hispanic,1398,1398,0.9499,1328,34.1317,27.0,1398,0.01,1392,0.8175,Firearms,
+13,2,Other,222,222,0.9189,204,35.3464,25.5,222,0.009,222,0.7162,Firearms,
+13,3,White,2584,2584,0.9327,2410,36.5992,30.0,2584,0.0205,2563,0.7866,Firearms,
+13,3,Black,8206,8206,0.9695,7956,42.4909,36.0,8206,0.0225,8163,0.8164,Firearms,
+13,3,Hispanic,2010,2010,0.9771,1964,40.6219,33.0,2010,0.0124,2001,0.8796,Firearms,
+13,3,Other,417,417,0.9544,398,33.3991,30.0,417,0.0192,415,0.8434,Firearms,
+13,4,White,2105,2105,0.9658,2033,47.1843,38.0,2105,0.0128,2103,0.883,Firearms,
+13,4,Black,7383,7383,0.9862,7281,55.1006,46.0,7383,0.0297,7358,0.8835,Firearms,
+13,4,Hispanic,1492,1492,0.9786,1460,48.4083,41.0,1492,0.0141,1488,0.8965,Firearms,
+13,4,Other,352,352,0.9545,336,41.9004,37.0,352,0.0142,350,0.88,Firearms,
+13,5,White,1901,1901,0.9737,1851,56.601,48.0,1901,0.0184,1898,0.9189,Firearms,
+13,5,Black,5347,5347,0.992,5304,64.6631,57.0,5347,0.0348,5324,0.9048,Firearms,
+13,5,Hispanic,1162,1162,0.988,1148,58.0525,50.0,1162,0.0275,1158,0.9266,Firearms,
+13,5,Other,254,254,0.9764,248,49.0933,46.0,254,0.0236,254,0.8937,Firearms,
+13,6,White,3921,3921,0.9875,3872,71.553,60.0,3921,0.0189,3909,0.945,Firearms,
+13,6,Black,7652,7652,0.9967,7627,91.357,77.0,7652,0.0587,7630,0.9418,Firearms,
+13,6,Hispanic,1693,1693,0.9846,1667,67.4842,60.0,1693,0.0295,1688,0.9402,Firearms,
+13,6,Other,428,428,0.9907,424,61.3562,48.0,428,0.0164,426,0.9507,Firearms,
+14,1,White,229,229,0.4105,94,23.6613,18.0,229,0.0262,208,0.0529,Food and Drug,
+14,1,Black,,11,,3,,,11,,11,,Food and Drug,True
+14,1,Hispanic,,29,,6,,,29,,25,,Food and Drug,True
+14,1,Other,,21,,4,,,21,,20,,Food and Drug,True
+14,2,White,,17,,9,,,17,,16,,Food and Drug,True
+14,2,Black,,1,,0,,,1,,1,,Food and Drug,True
+14,2,Hispanic,,2,,0,,,2,,2,,Food and Drug,True
+14,2,Other,,1,,0,,,1,,1,,Food and Drug,True
+14,3,White,,7,,3,,,7,,7,,Food and Drug,True
+14,3,Hispanic,,1,,0,,,1,,1,,Food and Drug,True
+14,4,White,,3,,0,,,3,,3,,Food and Drug,True
+14,4,Black,,1,,1,,,1,,1,,Food and Drug,True
+14,5,White,,1,,1,,,1,,1,,Food and Drug,True
+14,5,Black,,1,,0,,,1,,1,,Food and Drug,True
+14,6,White,,1,,1,,,1,,1,,Food and Drug,True
+15,1,White,201,201,0.5274,106,14.5512,11.975,201,0.0498,201,0.2239,Forgery/Counter/Copyright,
+15,1,Black,126,126,0.6429,81,10.4932,7.0,126,0.0079,126,0.3333,Forgery/Counter/Copyright,
+15,1,Hispanic,81,81,0.6049,49,13.6851,6.5,81,0.037,81,0.358,Forgery/Counter/Copyright,
+15,1,Other,125,125,0.68,85,16.0756,12.03,125,0.0,122,0.082,Forgery/Counter/Copyright,
+15,2,White,56,56,0.6964,39,10.9067,12.0,56,0.0,56,0.4464,Forgery/Counter/Copyright,
+15,2,Black,49,49,0.7959,39,8.2436,7.52,49,0.0204,49,0.4694,Forgery/Counter/Copyright,
+15,2,Hispanic,,12,,9,,,12,,12,,Forgery/Counter/Copyright,True
+15,2,Other,,4,,4,,,4,,4,,Forgery/Counter/Copyright,True
+15,3,White,94,94,0.8191,77,14.6769,18.0,94,0.0106,94,0.6596,Forgery/Counter/Copyright,
+15,3,Black,70,70,0.8857,62,15.1887,12.03,70,0.0143,70,0.6143,Forgery/Counter/Copyright,
+15,3,Hispanic,,14,,11,,,14,,14,,Forgery/Counter/Copyright,True
+15,3,Other,,6,,6,,,6,,6,,Forgery/Counter/Copyright,True
+15,4,White,57,57,0.8596,49,22.3939,24.0,57,0.0175,57,0.7018,Forgery/Counter/Copyright,
+15,4,Black,51,51,0.902,46,22.4828,21.0,51,0.0196,51,0.6471,Forgery/Counter/Copyright,
+15,4,Hispanic,,16,,15,,,16,,16,,Forgery/Counter/Copyright,True
+15,4,Other,,2,,2,,,2,,2,,Forgery/Counter/Copyright,True
+15,5,White,70,70,0.9143,64,22.9067,24.0,70,0.0286,69,0.7681,Forgery/Counter/Copyright,
+15,5,Black,42,42,0.9762,41,26.7346,24.0,42,0.0,42,0.8095,Forgery/Counter/Copyright,
+15,5,Hispanic,,13,,13,,,13,,13,,Forgery/Counter/Copyright,True
+15,5,Other,,2,,2,,,2,,2,,Forgery/Counter/Copyright,True
+15,6,White,121,121,0.9504,115,30.0126,33.0,121,0.0,120,0.8167,Forgery/Counter/Copyright,
+15,6,Black,67,67,0.9403,63,31.1984,27.0,67,0.0,65,0.7538,Forgery/Counter/Copyright,
+15,6,Hispanic,,19,,19,,,19,,18,,Forgery/Counter/Copyright,True
+15,6,Other,,7,,7,,,7,,7,,Forgery/Counter/Copyright,True
+16,1,White,12706,12706,0.665,8449,29.1596,20.0,12706,0.0548,12411,0.1555,Fraud/Theft/Embezzlement,
+16,1,Black,8355,8355,0.6452,5391,25.1589,18.0,8355,0.0494,8166,0.1664,Fraud/Theft/Embezzlement,
+16,1,Hispanic,6949,6949,0.7696,5348,18.8263,9.0,6949,0.023,6141,0.3639,Fraud/Theft/Embezzlement,
+16,1,Other,2313,2313,0.7051,1631,27.9189,18.0,2313,0.0614,2253,0.1811,Fraud/Theft/Embezzlement,
+16,2,White,1348,1348,0.77,1038,32.9537,24.0,1348,0.0401,1311,0.3074,Fraud/Theft/Embezzlement,
+16,2,Black,1488,1488,0.8132,1210,29.267,24.0,1488,0.0276,1460,0.3151,Fraud/Theft/Embezzlement,
+16,2,Hispanic,706,706,0.8754,618,26.0461,18.395,706,0.0198,663,0.5068,Fraud/Theft/Embezzlement,
+16,2,Other,167,167,0.8383,140,25.3547,21.0,167,0.0479,161,0.3354,Fraud/Theft/Embezzlement,
+16,3,White,1230,1230,0.8106,997,30.9514,24.0,1230,0.022,1199,0.4395,Fraud/Theft/Embezzlement,
+16,3,Black,1634,1634,0.8813,1440,31.7336,24.03,1634,0.0263,1603,0.4392,Fraud/Theft/Embezzlement,
+16,3,Hispanic,590,590,0.9017,532,25.583,18.0,590,0.0068,562,0.5961,Fraud/Theft/Embezzlement,
+16,3,Other,136,136,0.8603,117,34.5554,21.0,136,0.0147,133,0.5113,Fraud/Theft/Embezzlement,
+16,4,White,569,569,0.8893,506,34.5618,24.065,569,0.0158,551,0.6243,Fraud/Theft/Embezzlement,
+16,4,Black,806,806,0.9404,758,39.5863,33.0,806,0.0323,791,0.6005,Fraud/Theft/Embezzlement,
+16,4,Hispanic,254,254,0.9488,241,33.6708,24.0,254,0.0079,241,0.6722,Fraud/Theft/Embezzlement,
+16,4,Other,66,66,0.8182,54,32.2263,24.0,66,0.0303,65,0.5692,Fraud/Theft/Embezzlement,
+16,5,White,385,385,0.9169,353,34.5095,27.0,385,0.0026,379,0.6913,Fraud/Theft/Embezzlement,
+16,5,Black,539,539,0.9462,510,43.1091,33.0,539,0.0204,534,0.6723,Fraud/Theft/Embezzlement,
+16,5,Hispanic,166,166,0.9398,156,31.4758,24.0,166,0.0,161,0.7578,Fraud/Theft/Embezzlement,
+16,5,Other,51,51,0.9216,47,28.2377,21.0,51,0.0,51,0.7451,Fraud/Theft/Embezzlement,
+16,6,White,864,864,0.9421,814,40.2547,33.0,864,0.015,860,0.7791,Fraud/Theft/Embezzlement,
+16,6,Black,797,797,0.9749,777,46.7995,37.0,797,0.0301,790,0.7405,Fraud/Theft/Embezzlement,
+16,6,Hispanic,316,316,0.9589,303,34.37,24.03,316,0.0127,306,0.7843,Fraud/Theft/Embezzlement,
+16,6,Other,93,93,0.9677,90,38.9426,32.0,93,0.0108,93,0.828,Fraud/Theft/Embezzlement,
+17,1,White,2125,2125,0.7798,1657,9.0194,5.0,2125,0.0141,1918,0.5438,Immigration,
+17,1,Black,1469,1469,0.7733,1136,13.8081,8.5,1469,0.0347,1388,0.5014,Immigration,
+17,1,Hispanic,72940,72940,0.9157,66792,5.3559,3.39,72940,0.003,66176,0.9017,Immigration,
+17,1,Other,772,772,0.6982,539,7.5978,4.0,772,0.0492,712,0.3581,Immigration,
+17,2,White,666,666,0.9114,607,12.0597,8.0,666,0.015,612,0.781,Immigration,
+17,2,Black,431,431,0.9026,389,15.9486,12.03,431,0.0255,417,0.7674,Immigration,
+17,2,Hispanic,37709,37709,0.9824,37045,8.8184,7.0,37709,0.0018,35595,0.974,Immigration,
+17,2,Other,145,145,0.8,116,11.7564,9.0,145,0.0069,138,0.6377,Immigration,
+17,3,White,641,641,0.9485,608,14.6676,12.03,641,0.0078,619,0.8449,Immigration,
+17,3,Black,436,436,0.9358,408,17.3896,14.0,436,0.0275,425,0.8306,Immigration,
+17,3,Hispanic,31997,31997,0.9907,31698,13.4667,12.0,31997,0.0026,30879,0.9801,Immigration,
+17,3,Other,120,120,0.9333,112,13.5901,12.03,120,0.0083,117,0.8205,Immigration,
+17,4,White,335,335,0.9373,314,21.0051,18.0,335,0.009,328,0.8659,Immigration,
+17,4,Black,209,209,0.9809,205,22.6155,18.0,209,0.0335,209,0.8804,Immigration,
+17,4,Hispanic,13905,13905,0.9969,13862,21.6153,18.0,13905,0.0027,13593,0.9832,Immigration,
+17,4,Other,56,56,0.9464,53,26.9274,16.0,56,0.0,56,0.8214,Immigration,
+17,5,White,185,185,0.973,180,24.2206,21.0,185,0.0054,183,0.918,Immigration,
+17,5,Black,103,103,0.9806,101,30.4411,24.0,103,0.0388,102,0.9118,Immigration,
+17,5,Hispanic,6402,6402,0.9973,6385,30.1416,26.0,6402,0.0053,6294,0.9857,Immigration,
+17,5,Other,42,42,0.9762,41,23.3439,24.0,42,0.0,42,0.9286,Immigration,
+17,6,White,224,224,0.9643,216,27.4734,24.0,224,0.0134,217,0.9355,Immigration,
+17,6,Black,90,90,0.9667,87,30.9517,24.0,90,0.0333,89,0.8876,Immigration,
+17,6,Hispanic,3799,3799,0.9976,3790,35.0954,30.0,3799,0.0095,3744,0.9837,Immigration,
+17,6,Other,,26,,26,,,26,,25,,Immigration,True
+18,1,White,320,320,0.7094,227,59.0374,24.0,320,0.2,315,0.2095,Individual Rights,
+18,1,Black,139,139,0.6691,93,61.5663,37.0,139,0.259,135,0.1704,Individual Rights,
+18,1,Hispanic,110,110,0.6636,73,68.5948,36.0,110,0.1091,106,0.2925,Individual Rights,
+18,1,Other,45,45,0.8,36,77.9019,45.0,45,0.4222,43,0.3488,Individual Rights,
+18,2,White,,8,,7,,,8,,8,,Individual Rights,True
+18,2,Black,,7,,3,,,7,,7,,Individual Rights,True
+18,2,Hispanic,,9,,8,,,9,,9,,Individual Rights,True
+18,3,White,,15,,11,,,15,,15,,Individual Rights,True
+18,3,Black,,7,,6,,,7,,7,,Individual Rights,True
+18,3,Hispanic,,6,,6,,,6,,6,,Individual Rights,True
+18,3,Other,,1,,1,,,1,,1,,Individual Rights,True
+18,4,White,,3,,3,,,3,,3,,Individual Rights,True
+18,4,Black,,2,,2,,,2,,2,,Individual Rights,True
+18,5,White,,1,,1,,,1,,1,,Individual Rights,True
+18,5,Black,,3,,3,,,3,,3,,Individual Rights,True
+18,5,Hispanic,,2,,1,,,2,,2,,Individual Rights,True
+18,5,Other,,1,,0,,,1,,1,,Individual Rights,True
+18,6,White,,2,,2,,,2,,2,,Individual Rights,True
+18,6,Black,,1,,1,,,1,,1,,Individual Rights,True
+19,1,White,100,100,0.93,93,180.238,126.0,100,0.17,100,0.84,Kidnapping,
+19,1,Black,60,60,0.9667,58,183.3617,143.5,60,0.2167,60,0.9,Kidnapping,
+19,1,Hispanic,148,148,1.0,148,147.8668,120.5,148,0.1351,147,0.9048,Kidnapping,
+19,1,Other,40,40,1.0,40,114.327,72.0,40,0.175,40,0.825,Kidnapping,
+19,2,White,31,31,1.0,31,155.2094,120.0,31,0.0968,31,0.9355,Kidnapping,
+19,2,Black,52,52,1.0,52,194.4808,180.5,52,0.1731,51,0.9216,Kidnapping,
+19,2,Hispanic,45,45,1.0,45,166.6891,125.0,45,0.1556,45,0.9778,Kidnapping,
+19,2,Other,,13,,13,,,13,,13,,Kidnapping,True
+19,3,White,34,34,1.0,34,192.6765,176.5,34,0.0588,34,1.0,Kidnapping,
+19,3,Black,55,55,1.0,55,216.3633,192.0,55,0.1636,55,0.9636,Kidnapping,
+19,3,Hispanic,42,42,1.0,42,200.8752,180.0,42,0.1429,42,0.9762,Kidnapping,
+19,3,Other,,10,,10,,,10,,10,,Kidnapping,True
+19,4,White,,17,,17,,,17,,17,,Kidnapping,True
+19,4,Black,44,44,1.0,44,194.9598,151.0,44,0.1364,44,0.9318,Kidnapping,
+19,4,Hispanic,,23,,23,,,23,,23,,Kidnapping,True
+19,4,Other,,8,,8,,,8,,8,,Kidnapping,True
+19,5,White,,19,,19,,,19,,19,,Kidnapping,True
+19,5,Black,,29,,29,,,29,,29,,Kidnapping,True
+19,5,Hispanic,,12,,12,,,12,,12,,Kidnapping,True
+19,5,Other,,6,,6,,,6,,6,,Kidnapping,True
+19,6,White,52,52,1.0,52,235.7323,219.5,52,0.25,52,1.0,Kidnapping,
+19,6,Black,61,61,1.0,61,223.0864,180.0,61,0.2787,61,1.0,Kidnapping,
+19,6,Hispanic,,15,,15,,,15,,15,,Kidnapping,True
+19,6,Other,,11,,11,,,11,,11,,Kidnapping,True
+20,1,White,38,38,0.8947,34,53.1579,36.5,38,0.1579,38,0.3421,Manslaughter,
+20,1,Black,,15,,14,,,15,,15,,Manslaughter,True
+20,1,Hispanic,,13,,13,,,13,,13,,Manslaughter,True
+20,1,Other,276,276,0.9384,259,66.7898,57.0,276,0.0616,276,0.6775,Manslaughter,
+20,2,White,,8,,8,,,8,,8,,Manslaughter,True
+20,2,Black,,4,,4,,,4,,4,,Manslaughter,True
+20,2,Hispanic,,6,,6,,,6,,6,,Manslaughter,True
+20,2,Other,56,56,1.0,56,81.8837,73.5,56,0.0893,56,0.8393,Manslaughter,
+20,3,White,,7,,7,,,7,,7,,Manslaughter,True
+20,3,Black,,11,,11,,,11,,11,,Manslaughter,True
+20,3,Hispanic,,5,,4,,,5,,5,,Manslaughter,True
+20,3,Other,70,70,0.9857,69,87.7916,80.0,70,0.0714,70,0.8714,Manslaughter,
+20,4,White,,2,,2,,,2,,2,,Manslaughter,True
+20,4,Black,,9,,9,,,9,,9,,Manslaughter,True
+20,4,Hispanic,,1,,1,,,1,,1,,Manslaughter,True
+20,4,Other,,24,,24,,,24,,24,,Manslaughter,True
+20,5,White,,5,,5,,,5,,5,,Manslaughter,True
+20,5,Black,,7,,7,,,7,,7,,Manslaughter,True
+20,5,Hispanic,,3,,3,,,3,,3,,Manslaughter,True
+20,5,Other,,14,,14,,,14,,14,,Manslaughter,True
+20,6,White,,4,,4,,,4,,4,,Manslaughter,True
+20,6,Black,,7,,7,,,7,,7,,Manslaughter,True
+20,6,Hispanic,,4,,4,,,4,,4,,Manslaughter,True
+20,6,Other,,11,,11,,,11,,11,,Manslaughter,True
+21,1,White,1939,1939,0.8283,1606,53.8356,36.0,1939,0.1176,1926,0.2908,Money Laundering,
+21,1,Black,1242,1242,0.8317,1033,51.6622,34.0,1242,0.1167,1234,0.3209,Money Laundering,
+21,1,Hispanic,3083,3083,0.8764,2702,51.0641,30.0,3083,0.0315,3039,0.5397,Money Laundering,
+21,1,Other,696,696,0.819,570,44.5821,30.0,696,0.0876,691,0.3285,Money Laundering,
+21,2,White,269,269,0.9071,244,78.9747,57.0,269,0.0595,267,0.5169,Money Laundering,
+21,2,Black,252,252,0.9524,240,76.9775,57.0,252,0.1111,252,0.4722,Money Laundering,
+21,2,Hispanic,406,406,0.9581,389,80.8857,57.0,406,0.0345,400,0.6975,Money Laundering,
+21,2,Other,52,52,0.9231,48,61.8362,58.5,52,0.0577,52,0.5192,Money Laundering,
+21,3,White,277,277,0.9603,266,78.2809,60.0,277,0.0397,277,0.6715,Money Laundering,
+21,3,Black,243,243,0.9506,231,99.0162,70.0,243,0.0905,243,0.6296,Money Laundering,
+21,3,Hispanic,203,203,0.9704,197,107.485,84.0,203,0.0394,202,0.7574,Money Laundering,
+21,3,Other,30,30,0.9667,29,,,30,0.0,30,0.5667,Money Laundering,
+21,4,White,101,101,0.9901,100,119.3997,100.0,101,0.0594,100,0.76,Money Laundering,
+21,4,Black,136,136,0.9853,134,128.2386,95.0,136,0.0515,134,0.7313,Money Laundering,
+21,4,Hispanic,75,75,0.96,72,130.6812,114.5,75,0.0267,75,0.8,Money Laundering,
+21,4,Other,,13,,13,,,13,,13,,Money Laundering,True
+21,5,White,65,65,0.9692,63,122.1432,108.0,65,0.0308,65,0.7385,Money Laundering,
+21,5,Black,70,70,0.9714,68,153.1029,125.0,70,0.1429,69,0.7681,Money Laundering,
+21,5,Hispanic,37,37,0.973,36,114.9997,85.5,37,0.027,36,0.8056,Money Laundering,
+21,5,Other,,9,,9,,,9,,9,,Money Laundering,True
+21,6,White,118,118,1.0,118,158.3408,140.0,118,0.0339,118,0.9068,Money Laundering,
+21,6,Black,129,129,1.0,129,167.1356,144.0,129,0.0775,129,0.845,Money Laundering,
+21,6,Hispanic,62,62,1.0,62,175.7595,180.0,62,0.0161,62,0.8226,Money Laundering,
+21,6,Other,,7,,7,,,7,,7,,Money Laundering,True
+22,1,White,160,160,1.0,160,218.7359,144.0,160,0.2188,159,0.8239,Murder,
+22,1,Black,248,248,0.9919,246,249.5224,240.0,248,0.2177,247,0.9595,Murder,
+22,1,Hispanic,492,492,1.0,492,268.8236,252.0,492,0.1443,492,0.9634,Murder,
+22,1,Other,219,219,0.9954,218,257.8081,216.0,219,0.1553,217,0.9677,Murder,
+22,2,White,41,41,1.0,41,268.5727,300.0,41,0.2195,40,0.925,Murder,
+22,2,Black,157,157,1.0,157,257.5099,240.0,157,0.2038,157,0.9618,Murder,
+22,2,Hispanic,153,153,0.9935,152,278.2512,258.215,153,0.1699,152,0.9737,Murder,
+22,2,Other,62,62,1.0,62,279.8381,262.0,62,0.1613,61,1.0,Murder,
+22,3,White,60,60,1.0,60,273.1163,262.5,60,0.2833,60,0.95,Murder,
+22,3,Black,254,254,1.0,254,276.9107,256.0,254,0.2441,251,0.9761,Murder,
+22,3,Hispanic,144,144,1.0,144,259.3113,240.0,144,0.1458,144,0.9653,Murder,
+22,3,Other,71,71,1.0,71,301.6614,300.0,71,0.2254,71,0.9859,Murder,
+22,4,White,36,36,0.9444,34,266.765,251.0,36,0.1389,36,0.8889,Murder,
+22,4,Black,169,169,1.0,169,282.1338,276.0,169,0.2544,168,0.9762,Murder,
+22,4,Hispanic,86,86,1.0,86,259.0603,240.0,86,0.186,86,0.9419,Murder,
+22,4,Other,36,36,1.0,36,285.4161,290.5,36,0.1389,36,1.0,Murder,
+22,5,White,31,31,1.0,31,273.9684,240.0,31,0.2903,31,0.9677,Murder,
+22,5,Black,129,129,1.0,129,313.824,336.0,129,0.4186,129,0.9922,Murder,
+22,5,Hispanic,47,47,1.0,47,249.7426,234.0,47,0.1489,47,1.0,Murder,
+22,5,Other,,21,,21,,,21,,21,,Murder,True
+22,6,White,88,88,1.0,88,311.5987,300.0,88,0.3068,87,0.977,Murder,
+22,6,Black,212,212,0.9953,211,307.4869,342.0,212,0.3208,210,0.9667,Murder,
+22,6,Hispanic,100,100,1.0,100,249.7097,240.0,100,0.21,100,0.99,Murder,
+22,6,Other,39,39,1.0,39,303.0249,300.0,39,0.2564,39,0.9744,Murder,
+23,1,White,256,256,0.707,181,36.4681,24.0,256,0.0508,205,0.4195,National Defense,
+23,1,Black,126,126,0.4444,56,33.343,34.5,126,0.0556,67,0.2985,National Defense,
+23,1,Hispanic,892,892,0.8913,795,26.4031,24.0,892,0.0101,879,0.6177,National Defense,
+23,1,Other,86,86,0.814,70,31.2544,21.0,86,0.0233,84,0.4405,National Defense,
+23,2,White,,9,,9,,,9,,9,,National Defense,True
+23,2,Black,,7,,4,,,7,,4,,National Defense,True
+23,2,Hispanic,68,68,0.9412,64,37.2186,41.0,68,0.0147,68,0.7206,National Defense,
+23,2,Other,,3,,3,,,3,,3,,National Defense,True
+23,3,White,,10,,8,,,10,,8,,National Defense,True
+23,3,Black,,2,,2,,,2,,1,,National Defense,True
+23,3,Hispanic,36,36,0.9722,35,44.5697,48.0,36,0.0278,36,0.8611,National Defense,
+23,4,Hispanic,,15,,14,,,15,,15,,National Defense,True
+23,5,Black,,1,,1,,,1,,1,,National Defense,True
+23,5,Hispanic,,3,,3,,,3,,3,,National Defense,True
+23,6,White,65,65,1.0,65,157.47,168.0,65,0.1846,65,0.9385,National Defense,
+23,6,Black,36,36,1.0,36,154.8928,144.0,36,0.1667,36,0.9167,National Defense,
+23,6,Hispanic,,14,,14,,,14,,14,,National Defense,True
+23,6,Other,,28,,28,,,28,,28,,National Defense,True
+24,1,White,177,177,0.8136,144,26.5771,15.96,177,0.0056,177,0.4576,Obscenity/Other Sex Offenses,
+24,1,Black,40,40,0.775,31,22.9119,13.0,40,0.0,40,0.475,Obscenity/Other Sex Offenses,
+24,1,Hispanic,68,68,0.9118,62,30.1781,22.5,68,0.0,66,0.5758,Obscenity/Other Sex Offenses,
+24,1,Other,31,31,0.9355,29,,,31,0.0,31,0.6452,Obscenity/Other Sex Offenses,
+24,2,White,186,186,0.9409,175,18.9645,12.03,186,0.0054,184,0.7826,Obscenity/Other Sex Offenses,
+24,2,Black,75,75,0.8267,62,12.7889,12.03,75,0.0533,75,0.72,Obscenity/Other Sex Offenses,
+24,2,Hispanic,57,57,0.9474,54,13.0094,12.03,57,0.0175,57,0.8246,Obscenity/Other Sex Offenses,
+24,2,Other,76,76,0.9737,74,12.1541,12.03,76,0.0132,76,0.8026,Obscenity/Other Sex Offenses,
+24,3,White,298,298,0.9732,290,18.5983,15.0,298,0.0168,293,0.8669,Obscenity/Other Sex Offenses,
+24,3,Black,128,128,0.9219,118,13.2322,13.0,128,0.0234,128,0.7734,Obscenity/Other Sex Offenses,
+24,3,Hispanic,88,88,0.9659,85,15.6348,17.0,88,0.0227,87,0.9195,Obscenity/Other Sex Offenses,
+24,3,Other,168,168,0.9702,163,13.8647,15.0,168,0.006,168,0.9226,Obscenity/Other Sex Offenses,
+24,4,White,218,218,0.9725,212,23.2111,21.0,218,0.0046,216,0.9028,Obscenity/Other Sex Offenses,
+24,4,Black,105,105,0.9524,100,20.0836,21.0,105,0.0,102,0.8627,Obscenity/Other Sex Offenses,
+24,4,Hispanic,46,46,0.9783,45,19.1622,18.0,46,0.0,46,0.913,Obscenity/Other Sex Offenses,
+24,4,Other,146,146,0.9932,145,17.9086,18.0,146,0.0068,146,0.9589,Obscenity/Other Sex Offenses,
+24,5,White,133,133,0.9774,130,27.3206,27.0,133,0.0226,132,0.9242,Obscenity/Other Sex Offenses,
+24,5,Black,91,91,0.956,87,24.9283,24.0,91,0.022,90,0.9222,Obscenity/Other Sex Offenses,
+24,5,Hispanic,30,30,1.0,30,30.3787,28.5,30,0.0667,30,0.9667,Obscenity/Other Sex Offenses,
+24,5,Other,107,107,1.0,107,23.2242,24.0,107,0.0093,105,0.981,Obscenity/Other Sex Offenses,
+24,6,White,171,171,0.9942,170,29.4174,30.0,171,0.0058,171,0.9649,Obscenity/Other Sex Offenses,
+24,6,Black,105,105,0.9714,102,30.1739,30.0,105,0.0095,103,0.9417,Obscenity/Other Sex Offenses,
+24,6,Hispanic,32,32,1.0,32,27.5959,30.0,32,0.0,32,0.9375,Obscenity/Other Sex Offenses,
+24,6,Other,132,132,0.9848,130,26.3055,26.0,132,0.0152,130,0.9615,Obscenity/Other Sex Offenses,
+25,1,White,39,39,0.4615,18,,,39,0.0513,35,0.2,Prison Offenses,
+25,1,Black,66,66,0.4848,32,14.7941,9.0,66,0.0152,63,0.1746,Prison Offenses,
+25,1,Hispanic,100,100,0.72,72,8.7008,6.0,100,0.01,86,0.5581,Prison Offenses,
+25,1,Other,,7,,3,,,7,,7,,Prison Offenses,True
+25,2,White,,16,,15,,,16,,16,,Prison Offenses,True
+25,2,Black,40,40,0.875,35,10.0714,7.0,40,0.025,40,0.85,Prison Offenses,
+25,2,Hispanic,89,89,0.9663,86,4.8619,3.715,89,0.0112,57,0.9474,Prison Offenses,
+25,2,Other,,17,,17,,,17,,17,,Prison Offenses,True
+25,3,White,162,162,0.9753,158,7.3868,5.92,162,0.0123,144,0.9653,Prison Offenses,
+25,3,Black,263,263,0.9848,259,8.4196,6.0,263,0.0114,234,0.9744,Prison Offenses,
+25,3,Hispanic,352,352,0.9915,349,6.5838,4.2,352,0.0085,277,0.9711,Prison Offenses,
+25,3,Other,87,87,0.9885,86,7.9486,5.82,87,0.0345,83,0.9639,Prison Offenses,
+25,4,White,162,162,0.9938,161,11.7046,8.3,162,0.0123,155,0.9677,Prison Offenses,
+25,4,Black,333,333,0.97,323,9.9981,8.0,333,0.0,310,0.9581,Prison Offenses,
+25,4,Hispanic,211,211,1.0,211,10.8887,8.0,211,0.0047,183,0.9891,Prison Offenses,
+25,4,Other,59,59,0.9831,58,10.3116,8.0,59,0.0,57,1.0,Prison Offenses,
+25,5,White,171,171,1.0,171,15.3704,12.03,171,0.0117,166,0.9759,Prison Offenses,
+25,5,Black,335,335,0.9851,330,13.628,12.03,335,0.0209,318,0.9811,Prison Offenses,
+25,5,Hispanic,173,173,0.9942,172,14.7562,12.03,173,0.0058,162,0.9877,Prison Offenses,
+25,5,Other,46,46,1.0,46,13.2326,12.03,46,0.0,45,1.0,Prison Offenses,
+25,6,White,388,388,0.9923,385,18.6401,15.0,388,0.0026,375,0.9813,Prison Offenses,
+25,6,Black,473,473,0.9937,470,16.5869,15.0,473,0.0211,449,0.9688,Prison Offenses,
+25,6,Hispanic,226,226,0.9912,224,16.7483,15.0,226,0.0177,207,0.9855,Prison Offenses,
+25,6,Other,63,63,1.0,63,19.4814,15.0,63,0.0317,62,1.0,Prison Offenses,
+26,1,White,475,475,0.9474,450,62.3889,41.0,475,0.0295,472,0.7415,Robbery,
+26,1,Black,1747,1747,0.9782,1709,93.5735,84.0,1747,0.0446,1742,0.7962,Robbery,
+26,1,Hispanic,776,776,0.9794,760,80.0419,66.0,776,0.0219,773,0.8512,Robbery,
+26,1,Other,145,145,0.9517,138,66.8674,49.0,145,0.0345,145,0.8069,Robbery,
+26,2,White,228,228,0.9737,222,70.4776,51.0,228,0.0307,227,0.8899,Robbery,
+26,2,Black,979,979,0.9877,967,104.7276,94.0,979,0.047,976,0.9129,Robbery,
+26,2,Hispanic,290,290,0.9897,287,94.9149,84.0,290,0.0379,288,0.8993,Robbery,
+26,2,Other,51,51,0.9412,48,51.7681,41.0,51,0.0,51,0.8431,Robbery,
+26,3,White,344,344,0.9826,338,75.5133,57.0,344,0.0291,344,0.9128,Robbery,
+26,3,Black,1459,1459,0.9945,1451,116.7015,100.0,1459,0.0658,1459,0.9411,Robbery,
+26,3,Hispanic,320,320,0.9938,318,94.6195,78.0,320,0.0469,320,0.9375,Robbery,
+26,3,Other,84,84,0.9762,82,83.7062,70.5,84,0.0238,83,0.9157,Robbery,
+26,4,White,262,262,0.9924,260,94.1012,71.0,262,0.0076,261,0.9693,Robbery,
+26,4,Black,982,982,0.9969,979,124.8645,108.0,982,0.0845,977,0.9591,Robbery,
+26,4,Hispanic,207,207,0.9855,204,113.3822,96.0,207,0.0338,206,0.9563,Robbery,
+26,4,Other,68,68,0.9853,67,89.0893,72.0,68,0.0441,68,0.9265,Robbery,
+26,5,White,231,231,0.987,228,96.7529,84.0,231,0.0216,229,0.9694,Robbery,
+26,5,Black,673,673,0.9985,672,134.2326,119.0,673,0.0654,671,0.9747,Robbery,
+26,5,Hispanic,135,135,0.9926,134,109.5449,97.0,135,0.0222,134,0.9627,Robbery,
+26,5,Other,36,36,1.0,36,100.9842,90.0,36,0.0556,36,0.9444,Robbery,
+26,6,White,625,625,0.9968,623,123.5884,108.0,625,0.0432,625,0.9824,Robbery,
+26,6,Black,1237,1237,0.9976,1234,153.8246,135.0,1237,0.0873,1235,0.9757,Robbery,
+26,6,Hispanic,224,224,0.9955,223,123.7759,108.0,224,0.0536,224,0.9554,Robbery,
+26,6,Other,77,77,1.0,77,118.7147,100.0,77,0.039,76,0.9737,Robbery,
+27,1,White,3929,3929,0.9939,3905,224.0091,200.0,3929,0.0751,3919,0.8676,Sex Abuse,
+27,1,Black,673,673,0.9807,660,186.9159,168.0,673,0.104,669,0.8117,Sex Abuse,
+27,1,Hispanic,1104,1104,0.9955,1099,198.8711,180.0,1104,0.0806,1103,0.8794,Sex Abuse,
+27,1,Other,952,952,0.9821,935,140.2938,120.0,952,0.125,950,0.8074,Sex Abuse,
+27,2,White,490,490,0.9959,488,231.7492,210.0,490,0.0612,490,0.9347,Sex Abuse,
+27,2,Black,203,203,1.0,203,170.2205,150.0,203,0.1232,202,0.9307,Sex Abuse,
+27,2,Hispanic,128,128,1.0,128,191.8584,180.0,128,0.0781,128,0.8906,Sex Abuse,
+27,2,Other,166,166,0.988,164,153.6163,120.0,166,0.1145,166,0.9096,Sex Abuse,
+27,3,White,426,426,0.9977,425,242.8389,240.0,426,0.0657,424,0.9741,Sex Abuse,
+27,3,Black,248,248,0.996,247,201.1978,180.0,248,0.1613,248,0.9476,Sex Abuse,
+27,3,Hispanic,87,87,1.0,87,225.7808,188.0,87,0.1609,87,0.931,Sex Abuse,
+27,3,Other,108,108,1.0,108,147.019,120.0,108,0.1111,108,0.9167,Sex Abuse,
+27,4,White,158,158,1.0,158,247.5878,240.0,158,0.0633,158,0.9684,Sex Abuse,
+27,4,Black,187,187,1.0,187,217.6004,186.0,187,0.2299,186,0.9731,Sex Abuse,
+27,4,Hispanic,46,46,1.0,46,207.1526,191.0,46,0.0652,46,0.9565,Sex Abuse,
+27,4,Other,50,50,1.0,50,183.7106,146.0,50,0.14,50,0.96,Sex Abuse,
+27,5,White,292,292,1.0,292,305.5284,300.0,292,0.0959,291,0.9725,Sex Abuse,
+27,5,Black,170,170,1.0,170,248.9219,235.0,170,0.1647,169,0.9941,Sex Abuse,
+27,5,Hispanic,50,50,1.0,50,323.6178,337.5,50,0.1,50,1.0,Sex Abuse,
+27,5,Other,74,74,1.0,74,213.2091,180.0,74,0.1351,74,0.9865,Sex Abuse,
+27,6,White,110,110,0.9909,109,275.5584,240.0,110,0.0909,110,0.9727,Sex Abuse,
+27,6,Black,182,182,1.0,182,264.2937,240.0,182,0.2692,182,0.9835,Sex Abuse,
+27,6,Hispanic,,27,,27,,,27,,27,,Sex Abuse,True
+27,6,Other,,26,,26,,,26,,26,,Sex Abuse,True
+28,1,White,633,633,0.8183,518,24.1843,18.0,633,0.0806,623,0.5265,Stalking/Harassing,
+28,1,Black,131,131,0.8244,108,21.9509,17.895,131,0.0687,131,0.6336,Stalking/Harassing,
+28,1,Hispanic,93,93,0.8495,79,28.9063,20.5,93,0.0645,90,0.6111,Stalking/Harassing,
+28,1,Other,116,116,0.8966,104,22.3507,20.5,116,0.0776,116,0.6207,Stalking/Harassing,
+28,2,White,148,148,0.9459,140,27.4344,21.0,148,0.0811,144,0.7847,Stalking/Harassing,
+28,2,Black,33,33,0.9697,32,34.21,19.5,33,0.1212,33,0.8788,Stalking/Harassing,
+28,2,Hispanic,,29,,28,,,29,,27,,Stalking/Harassing,True
+28,2,Other,31,31,0.9677,30,26.7223,27.0,31,0.0323,31,0.871,Stalking/Harassing,
+28,3,White,135,135,0.9481,128,31.6543,27.0,135,0.1333,134,0.8284,Stalking/Harassing,
+28,3,Black,41,41,0.9512,39,29.679,16.36,41,0.122,39,0.7436,Stalking/Harassing,
+28,3,Hispanic,33,33,1.0,33,33.0939,30.0,33,0.0909,32,0.9375,Stalking/Harassing,
+28,3,Other,35,35,0.9429,33,31.0779,30.0,35,0.0571,35,0.9143,Stalking/Harassing,
+28,4,White,79,79,0.9494,75,37.2204,30.0,79,0.1139,76,0.8947,Stalking/Harassing,
+28,4,Black,44,44,0.9773,43,32.857,24.0,44,0.0455,43,0.8372,Stalking/Harassing,
+28,4,Hispanic,,9,,9,,,9,,8,,Stalking/Harassing,True
+28,4,Other,31,31,1.0,31,41.8452,41.0,31,0.0323,31,0.9677,Stalking/Harassing,
+28,5,White,43,43,0.9767,42,48.3464,35.0,43,0.0465,42,0.9762,Stalking/Harassing,
+28,5,Black,,25,,25,,,25,,25,,Stalking/Harassing,True
+28,5,Hispanic,,12,,12,,,12,,12,,Stalking/Harassing,True
+28,5,Other,,19,,19,,,19,,19,,Stalking/Harassing,True
+28,6,White,96,96,1.0,96,66.7731,48.0,96,0.0521,93,0.9677,Stalking/Harassing,
+28,6,Black,50,50,0.96,48,55.0192,49.5,50,0.06,50,0.94,Stalking/Harassing,
+28,6,Hispanic,,18,,18,,,18,,18,,Stalking/Harassing,True
+28,6,Other,,25,,25,,,25,,25,,Stalking/Harassing,True
+29,1,White,1655,1655,0.6054,1002,18.1821,12.03,1655,0.0695,1648,0.0492,Tax,
+29,1,Black,720,720,0.6736,485,22.7096,18.0,720,0.0792,719,0.0723,Tax,
+29,1,Hispanic,443,443,0.6817,302,19.5179,13.0,443,0.0497,436,0.1307,Tax,
+29,1,Other,308,308,0.5877,181,17.0272,12.03,308,0.0455,308,0.0649,Tax,
+29,2,White,129,129,0.7442,96,27.6724,18.0,129,0.0543,127,0.1496,Tax,
+29,2,Black,99,99,0.7677,76,31.5841,24.0,99,0.0404,99,0.1212,Tax,
+29,2,Hispanic,30,30,0.7667,23,,,30,0.0667,30,0.1333,Tax,
+29,2,Other,,17,,13,,,17,,17,,Tax,True
+29,3,White,72,72,0.8333,60,28.655,24.0,72,0.0556,72,0.125,Tax,
+29,3,Black,91,91,0.7912,72,27.6415,30.0,91,0.0659,90,0.1333,Tax,
+29,3,Hispanic,,13,,12,,,13,,13,,Tax,True
+29,3,Other,,8,,7,,,8,,8,,Tax,True
+29,4,White,,16,,13,,,16,,16,,Tax,True
+29,4,Black,,20,,18,,,20,,20,,Tax,True
+29,4,Hispanic,,5,,4,,,5,,5,,Tax,True
+29,4,Other,,1,,1,,,1,,1,,Tax,True
+29,5,White,,11,,10,,,11,,11,,Tax,True
+29,5,Black,,13,,11,,,13,,13,,Tax,True
+29,5,Hispanic,,6,,5,,,6,,6,,Tax,True
+29,5,Other,,1,,1,,,1,,1,,Tax,True
+29,6,White,,10,,9,,,10,,10,,Tax,True
+29,6,Black,,20,,18,,,20,,20,,Tax,True
+29,6,Hispanic,,2,,2,,,2,,2,,Tax,True
+29,6,Other,,1,,1,,,1,,1,,Tax,True
+30,1,White,1609,1609,0.2045,329,8.1025,2.66,1609,0.0174,669,0.1794,Other,
+30,1,Black,857,857,0.1482,127,3.8176,0.16,857,0.007,194,0.1392,Other,
+30,1,Hispanic,807,807,0.5167,417,5.5914,0.2,807,0.0112,350,0.6571,Other,
+30,1,Other,334,334,0.5359,179,15.2969,8.0,334,0.021,219,0.6027,Other,
+30,2,White,124,124,0.3871,48,12.336,3.47,124,0.0081,88,0.2614,Other,
+30,2,Black,79,79,0.3291,26,,,79,0.0759,42,0.2143,Other,
+30,2,Hispanic,79,79,0.6709,53,9.8291,7.0,79,0.0633,57,0.7544,Other,
+30,2,Other,31,31,0.7742,24,,,31,0.0645,20,,Other,
+30,3,White,127,127,0.5984,76,16.7808,6.0,127,0.0157,95,0.3263,Other,
+30,3,Black,94,94,0.5213,49,6.9967,4.0,94,0.0213,48,0.4167,Other,
+30,3,Hispanic,56,56,0.8571,48,9.2383,8.0,56,0.0,49,0.8367,Other,
+30,3,Other,,22,,12,,,22,,16,,Other,True
+30,4,White,52,52,0.7115,37,26.8705,12.76,52,0.0,43,0.6047,Other,
+30,4,Black,36,36,0.8056,29,,,36,0.0,22,,Other,
+30,4,Hispanic,,16,,15,,,16,,11,,Other,True
+30,4,Other,,6,,6,,,6,,6,,Other,True
+30,5,White,,17,,13,,,17,,15,,Other,True
+30,5,Black,,22,,19,,,22,,17,,Other,True
+30,5,Hispanic,,9,,6,,,9,,8,,Other,True
+30,5,Other,,8,,7,,,8,,8,,Other,True
+30,6,White,33,33,0.8182,27,,,33,0.0,29,,Other,
+30,6,Black,,29,,28,,,29,,28,,Other,True
+30,6,Hispanic,,9,,9,,,9,,9,,Other,True
+30,6,Other,,3,,3,,,3,,3,,Other,True

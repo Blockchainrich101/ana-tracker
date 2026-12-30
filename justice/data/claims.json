@@ -1,0 +1,3049 @@
+{
+ "claims": [
+  {
+   "display": "+2.4%",
+   "en": "Controlled difference in prison sentence length, Black defendants vs White defendants (Model A); 95% CI -1.7% to +6.8%",
+   "es": "Diferencia controlada en la duración de la pena de prisión, acusados negros frente a blancos (Modelo A); IC 95% -1.7% a +6.8%",
+   "hi": 0.0678,
+   "id": "F-REGA-LOGM-BLACK",
+   "kind": "computed",
+   "lo": -0.0174,
+   "method": "OLS of log prison months; Model A; district-clustered SEs; Black n=105,654, White n=92,767",
+   "n": 474414,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "percent",
+   "value": 0.0243
+  },
+  {
+   "display": "+0.9 pts",
+   "en": "Controlled difference in the chance of a prison sentence, Black defendants vs White defendants (Model A); 95% CI +0.2 pts to +1.5 pts",
+   "es": "Diferencia controlada en la probabilidad de pena de prisión, acusados negros frente a blancos (Modelo A); IC 95% +0.2 pts a +1.5 pts",
+   "hi": 0.0154,
+   "id": "F-REGA-PRISON-BLACK",
+   "kind": "computed",
+   "lo": 0.0019,
+   "method": "Linear probability model of prison imposed; Model A; district-clustered SEs; Black n=115,084, White n=106,993",
+   "n": 514010,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "percentage points",
+   "value": 0.0087
+  },
+  {
+   "display": "+4.1%",
+   "en": "Controlled difference in prison sentence length, Black men vs White men (Model A); 95% CI -0.0% to +8.4%",
+   "es": "Diferencia controlada en la duración de la pena de prisión, hombres negros frente a hombres blancos (Modelo A); IC 95% -0.0% a +8.4%",
+   "hi": 0.084,
+   "id": "F-REGA-LOGM-BLACK-MEN",
+   "kind": "computed",
+   "lo": -0.0005,
+   "method": "OLS of log prison months; Model A; district-clustered SEs; Black n=97,527, White n=76,372",
+   "n": 422751,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "percent",
+   "value": 0.0409
+  },
+  {
+   "display": "+2.0 pts",
+   "en": "Controlled difference in the chance of a prison sentence, Black men vs White men (Model A); 95% CI +1.3 pts to +2.7 pts",
+   "es": "Diferencia controlada en la probabilidad de pena de prisión, hombres negros frente a hombres blancos (Modelo A); IC 95% +1.3 pts a +2.7 pts",
+   "hi": 0.0271,
+   "id": "F-REGA-PRISON-BLACK-MEN",
+   "kind": "computed",
+   "lo": 0.0133,
+   "method": "Linear probability model of prison imposed; Model A; district-clustered SEs; Black n=103,260, White n=85,997",
+   "n": 449171,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "percentage points",
+   "value": 0.0202
+  },
+  {
+   "display": "+14.1%",
+   "en": "Controlled difference in prison sentence length, Black defendants vs White defendants (Model B); 95% CI +9.9% to +18.5%",
+   "es": "Diferencia controlada en la duración de la pena de prisión, acusados negros frente a blancos (Modelo B); IC 95% +9.9% a +18.5%",
+   "hi": 0.1849,
+   "id": "F-REGB-LOGM-BLACK",
+   "kind": "computed",
+   "lo": 0.0993,
+   "method": "OLS of log prison months; Model B; district-clustered SEs; Black n=104,223, White n=92,246",
+   "n": 471647,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "percent",
+   "value": 0.1413
+  },
+  {
+   "display": "+1.3 pts",
+   "en": "Controlled difference in the chance of a prison sentence, Black defendants vs White defendants (Model B); 95% CI +0.7 pts to +1.9 pts",
+   "es": "Diferencia controlada en la probabilidad de pena de prisión, acusados negros frente a blancos (Modelo B); IC 95% +0.7 pts a +1.9 pts",
+   "hi": 0.0188,
+   "id": "F-REGB-PRISON-BLACK",
+   "kind": "computed",
+   "lo": 0.007,
+   "method": "Linear probability model of prison imposed; Model B; district-clustered SEs; Black n=113,645, White n=106,458",
+   "n": 511189,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "percentage points",
+   "value": 0.0129
+  },
+  {
+   "display": "+16.0%",
+   "en": "Controlled difference in prison sentence length, Black men vs White men (Model B); 95% CI +12.1% to +20.0%",
+   "es": "Diferencia controlada en la duración de la pena de prisión, hombres negros frente a hombres blancos (Modelo B); IC 95% +12.1% a +20.0%",
+   "hi": 0.1997,
+   "id": "F-REGB-LOGM-BLACK-MEN",
+   "kind": "computed",
+   "lo": 0.1209,
+   "method": "OLS of log prison months; Model B; district-clustered SEs; Black n=96,165, White n=75,938",
+   "n": 420226,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "percent",
+   "value": 0.1596
+  },
+  {
+   "display": "+2.3 pts",
+   "en": "Controlled difference in the chance of a prison sentence, Black men vs White men (Model B); 95% CI +1.7 pts to +2.9 pts",
+   "es": "Diferencia controlada en la probabilidad de pena de prisión, hombres negros frente a hombres blancos (Modelo B); IC 95% +1.7 pts a +2.9 pts",
+   "hi": 0.0289,
+   "id": "F-REGB-PRISON-BLACK-MEN",
+   "kind": "computed",
+   "lo": 0.0167,
+   "method": "Linear probability model of prison imposed; Model B; district-clustered SEs; Black n=101,893, White n=85,554",
+   "n": 446614,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "percentage points",
+   "value": 0.0228
+  },
+  {
+   "display": "+13.6%",
+   "en": "Controlled difference in prison sentence length, Hispanic vs White defendants (Model B)",
+   "es": "Diferencia controlada en la duración de la pena, acusados hispanos frente a blancos (Modelo B)",
+   "hi": 0.2048,
+   "id": "F-REGB-LOGM-HISP",
+   "kind": "computed",
+   "lo": 0.0711,
+   "method": "Same model; Hispanic n=257,226",
+   "n": 471647,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "percent",
+   "value": 0.136
+  },
+  {
+   "display": "91.7%",
+   "en": "Prison rate, Black defendants, within the same offense type x criminal history cells",
+   "es": "Tasa de prisión, acusados negros, dentro de las mismas celdas de tipo de delito x historial penal",
+   "hi": null,
+   "id": "F-STD-PRISON_RATE-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization over 114 cells with n>=30 in both groups; weights = Black counts; coverage 99.2%",
+   "n": 114385,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9167
+  },
+  {
+   "display": "90.2%",
+   "en": "Prison rate, White defendants in the same cells (weighted to the Black cell mix)",
+   "es": "Tasa de prisión, acusados blancos en las mismas celdas (ponderado a la mezcla de celdas de acusados negros)",
+   "hi": null,
+   "id": "F-STD-PRISON_RATE-WHITE-vs-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization (reference group)",
+   "n": null,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9018
+  },
+  {
+   "display": "75.6",
+   "en": "Mean prison months, Black defendants, within the same offense type x criminal history cells",
+   "es": "Meses promedio de prisión, acusados negros, dentro de las mismas celdas de tipo de delito x historial penal",
+   "hi": null,
+   "id": "F-STD-MEAN_MONTHS-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization over 106 cells with n>=30 in both groups; weights = Black counts; coverage 98.9%",
+   "n": 104630,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 75.5683
+  },
+  {
+   "display": "70.0",
+   "en": "Mean prison months, White defendants in the same cells (weighted to the Black cell mix)",
+   "es": "Meses promedio de prisión, acusados blancos en las mismas celdas (ponderado a la mezcla de celdas de acusados negros)",
+   "hi": null,
+   "id": "F-STD-MEAN_MONTHS-WHITE-vs-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization (reference group)",
+   "n": null,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 70.0393
+  },
+  {
+   "display": "63.9",
+   "en": "Median prison months, Black defendants, within the same offense type x criminal history cells",
+   "es": "Mediana de meses de prisión, acusados negros, dentro de las mismas celdas de tipo de delito x historial penal",
+   "hi": null,
+   "id": "F-STD-MEDIAN_MONTHS-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization over 106 cells with n>=30 in both groups; weights = Black counts; coverage 98.9%",
+   "n": 104630,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 63.8545
+  },
+  {
+   "display": "58.4",
+   "en": "Median prison months, White defendants in the same cells (weighted to the Black cell mix)",
+   "es": "Mediana de meses de prisión, acusados blancos en las mismas celdas (ponderado a la mezcla de celdas de acusados negros)",
+   "hi": null,
+   "id": "F-STD-MEDIAN_MONTHS-WHITE-vs-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization (reference group)",
+   "n": null,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 58.4226
+  },
+  {
+   "display": "4.5%",
+   "en": "Share convicted at trial, Black defendants, within the same offense type x criminal history cells",
+   "es": "Proporción condenada en juicio, acusados negros, dentro de las mismas celdas de tipo de delito x historial penal",
+   "hi": null,
+   "id": "F-STD-TRIAL_SHARE-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization over 114 cells with n>=30 in both groups; weights = Black counts; coverage 99.2%",
+   "n": 114385,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0449
+  },
+  {
+   "display": "2.9%",
+   "en": "Share convicted at trial, White defendants in the same cells (weighted to the Black cell mix)",
+   "es": "Proporción condenada en juicio, acusados blancos en las mismas celdas (ponderado a la mezcla de celdas de acusados negros)",
+   "hi": null,
+   "id": "F-STD-TRIAL_SHARE-WHITE-vs-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization (reference group)",
+   "n": null,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.029
+  },
+  {
+   "display": "71.8%",
+   "en": "Share detained before sentencing, Black defendants, within the same offense type x criminal history cells",
+   "es": "Proporción detenida antes de la sentencia, acusados negros, dentro de las mismas celdas de tipo de delito x historial penal",
+   "hi": null,
+   "id": "F-STD-DETAINED_SHARE-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization over 111 cells with n>=30 in both groups; weights = Black counts; coverage 99.1%",
+   "n": 112301,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.7177
+  },
+  {
+   "display": "71.1%",
+   "en": "Share detained before sentencing, White defendants in the same cells (weighted to the Black cell mix)",
+   "es": "Proporción detenida antes de la sentencia, acusados blancos en las mismas celdas (ponderado a la mezcla de celdas de acusados negros)",
+   "hi": null,
+   "id": "F-STD-DETAINED_SHARE-WHITE-vs-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization (reference group)",
+   "n": null,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.7114
+  },
+  {
+   "display": "95.1%",
+   "en": "Prison rate, Hispanic defendants, within the same offense type x criminal history cells",
+   "es": "Tasa de prisión, acusados hispanos, dentro de las mismas celdas de tipo de delito x historial penal",
+   "hi": null,
+   "id": "F-STD-PRISON_RATE-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization over 92 cells with n>=30 in both groups; weights = Hispanic counts; coverage 99.6%",
+   "n": 270497,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.951
+  },
+  {
+   "display": "86.8%",
+   "en": "Prison rate, White defendants in the same cells (weighted to the Hispanic cell mix)",
+   "es": "Tasa de prisión, acusados blancos en las mismas celdas (ponderado a la mezcla de celdas de acusados hispanos)",
+   "hi": null,
+   "id": "F-STD-PRISON_RATE-WHITE-vs-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization (reference group)",
+   "n": null,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.8682
+  },
+  {
+   "display": "31.7",
+   "en": "Mean prison months, Hispanic defendants, within the same offense type x criminal history cells",
+   "es": "Meses promedio de prisión, acusados hispanos, dentro de las mismas celdas de tipo de delito x historial penal",
+   "hi": null,
+   "id": "F-STD-MEAN_MONTHS-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization over 90 cells with n>=30 in both groups; weights = Hispanic counts; coverage 99.6%",
+   "n": 257138,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 31.6677
+  },
+  {
+   "display": "32.3",
+   "en": "Mean prison months, White defendants in the same cells (weighted to the Hispanic cell mix)",
+   "es": "Meses promedio de prisión, acusados blancos en las mismas celdas (ponderado a la mezcla de celdas de acusados hispanos)",
+   "hi": null,
+   "id": "F-STD-MEAN_MONTHS-WHITE-vs-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization (reference group)",
+   "n": null,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 32.2683
+  },
+  {
+   "display": "25.0",
+   "en": "Median prison months, Hispanic defendants, within the same offense type x criminal history cells",
+   "es": "Mediana de meses de prisión, acusados hispanos, dentro de las mismas celdas de tipo de delito x historial penal",
+   "hi": null,
+   "id": "F-STD-MEDIAN_MONTHS-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization over 90 cells with n>=30 in both groups; weights = Hispanic counts; coverage 99.6%",
+   "n": 257138,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 25.0248
+  },
+  {
+   "display": "24.7",
+   "en": "Median prison months, White defendants in the same cells (weighted to the Hispanic cell mix)",
+   "es": "Mediana de meses de prisión, acusados blancos en las mismas celdas (ponderado a la mezcla de celdas de acusados hispanos)",
+   "hi": null,
+   "id": "F-STD-MEDIAN_MONTHS-WHITE-vs-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization (reference group)",
+   "n": null,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 24.7253
+  },
+  {
+   "display": "1.0%",
+   "en": "Share convicted at trial, Hispanic defendants, within the same offense type x criminal history cells",
+   "es": "Proporción condenada en juicio, acusados hispanos, dentro de las mismas celdas de tipo de delito x historial penal",
+   "hi": null,
+   "id": "F-STD-TRIAL_SHARE-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization over 92 cells with n>=30 in both groups; weights = Hispanic counts; coverage 99.6%",
+   "n": 270497,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0099
+  },
+  {
+   "display": "2.0%",
+   "en": "Share convicted at trial, White defendants in the same cells (weighted to the Hispanic cell mix)",
+   "es": "Proporción condenada en juicio, acusados blancos en las mismas celdas (ponderado a la mezcla de celdas de acusados hispanos)",
+   "hi": null,
+   "id": "F-STD-TRIAL_SHARE-WHITE-vs-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization (reference group)",
+   "n": null,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0196
+  },
+  {
+   "display": "86.8%",
+   "en": "Share detained before sentencing, Hispanic defendants, within the same offense type x criminal history cells",
+   "es": "Proporción detenida antes de la sentencia, acusados hispanos, dentro de las mismas celdas de tipo de delito x historial penal",
+   "hi": null,
+   "id": "F-STD-DETAINED_SHARE-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization over 92 cells with n>=30 in both groups; weights = Hispanic counts; coverage 99.6%",
+   "n": 257308,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.8684
+  },
+  {
+   "display": "66.1%",
+   "en": "Share detained before sentencing, White defendants in the same cells (weighted to the Hispanic cell mix)",
+   "es": "Proporción detenida antes de la sentencia, acusados blancos en las mismas celdas (ponderado a la mezcla de celdas de acusados hispanos)",
+   "hi": null,
+   "id": "F-STD-DETAINED_SHARE-WHITE-vs-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "Direct standardization (reference group)",
+   "n": null,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.6614
+  },
+  {
+   "display": "108,111",
+   "en": "Federal sentencing records, White defendants",
+   "es": "Registros de sentencias federales, acusados blancos",
+   "hi": null,
+   "id": "F-RAW-N-WHITE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 108111,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 108111
+  },
+  {
+   "display": "86.2%",
+   "en": "Prison rate, White defendants (raw, no controls)",
+   "es": "Tasa de prisión, acusados blancos (sin controles)",
+   "hi": null,
+   "id": "F-RAW-PRISON_RATE-WHITE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 108111,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.8624
+  },
+  {
+   "display": "77.0",
+   "en": "Mean prison months, White defendants (raw, no controls)",
+   "es": "Meses promedio de prisión, acusados blancos (sin controles)",
+   "hi": null,
+   "id": "F-RAW-MEAN_MONTHS-WHITE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 93240,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 76.9986
+  },
+  {
+   "display": "51.0",
+   "en": "Median prison months, White defendants (raw, no controls)",
+   "es": "Mediana de meses de prisión, acusados blancos (sin controles)",
+   "hi": null,
+   "id": "F-RAW-MEDIAN_MONTHS-WHITE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 93240,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 51.0
+  },
+  {
+   "display": "3.5%",
+   "en": "Share convicted at trial, White defendants (raw, no controls)",
+   "es": "Proporción condenada en juicio, acusados blancos (sin controles)",
+   "hi": null,
+   "id": "F-RAW-TRIAL_SHARE-WHITE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 108111,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0354
+  },
+  {
+   "display": "62.4%",
+   "en": "Share detained before sentencing, White defendants (raw, no controls)",
+   "es": "Proporción detenida antes de la sentencia, acusados blancos (sin controles)",
+   "hi": null,
+   "id": "F-RAW-DETAINED_SHARE-WHITE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 104825,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.6236
+  },
+  {
+   "display": "116,240",
+   "en": "Federal sentencing records, Black defendants",
+   "es": "Registros de sentencias federales, acusados negros",
+   "hi": null,
+   "id": "F-RAW-N-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 116240,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 116240
+  },
+  {
+   "display": "91.5%",
+   "en": "Prison rate, Black defendants (raw, no controls)",
+   "es": "Tasa de prisión, acusados negros (sin controles)",
+   "hi": null,
+   "id": "F-RAW-PRISON_RATE-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 116240,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9151
+  },
+  {
+   "display": "75.2",
+   "en": "Mean prison months, Black defendants (raw, no controls)",
+   "es": "Meses promedio de prisión, acusados negros (sin controles)",
+   "hi": null,
+   "id": "F-RAW-MEAN_MONTHS-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 106372,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 75.1973
+  },
+  {
+   "display": "57.0",
+   "en": "Median prison months, Black defendants (raw, no controls)",
+   "es": "Mediana de meses de prisión, acusados negros (sin controles)",
+   "hi": null,
+   "id": "F-RAW-MEDIAN_MONTHS-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 106372,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 57.0
+  },
+  {
+   "display": "4.5%",
+   "en": "Share convicted at trial, Black defendants (raw, no controls)",
+   "es": "Proporción condenada en juicio, acusados negros (sin controles)",
+   "hi": null,
+   "id": "F-RAW-TRIAL_SHARE-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 116240,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0447
+  },
+  {
+   "display": "71.8%",
+   "en": "Share detained before sentencing, Black defendants (raw, no controls)",
+   "es": "Proporción detenida antes de la sentencia, acusados negros (sin controles)",
+   "hi": null,
+   "id": "F-RAW-DETAINED_SHARE-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 113747,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.7183
+  },
+  {
+   "display": "273,179",
+   "en": "Federal sentencing records, Hispanic defendants",
+   "es": "Registros de sentencias federales, acusados hispanos",
+   "hi": null,
+   "id": "F-RAW-N-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 273179,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 273179
+  },
+  {
+   "display": "95.0%",
+   "en": "Prison rate, Hispanic defendants (raw, no controls)",
+   "es": "Tasa de prisión, acusados hispanos (sin controles)",
+   "hi": null,
+   "id": "F-RAW-PRISON_RATE-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 273179,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9505
+  },
+  {
+   "display": "31.6",
+   "en": "Mean prison months, Hispanic defendants (raw, no controls)",
+   "es": "Meses promedio de prisión, acusados hispanos (sin controles)",
+   "hi": null,
+   "id": "F-RAW-MEAN_MONTHS-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 259646,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 31.6343
+  },
+  {
+   "display": "12.0",
+   "en": "Median prison months, Hispanic defendants (raw, no controls)",
+   "es": "Mediana de meses de prisión, acusados hispanos (sin controles)",
+   "hi": null,
+   "id": "F-RAW-MEDIAN_MONTHS-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 259646,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 12.03
+  },
+  {
+   "display": "1.0%",
+   "en": "Share convicted at trial, Hispanic defendants (raw, no controls)",
+   "es": "Proporción condenada en juicio, acusados hispanos (sin controles)",
+   "hi": null,
+   "id": "F-RAW-TRIAL_SHARE-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 273179,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0099
+  },
+  {
+   "display": "86.8%",
+   "en": "Share detained before sentencing, Hispanic defendants (raw, no controls)",
+   "es": "Proporción detenida antes de la sentencia, acusados hispanos (sin controles)",
+   "hi": null,
+   "id": "F-RAW-DETAINED_SHARE-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 258622,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.8678
+  },
+  {
+   "display": "21,051",
+   "en": "Federal sentencing records, Other race defendants",
+   "es": "Registros de sentencias federales, acusados de otra raza",
+   "hi": null,
+   "id": "F-RAW-N-OTHER",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 21051,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 21051
+  },
+  {
+   "display": "86.9%",
+   "en": "Prison rate, Other race defendants (raw, no controls)",
+   "es": "Tasa de prisión, acusados de otra raza (sin controles)",
+   "hi": null,
+   "id": "F-RAW-PRISON_RATE-OTHER",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 21051,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.8693
+  },
+  {
+   "display": "60.5",
+   "en": "Mean prison months, Other race defendants (raw, no controls)",
+   "es": "Meses promedio de prisión, acusados de otra raza (sin controles)",
+   "hi": null,
+   "id": "F-RAW-MEAN_MONTHS-OTHER",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 18300,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 60.4536
+  },
+  {
+   "display": "33.0",
+   "en": "Median prison months, Other race defendants (raw, no controls)",
+   "es": "Mediana de meses de prisión, acusados de otra raza (sin controles)",
+   "hi": null,
+   "id": "F-RAW-MEDIAN_MONTHS-OTHER",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 18300,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 33.0
+  },
+  {
+   "display": "4.8%",
+   "en": "Share convicted at trial, Other race defendants (raw, no controls)",
+   "es": "Proporción condenada en juicio, acusados de otra raza (sin controles)",
+   "hi": null,
+   "id": "F-RAW-TRIAL_SHARE-OTHER",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 21051,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0475
+  },
+  {
+   "display": "62.4%",
+   "en": "Share detained before sentencing, Other race defendants (raw, no controls)",
+   "es": "Proporción detenida antes de la sentencia, acusados de otra raza (sin controles)",
+   "hi": null,
+   "id": "F-RAW-DETAINED_SHARE-OTHER",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 20383,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.6238
+  },
+  {
+   "display": "518,581",
+   "en": "Federal sentencing records with race recorded",
+   "es": "Registros de sentencias federales con raza registrada",
+   "hi": null,
+   "id": "F-N-WINDOW",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 518581,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 518581
+  },
+  {
+   "display": "471,647",
+   "en": "Prison sentences in the controlled sentence-length comparison (Model B): people sentenced to prison with complete records, all race groups",
+   "es": "Penas de prisión en la comparación controlada de duración (Modelo B): personas condenadas a prisión con registros completos, todos los grupos raciales",
+   "hi": null,
+   "id": "F-N-REGB-LOGM",
+   "kind": "computed",
+   "lo": null,
+   "method": "Rows used by the Model B log prison months regression (prison sentences of 1+ month; offense type, criminal history, district, sex, age, citizenship and final offense level recorded)",
+   "n": 471647,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 471647
+  },
+  {
+   "display": "104,223",
+   "en": "Black defendants in the Model B sentence-length comparison",
+   "es": "Acusados negros en la comparación de duración del Modelo B",
+   "hi": null,
+   "id": "F-N-REGB-LOGM-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 104223,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 104223
+  },
+  {
+   "display": "92,246",
+   "en": "White defendants in the Model B sentence-length comparison",
+   "es": "Acusados blancos en la comparación de duración del Modelo B",
+   "hi": null,
+   "id": "F-N-REGB-LOGM-WHITE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 92246,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 92246
+  },
+  {
+   "display": "97.6%",
+   "en": "Share of federal cases resolved by guilty plea (all defendants)",
+   "es": "Proporción de casos federales resueltos por declaración de culpabilidad",
+   "hi": null,
+   "id": "F-PLEA-SHARE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 524421,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9756
+  },
+  {
+   "display": "+5.0%",
+   "en": "Controlled sentence-length difference, Black vs White, FY2002 (Model B)",
+   "es": "Diferencia controlada en la duración de la pena, negros frente a blancos, FY2002 (Modelo B)",
+   "hi": 0.0781,
+   "id": "F-TREND-B-2002",
+   "kind": "computed",
+   "lo": 0.0223,
+   "method": "",
+   "n": 50665,
+   "period": "FY2002",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0498
+  },
+  {
+   "display": "+17.6%",
+   "en": "Controlled sentence-length difference, Black vs White, FY2025 (Model B)",
+   "es": "Diferencia controlada en la duración de la pena, negros frente a blancos, FY2025 (Modelo B)",
+   "hi": 0.2676,
+   "id": "F-TREND-B-2025",
+   "kind": "computed",
+   "lo": 0.0911,
+   "method": "",
+   "n": 59525,
+   "period": "FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.176
+  },
+  {
+   "display": "112,130",
+   "en": "Black defendants: U.S. citizen",
+   "es": "Acusados negros: U.S. citizen",
+   "hi": null,
+   "id": "C-N-US-CITIZEN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 112130,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 112130
+  },
+  {
+   "display": "91.6%",
+   "en": "Prison rate, Black defendants: U.S. citizen",
+   "es": "Tasa de prisión, acusados negros: U.S. citizen",
+   "hi": null,
+   "id": "C-PRISON-US-CITIZEN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 112130,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9158
+  },
+  {
+   "display": "76.3",
+   "en": "Mean prison months, Black defendants: U.S. citizen",
+   "es": "Meses promedio, acusados negros: U.S. citizen",
+   "hi": null,
+   "id": "C-MEAN-US-CITIZEN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 102686,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 76.3448
+  },
+  {
+   "display": "1,042",
+   "en": "Black defendants: Jamaica",
+   "es": "Acusados negros: Jamaica",
+   "hi": null,
+   "id": "C-N-JAMAICA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 1042,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 1042
+  },
+  {
+   "display": "95.8%",
+   "en": "Prison rate, Black defendants: Jamaica",
+   "es": "Tasa de prisión, acusados negros: Jamaica",
+   "hi": null,
+   "id": "C-PRISON-JAMAICA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 1042,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9578
+  },
+  {
+   "display": "42.5",
+   "en": "Mean prison months, Black defendants: Jamaica",
+   "es": "Meses promedio, acusados negros: Jamaica",
+   "hi": null,
+   "id": "C-MEAN-JAMAICA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 998,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 42.484
+  },
+  {
+   "display": "686",
+   "en": "Black defendants: Other non-citizen",
+   "es": "Acusados negros: Other non-citizen",
+   "hi": null,
+   "id": "C-N-OTHER-NON-CITIZEN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 686,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 686
+  },
+  {
+   "display": "91.8%",
+   "en": "Prison rate, Black defendants: Other non-citizen",
+   "es": "Tasa de prisión, acusados negros: Other non-citizen",
+   "hi": null,
+   "id": "C-PRISON-OTHER-NON-CITIZEN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 686,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9184
+  },
+  {
+   "display": "39.6",
+   "en": "Mean prison months, Black defendants: Other non-citizen",
+   "es": "Meses promedio, acusados negros: Other non-citizen",
+   "hi": null,
+   "id": "C-MEAN-OTHER-NON-CITIZEN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 630,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 39.5854
+  },
+  {
+   "display": "658",
+   "en": "Black defendants: Nigeria",
+   "es": "Acusados negros: Nigeria",
+   "hi": null,
+   "id": "C-N-NIGERIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 658,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 658
+  },
+  {
+   "display": "94.4%",
+   "en": "Prison rate, Black defendants: Nigeria",
+   "es": "Tasa de prisión, acusados negros: Nigeria",
+   "hi": null,
+   "id": "C-PRISON-NIGERIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 658,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9438
+  },
+  {
+   "display": "48.3",
+   "en": "Mean prison months, Black defendants: Nigeria",
+   "es": "Meses promedio, acusados negros: Nigeria",
+   "hi": null,
+   "id": "C-MEAN-NIGERIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 621,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 48.3273
+  },
+  {
+   "display": "334",
+   "en": "Black defendants: Haiti",
+   "es": "Acusados negros: Haiti",
+   "hi": null,
+   "id": "C-N-HAITI",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 334,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 334
+  },
+  {
+   "display": "92.2%",
+   "en": "Prison rate, Black defendants: Haiti",
+   "es": "Tasa de prisión, acusados negros: Haiti",
+   "hi": null,
+   "id": "C-PRISON-HAITI",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 334,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9222
+  },
+  {
+   "display": "46.0",
+   "en": "Mean prison months, Black defendants: Haiti",
+   "es": "Meses promedio, acusados negros: Haiti",
+   "hi": null,
+   "id": "C-MEAN-HAITI",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 308,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 46.0471
+  },
+  {
+   "display": "286",
+   "en": "Black defendants: Bahamas",
+   "es": "Acusados negros: Bahamas",
+   "hi": null,
+   "id": "C-N-BAHAMAS",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 286,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 286
+  },
+  {
+   "display": "98.6%",
+   "en": "Prison rate, Black defendants: Bahamas",
+   "es": "Tasa de prisión, acusados negros: Bahamas",
+   "hi": null,
+   "id": "C-PRISON-BAHAMAS",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 286,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.986
+  },
+  {
+   "display": "34.0",
+   "en": "Mean prison months, Black defendants: Bahamas",
+   "es": "Meses promedio, acusados negros: Bahamas",
+   "hi": null,
+   "id": "C-MEAN-BAHAMAS",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 282,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 34.0274
+  },
+  {
+   "display": "153",
+   "en": "Black defendants: Ghana",
+   "es": "Acusados negros: Ghana",
+   "hi": null,
+   "id": "C-N-GHANA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 153,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 153
+  },
+  {
+   "display": "90.8%",
+   "en": "Prison rate, Black defendants: Ghana",
+   "es": "Tasa de prisión, acusados negros: Ghana",
+   "hi": null,
+   "id": "C-PRISON-GHANA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 153,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9085
+  },
+  {
+   "display": "41.9",
+   "en": "Mean prison months, Black defendants: Ghana",
+   "es": "Meses promedio, acusados negros: Ghana",
+   "hi": null,
+   "id": "C-MEAN-GHANA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 139,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 41.8596
+  },
+  {
+   "display": "94",
+   "en": "Black defendants: Liberia",
+   "es": "Acusados negros: Liberia",
+   "hi": null,
+   "id": "C-N-LIBERIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 94,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 94
+  },
+  {
+   "display": "91.5%",
+   "en": "Prison rate, Black defendants: Liberia",
+   "es": "Tasa de prisión, acusados negros: Liberia",
+   "hi": null,
+   "id": "C-PRISON-LIBERIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 94,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9149
+  },
+  {
+   "display": "46.2",
+   "en": "Mean prison months, Black defendants: Liberia",
+   "es": "Meses promedio, acusados negros: Liberia",
+   "hi": null,
+   "id": "C-MEAN-LIBERIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 86,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 46.1516
+  },
+  {
+   "display": "91",
+   "en": "Black defendants: Trinidad and Tobago",
+   "es": "Acusados negros: Trinidad and Tobago",
+   "hi": null,
+   "id": "C-N-TRINIDAD-AND-TOBAGO",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 91,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 91
+  },
+  {
+   "display": "94.5%",
+   "en": "Prison rate, Black defendants: Trinidad and Tobago",
+   "es": "Tasa de prisión, acusados negros: Trinidad and Tobago",
+   "hi": null,
+   "id": "C-PRISON-TRINIDAD-AND-TOBAGO",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 91,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9451
+  },
+  {
+   "display": "47.1",
+   "en": "Mean prison months, Black defendants: Trinidad and Tobago",
+   "es": "Meses promedio, acusados negros: Trinidad and Tobago",
+   "hi": null,
+   "id": "C-MEAN-TRINIDAD-AND-TOBAGO",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 86,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 47.118
+  },
+  {
+   "display": "89",
+   "en": "Black defendants: Guyana",
+   "es": "Acusados negros: Guyana",
+   "hi": null,
+   "id": "C-N-GUYANA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 89,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 89
+  },
+  {
+   "display": "95.5%",
+   "en": "Prison rate, Black defendants: Guyana",
+   "es": "Tasa de prisión, acusados negros: Guyana",
+   "hi": null,
+   "id": "C-PRISON-GUYANA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 89,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9551
+  },
+  {
+   "display": "38.7",
+   "en": "Mean prison months, Black defendants: Guyana",
+   "es": "Meses promedio, acusados negros: Guyana",
+   "hi": null,
+   "id": "C-MEAN-GUYANA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 85,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 38.6631
+  },
+  {
+   "display": "60",
+   "en": "Black defendants: Great Britain",
+   "es": "Acusados negros: Great Britain",
+   "hi": null,
+   "id": "C-N-GREAT-BRITAIN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 60,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 60
+  },
+  {
+   "display": "95.0%",
+   "en": "Prison rate, Black defendants: Great Britain",
+   "es": "Tasa de prisión, acusados negros: Great Britain",
+   "hi": null,
+   "id": "C-PRISON-GREAT-BRITAIN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 60,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.95
+  },
+  {
+   "display": "43.9",
+   "en": "Mean prison months, Black defendants: Great Britain",
+   "es": "Meses promedio, acusados negros: Great Britain",
+   "hi": null,
+   "id": "C-MEAN-GREAT-BRITAIN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 57,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 43.9444
+  },
+  {
+   "display": "56",
+   "en": "Black defendants: Sudan",
+   "es": "Acusados negros: Sudan",
+   "hi": null,
+   "id": "C-N-SUDAN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 56,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 56
+  },
+  {
+   "display": "100.0%",
+   "en": "Prison rate, Black defendants: Sudan",
+   "es": "Tasa de prisión, acusados negros: Sudan",
+   "hi": null,
+   "id": "C-PRISON-SUDAN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 56,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 1.0
+  },
+  {
+   "display": "81.1",
+   "en": "Mean prison months, Black defendants: Sudan",
+   "es": "Meses promedio, acusados negros: Sudan",
+   "hi": null,
+   "id": "C-MEAN-SUDAN",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 56,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 81.1348
+  },
+  {
+   "display": "47",
+   "en": "Black defendants: Cameroon",
+   "es": "Acusados negros: Cameroon",
+   "hi": null,
+   "id": "C-N-CAMEROON",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 47,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 47
+  },
+  {
+   "display": "93.6%",
+   "en": "Prison rate, Black defendants: Cameroon",
+   "es": "Tasa de prisión, acusados negros: Cameroon",
+   "hi": null,
+   "id": "C-PRISON-CAMEROON",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 47,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9362
+  },
+  {
+   "display": "31.6",
+   "en": "Mean prison months, Black defendants: Cameroon",
+   "es": "Meses promedio, acusados negros: Cameroon",
+   "hi": null,
+   "id": "C-MEAN-CAMEROON",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 44,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 31.5575
+  },
+  {
+   "display": "46",
+   "en": "Black defendants: Kenya",
+   "es": "Acusados negros: Kenya",
+   "hi": null,
+   "id": "C-N-KENYA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 46,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 46
+  },
+  {
+   "display": "87.0%",
+   "en": "Prison rate, Black defendants: Kenya",
+   "es": "Tasa de prisión, acusados negros: Kenya",
+   "hi": null,
+   "id": "C-PRISON-KENYA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 46,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.8696
+  },
+  {
+   "display": "61.1",
+   "en": "Mean prison months, Black defendants: Kenya",
+   "es": "Meses promedio, acusados negros: Kenya",
+   "hi": null,
+   "id": "C-MEAN-KENYA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 40,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 61.1255
+  },
+  {
+   "display": "41",
+   "en": "Black defendants: Dominican Republic",
+   "es": "Acusados negros: Dominican Republic",
+   "hi": null,
+   "id": "C-N-DOMINICAN-REPUBLIC",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 41,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 41
+  },
+  {
+   "display": "95.1%",
+   "en": "Prison rate, Black defendants: Dominican Republic",
+   "es": "Tasa de prisión, acusados negros: Dominican Republic",
+   "hi": null,
+   "id": "C-PRISON-DOMINICAN-REPUBLIC",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 41,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9512
+  },
+  {
+   "display": "36.5",
+   "en": "Mean prison months, Black defendants: Dominican Republic",
+   "es": "Meses promedio, acusados negros: Dominican Republic",
+   "hi": null,
+   "id": "C-MEAN-DOMINICAN-REPUBLIC",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 39,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 36.5346
+  },
+  {
+   "display": "39",
+   "en": "Black defendants: Somalia",
+   "es": "Acusados negros: Somalia",
+   "hi": null,
+   "id": "C-N-SOMALIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 39,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 39
+  },
+  {
+   "display": "79.5%",
+   "en": "Prison rate, Black defendants: Somalia",
+   "es": "Tasa de prisión, acusados negros: Somalia",
+   "hi": null,
+   "id": "C-PRISON-SOMALIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 39,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.7949
+  },
+  {
+   "display": "78.9",
+   "en": "Mean prison months, Black defendants: Somalia",
+   "es": "Meses promedio, acusados negros: Somalia",
+   "hi": null,
+   "id": "C-MEAN-SOMALIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 31,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 78.9474
+  },
+  {
+   "display": "38",
+   "en": "Black defendants: Sierra Leone",
+   "es": "Acusados negros: Sierra Leone",
+   "hi": null,
+   "id": "C-N-SIERRA-LEONE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 38,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 38
+  },
+  {
+   "display": "94.7%",
+   "en": "Prison rate, Black defendants: Sierra Leone",
+   "es": "Tasa de prisión, acusados negros: Sierra Leone",
+   "hi": null,
+   "id": "C-PRISON-SIERRA-LEONE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 38,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9474
+  },
+  {
+   "display": "41.8",
+   "en": "Mean prison months, Black defendants: Sierra Leone",
+   "es": "Meses promedio, acusados negros: Sierra Leone",
+   "hi": null,
+   "id": "C-MEAN-SIERRA-LEONE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 36,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 41.8253
+  },
+  {
+   "display": "37",
+   "en": "Black defendants: Ethiopia",
+   "es": "Acusados negros: Ethiopia",
+   "hi": null,
+   "id": "C-N-ETHIOPIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 37,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 37
+  },
+  {
+   "display": "86.5%",
+   "en": "Prison rate, Black defendants: Ethiopia",
+   "es": "Tasa de prisión, acusados negros: Ethiopia",
+   "hi": null,
+   "id": "C-PRISON-ETHIOPIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 37,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.8649
+  },
+  {
+   "display": "63.3",
+   "en": "Mean prison months, Black defendants: Ethiopia",
+   "es": "Meses promedio, acusados negros: Ethiopia",
+   "hi": null,
+   "id": "C-MEAN-ETHIOPIA",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 32,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 63.3103
+  },
+  {
+   "display": "+20.3%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Bahamas; 95% CI +0.9% to +43.4%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Bahamas; IC 95% +0.9% a +43.4%",
+   "hi": 0.4341,
+   "id": "C-REG-BAHAMAS",
+   "kind": "computed",
+   "lo": 0.0091,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 280,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.203
+  },
+  {
+   "display": "+43.0%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Cameroon; 95% CI +1.1% to +102.2%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Cameroon; IC 95% +1.1% a +102.2%",
+   "hi": 1.0216,
+   "id": "C-REG-CAMEROON",
+   "kind": "computed",
+   "lo": 0.0115,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 44,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.4299
+  },
+  {
+   "display": "-19.4%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Dominican Republic; 95% CI -49.4% to +28.3%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Dominican Republic; IC 95% -49.4% a +28.3%",
+   "hi": 0.2834,
+   "id": "C-REG-DOMINICAN-REPUBLIC",
+   "kind": "computed",
+   "lo": -0.4943,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 39,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": -0.1944
+  },
+  {
+   "display": "-25.3%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Ethiopia; 95% CI -62.0% to +46.8%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Ethiopia; IC 95% -62.0% a +46.8%",
+   "hi": 0.4683,
+   "id": "C-REG-ETHIOPIA",
+   "kind": "computed",
+   "lo": -0.6195,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 32,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": -0.2526
+  },
+  {
+   "display": "+49.8%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Ghana; 95% CI +11.9% to +100.6%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Ghana; IC 95% +11.9% a +100.6%",
+   "hi": 1.0059,
+   "id": "C-REG-GHANA",
+   "kind": "computed",
+   "lo": 0.1193,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 136,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.4984
+  },
+  {
+   "display": "-19.7%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Great Britain; 95% CI -52.4% to +35.5%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Great Britain; IC 95% -52.4% a +35.5%",
+   "hi": 0.3554,
+   "id": "C-REG-GREAT-BRITAIN",
+   "kind": "computed",
+   "lo": -0.5237,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 57,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": -0.1965
+  },
+  {
+   "display": "-0.2%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Guyana; 95% CI -23.1% to +29.4%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Guyana; IC 95% -23.1% a +29.4%",
+   "hi": 0.2944,
+   "id": "C-REG-GUYANA",
+   "kind": "computed",
+   "lo": -0.2311,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 85,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": -0.0024
+  },
+  {
+   "display": "+5.1%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Haiti; 95% CI -18.3% to +35.2%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Haiti; IC 95% -18.3% a +35.2%",
+   "hi": 0.3524,
+   "id": "C-REG-HAITI",
+   "kind": "computed",
+   "lo": -0.1832,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 297,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.051
+  },
+  {
+   "display": "+7.8%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Jamaica; 95% CI -7.5% to +25.8%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Jamaica; IC 95% -7.5% a +25.8%",
+   "hi": 0.2576,
+   "id": "C-REG-JAMAICA",
+   "kind": "computed",
+   "lo": -0.0753,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 981,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0783
+  },
+  {
+   "display": "+11.7%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Kenya; 95% CI -30.1% to +78.6%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Kenya; IC 95% -30.1% a +78.6%",
+   "hi": 0.786,
+   "id": "C-REG-KENYA",
+   "kind": "computed",
+   "lo": -0.3013,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 40,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.1171
+  },
+  {
+   "display": "-9.1%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Liberia; 95% CI -39.1% to +35.7%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Liberia; IC 95% -39.1% a +35.7%",
+   "hi": 0.3573,
+   "id": "C-REG-LIBERIA",
+   "kind": "computed",
+   "lo": -0.3911,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 86,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": -0.0909
+  },
+  {
+   "display": "+41.7%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Nigeria; 95% CI +18.1% to +69.9%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Nigeria; IC 95% +18.1% a +69.9%",
+   "hi": 0.6989,
+   "id": "C-REG-NIGERIA",
+   "kind": "computed",
+   "lo": 0.1813,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 618,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.4167
+  },
+  {
+   "display": "+0.1%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Other non-citizen; 95% CI -19.2% to +24.1%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Other non-citizen; IC 95% -19.2% a +24.1%",
+   "hi": 0.241,
+   "id": "C-REG-OTHER-NON-CITIZEN",
+   "kind": "computed",
+   "lo": -0.1921,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 597,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0013
+  },
+  {
+   "display": "+7.3%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Sierra Leone; 95% CI -23.1% to +49.8%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Sierra Leone; IC 95% -23.1% a +49.8%",
+   "hi": 0.4976,
+   "id": "C-REG-SIERRA-LEONE",
+   "kind": "computed",
+   "lo": -0.2307,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 34,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0733
+  },
+  {
+   "display": "+52.2%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Somalia; 95% CI -10.0% to +157.2%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Somalia; IC 95% -10.0% a +157.2%",
+   "hi": 1.572,
+   "id": "C-REG-SOMALIA",
+   "kind": "computed",
+   "lo": -0.0995,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 31,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.5219
+  },
+  {
+   "display": "+37.7%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Sudan; 95% CI +16.4% to +62.9%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Sudan; IC 95% +16.4% a +62.9%",
+   "hi": 0.6293,
+   "id": "C-REG-SUDAN",
+   "kind": "computed",
+   "lo": 0.1643,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 56,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.3773
+  },
+  {
+   "display": "-6.4%",
+   "en": "Controlled sentence-length difference vs Black U.S. citizens: Trinidad and Tobago; 95% CI -44.9% to +59.1%",
+   "es": "Diferencia controlada frente a ciudadanos negros de EE. UU.: Trinidad and Tobago; IC 95% -44.9% a +59.1%",
+   "hi": 0.5914,
+   "id": "C-REG-TRINIDAD-AND-TOBAGO",
+   "kind": "computed",
+   "lo": -0.4489,
+   "method": "Black defendants only; OLS of log prison months with offense type, offense level, criminal history, district, year, sex, age; reference = U.S. citizens",
+   "n": 82,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": -0.0635
+  },
+  {
+   "display": "81.1%",
+   "en": "Estimated share of Black adult U.S. citizens who are U.S.-born with both parents U.S.-born (FBA proxy); range 77.4%-83.6%",
+   "es": "Proporción estimada de ciudadanos negros adultos nacidos en EE. UU. con ambos padres nacidos en EE. UU. (indicador FBA); rango 77.4%-83.6%",
+   "hi": 0.8356,
+   "id": "E-FBA-SHARE",
+   "kind": "estimate",
+   "lo": 0.7741,
+   "method": "Black alone (PRDTRACE=2) U.S. citizens (PRCITSHP 1-4) age 18+, CPS ASEC 2022-2026 pooled (each year weighted equally, MARSUPWT within year). Proxy: born in the U.S. with both parents born in the U.S. Range: 90% interval from the Kish effective sample size x design factor 1.5, widened to cover every single-year estimate and the 18-64 sensitivity universe.",
+   "n": 61043,
+   "period": "CPS ASEC 2022-2026",
+   "source": [
+    "census-cps"
+   ],
+   "unit": "",
+   "value": 0.8112
+  },
+  {
+   "display": "~90,961",
+   "en": "Illustrative estimate of FBA defendants among 112,130 Black U.S.-citizen federal defendants, IF they mirror the adult population; range 86,803-93,700",
+   "es": "Estimación ilustrativa de acusados FBA entre 112,130 acusados federales negros ciudadanos, SI reflejaran a la población adulta; rango 86,803-93,700",
+   "hi": 93700,
+   "id": "E-FBA-DEFENDANTS",
+   "kind": "estimate",
+   "lo": 86803,
+   "method": "E-FBA-SHARE x Black U.S.-citizen defendants (assumption: same composition as the population)",
+   "n": 112130,
+   "period": "FY2018-FY2025",
+   "source": [
+    "census-cps",
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 90961
+  },
+  {
+   "display": "+6.5%",
+   "en": "Wisconsin federal courts (Eastern + Western districts): controlled Black-White difference (sentence length, Model B); 95% CI +1.0 to +12.4",
+   "es": "Tribunales federales de Wisconsin (distritos Este y Oeste): diferencia controlada negros-blancos (duración de la pena, Modelo B); IC 95% +1.0 a +12.4",
+   "hi": 0.1242,
+   "id": "W-FED-LOGM-BLACK",
+   "kind": "computed",
+   "lo": 0.0098,
+   "method": "Black n=1,356, White n=852",
+   "n": 3026,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.0654
+  },
+  {
+   "display": "-1.4 pts",
+   "en": "Wisconsin federal courts (Eastern + Western districts): controlled Black-White difference (chance of prison, Model B); 95% CI -2.6 to -0.2",
+   "es": "Tribunales federales de Wisconsin (distritos Este y Oeste): diferencia controlada negros-blancos (probabilidad de prisión, Modelo B); IC 95% -2.6 a -0.2",
+   "hi": -0.0023,
+   "id": "W-FED-PRISON-BLACK",
+   "kind": "computed",
+   "lo": -0.0258,
+   "method": "Black n=1,533, White n=1,001",
+   "n": 3419,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": -0.0141
+  },
+  {
+   "display": "1,012",
+   "en": "Wisconsin federal sentencing records, White defendants",
+   "es": "Registros de sentencias federales en Wisconsin, acusados blancos",
+   "hi": null,
+   "id": "W-FED-N-WHITE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 1012,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 1012
+  },
+  {
+   "display": "84.9%",
+   "en": "Wisconsin federal courts: prison rate, White defendants (raw)",
+   "es": "Tribunales federales de Wisconsin: tasa de prisión, acusados blancos (sin controles)",
+   "hi": null,
+   "id": "W-FED-PRISON_RATE-WHITE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 1012,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.8488
+  },
+  {
+   "display": "74.1",
+   "en": "Wisconsin federal courts: mean prison months, White defendants (raw)",
+   "es": "Tribunales federales de Wisconsin: meses promedio de prisión, acusados blancos (sin controles)",
+   "hi": null,
+   "id": "W-FED-MEAN_MONTHS-WHITE",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 859,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 74.0557
+  },
+  {
+   "display": "1,542",
+   "en": "Wisconsin federal sentencing records, Black defendants",
+   "es": "Registros de sentencias federales en Wisconsin, acusados negros",
+   "hi": null,
+   "id": "W-FED-N-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 1542,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 1542
+  },
+  {
+   "display": "88.5%",
+   "en": "Wisconsin federal courts: prison rate, Black defendants (raw)",
+   "es": "Tribunales federales de Wisconsin: tasa de prisión, acusados negros (sin controles)",
+   "hi": null,
+   "id": "W-FED-PRISON_RATE-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 1542,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.8852
+  },
+  {
+   "display": "70.5",
+   "en": "Wisconsin federal courts: mean prison months, Black defendants (raw)",
+   "es": "Tribunales federales de Wisconsin: meses promedio de prisión, acusados negros (sin controles)",
+   "hi": null,
+   "id": "W-FED-MEAN_MONTHS-BLACK",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 1365,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 70.5309
+  },
+  {
+   "display": "633",
+   "en": "Wisconsin federal sentencing records, Hispanic defendants",
+   "es": "Registros de sentencias federales en Wisconsin, acusados hispanos",
+   "hi": null,
+   "id": "W-FED-N-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 633,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 633
+  },
+  {
+   "display": "92.7%",
+   "en": "Wisconsin federal courts: prison rate, Hispanic defendants (raw)",
+   "es": "Tribunales federales de Wisconsin: tasa de prisión, acusados hispanos (sin controles)",
+   "hi": null,
+   "id": "W-FED-PRISON_RATE-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 633,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.9273
+  },
+  {
+   "display": "45.1",
+   "en": "Wisconsin federal courts: mean prison months, Hispanic defendants (raw)",
+   "es": "Tribunales federales de Wisconsin: meses promedio de prisión, acusados hispanos (sin controles)",
+   "hi": null,
+   "id": "W-FED-MEAN_MONTHS-HISP",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 587,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 45.1262
+  },
+  {
+   "display": "262",
+   "en": "Wisconsin federal sentencing records, Other race defendants",
+   "es": "Registros de sentencias federales en Wisconsin, acusados de otra raza",
+   "hi": null,
+   "id": "W-FED-N-OTHER",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 262,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 262
+  },
+  {
+   "display": "91.6%",
+   "en": "Wisconsin federal courts: prison rate, Other race defendants (raw)",
+   "es": "Tribunales federales de Wisconsin: tasa de prisión, acusados de otra raza (sin controles)",
+   "hi": null,
+   "id": "W-FED-PRISON_RATE-OTHER",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 262,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 0.916
+  },
+  {
+   "display": "58.9",
+   "en": "Wisconsin federal courts: mean prison months, Other race defendants (raw)",
+   "es": "Tribunales federales de Wisconsin: meses promedio de prisión, acusados de otra raza (sin controles)",
+   "hi": null,
+   "id": "W-FED-MEAN_MONTHS-OTHER",
+   "kind": "computed",
+   "lo": null,
+   "method": "",
+   "n": 240,
+   "period": "FY2018-FY2025",
+   "source": [
+    "ussc-datafiles"
+   ],
+   "unit": "",
+   "value": 58.8963
+  },
+  {
+   "display": "19.1%",
+   "en": "Black men's sentences were 19.1% longer than similarly situated White men's (USSC, FY2012-FY2016 period)",
+   "es": "Las sentencias de los hombres negros fueron un 19.1% más largas que las de hombres blancos en situación similar (USSC, período FY2012-FY2016)",
+   "hi": null,
+   "id": "P-USSC17-BM-LONGER",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"19.1 percent longer\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "ussc-2017"
+   ],
+   "unit": "%",
+   "value": 19.1
+  },
+  {
+   "display": "13.4%",
+   "en": "Black men received sentences 13.4% longer than White men, all sentences, FY2017-FY2021 (USSC 2023)",
+   "es": "Los hombres negros recibieron sentencias un 13.4% más largas que los hombres blancos, todas las sentencias, FY2017-FY2021 (USSC 2023)",
+   "hi": null,
+   "id": "P-USSC23-BM-LONGER",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"13.4 percent longer\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "ussc-2023"
+   ],
+   "unit": "%",
+   "value": 13.4
+  },
+  {
+   "display": "23.4%",
+   "en": "Black men were 23.4% less likely than White men to receive a probation-only sentence (USSC 2023)",
+   "es": "Los hombres negros tuvieron un 23.4% menos de probabilidad que los hombres blancos de recibir solo libertad condicional (USSC 2023)",
+   "hi": null,
+   "id": "P-USSC23-BM-PROBATION",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Black males were 23.4 percent less likely\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "ussc-2023"
+   ],
+   "unit": "%",
+   "value": 23.4
+  },
+  {
+   "display": "4.7%",
+   "en": "Among men sentenced to incarceration, Black men's terms were 4.7% longer than White men's (USSC 2023)",
+   "es": "Entre los hombres condenados a prisión, las penas de los hombres negros fueron un 4.7% más largas (USSC 2023)",
+   "hi": null,
+   "id": "P-USSC23-BM-INCARC-LONGER",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"males received lengths of incarceration 4.7\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "ussc-2023"
+   ],
+   "unit": "%",
+   "value": 4.7
+  },
+  {
+   "display": "1.75x",
+   "en": "Odds that Black federal arrestees faced a charge carrying a mandatory minimum, vs comparable White arrestees",
+   "es": "Probabilidad (odds) de que los arrestados negros enfrentaran un cargo con pena mínima obligatoria, frente a arrestados blancos comparables",
+   "hi": null,
+   "id": "P-RS14-MANDMIN-ODDS",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"the odds of black arrestees facing such a charge are 1.75 times higher\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "rehavi-starr"
+   ],
+   "unit": "x",
+   "value": 1.75
+  },
+  {
+   "display": "10%",
+   "en": "Black federal defendants' sentences almost 10% longer than comparable White arrestees for the same crimes",
+   "es": "Sentencias federales casi un 10% más largas para personas negras que para blancos comparables arrestados por los mismos delitos",
+   "hi": null,
+   "id": "P-RS14-LONGER",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"almost 10 percent longer\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "rehavi-starr"
+   ],
+   "unit": "%",
+   "value": 10
+  },
+  {
+   "display": "3,931,924",
+   "en": "Arrestees reported to NIBRS, 2019 (all races)",
+   "es": "Personas arrestadas reportadas a NIBRS, 2019 (todas las razas)",
+   "hi": null,
+   "id": "P-NIBRS19-TOTAL",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Total 3,931,924 2,676,427 1,039,897\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "fbi-nibrs-2019"
+   ],
+   "unit": "arrestees",
+   "value": 3931924
+  },
+  {
+   "display": "1,039,897",
+   "en": "Black or African American arrestees reported to NIBRS, 2019",
+   "es": "Personas negras o afroamericanas arrestadas reportadas a NIBRS, 2019",
+   "hi": null,
+   "id": "P-NIBRS19-BLACK",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Total 3,931,924 2,676,427 1,039,897\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "fbi-nibrs-2019"
+   ],
+   "unit": "arrestees",
+   "value": 1039897
+  },
+  {
+   "display": "2,676,427",
+   "en": "White arrestees reported to NIBRS, 2019",
+   "es": "Personas blancas arrestadas reportadas a NIBRS, 2019",
+   "hi": null,
+   "id": "P-NIBRS19-WHITE",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Total 3,931,924 2,676,427 1,039,897\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "fbi-nibrs-2019"
+   ],
+   "unit": "arrestees",
+   "value": 2676427
+  },
+  {
+   "display": "1.5%",
+   "en": "Share of petitioned delinquency cases judicially waived to criminal court, Black youth, 2022",
+   "es": "Porcentaje de casos de delincuencia con petición transferidos por un juez a tribunal penal, jóvenes negros, 2022",
+   "hi": null,
+   "id": "P-JCS22-WAIVE-BLACK",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Delinquency 0.7% 1.5% 0.9% 0.4% 0.5%\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "ojjdp-jcs-2022"
+   ],
+   "unit": "%",
+   "value": 1.5
+  },
+  {
+   "display": "0.7%",
+   "en": "Same, White youth, 2022",
+   "es": "Lo mismo, jóvenes blancos, 2022",
+   "hi": null,
+   "id": "P-JCS22-WAIVE-WHITE",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Delinquency 0.7% 1.5% 0.9% 0.4% 0.5%\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "ojjdp-jcs-2022"
+   ],
+   "unit": "%",
+   "value": 0.7
+  },
+  {
+   "display": "0.9%",
+   "en": "Same, Hispanic youth, 2022",
+   "es": "Lo mismo, jóvenes hispanos, 2022",
+   "hi": null,
+   "id": "P-JCS22-WAIVE-HISP",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Delinquency 0.7% 1.5% 0.9% 0.4% 0.5%\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "ojjdp-jcs-2022"
+   ],
+   "unit": "%",
+   "value": 0.9
+  },
+  {
+   "display": "2.9%",
+   "en": "Person-offense cases judicially waived, Black youth, 2022",
+   "es": "Casos de delitos contra personas transferidos por un juez, jóvenes negros, 2022",
+   "hi": null,
+   "id": "P-JCS22-WAIVE-PERSON-BLACK",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"2.9% among Black youth\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "ojjdp-jcs-2022"
+   ],
+   "unit": "%",
+   "value": 2.9
+  },
+  {
+   "display": "1.1%",
+   "en": "Person-offense cases judicially waived, White youth, 2022",
+   "es": "Casos de delitos contra personas transferidos por un juez, jóvenes blancos, 2022",
+   "hi": null,
+   "id": "P-JCS22-WAIVE-PERSON-WHITE",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"1.1% among White youth\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "ojjdp-jcs-2022"
+   ],
+   "unit": "%",
+   "value": 1.1
+  },
+  {
+   "display": "1,218",
+   "en": "Black adults imprisoned (sentence > 1 year) per 100,000 Black adult residents, yearend 2023",
+   "es": "Adultos negros en prisión (condena > 1 año) por cada 100,000 residentes adultos negros, fin de 2023",
+   "hi": null,
+   "id": "P-BJS23-BLACK-RATE",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"black adults (1,218 per 100,000)\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "bjs-p23"
+   ],
+   "unit": "per 100,000 adults",
+   "value": 1218
+  },
+  {
+   "display": "231",
+   "en": "White adults imprisoned per 100,000 White adult residents, yearend 2023",
+   "es": "Adultos blancos en prisión por cada 100,000 residentes adultos blancos, fin de 2023",
+   "hi": null,
+   "id": "P-BJS23-WHITE-RATE",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"white adults (231 per\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "bjs-p23"
+   ],
+   "unit": "per 100,000 adults",
+   "value": 231
+  },
+  {
+   "display": "606",
+   "en": "Hispanic adults imprisoned per 100,000 Hispanic adult residents, yearend 2023",
+   "es": "Adultos hispanos en prisión por cada 100,000 residentes adultos hispanos, fin de 2023",
+   "hi": null,
+   "id": "P-BJS23-HISP-RATE",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Hispanic adults (606 per\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "bjs-p23"
+   ],
+   "unit": "per 100,000 adults",
+   "value": 606
+  },
+  {
+   "display": "178,910",
+   "en": "Wisconsin felony convictions analyzed, 2009-2018",
+   "es": "Condenas por delitos graves analizadas en Wisconsin, 2009-2018",
+   "hi": null,
+   "id": "P-WI-CASES",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"178,910 relevant felony convictions\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "wi-courts-2020"
+   ],
+   "unit": "felony convictions",
+   "value": 178910
+  },
+  {
+   "display": "28%",
+   "en": "Black men more likely than White men to receive a prison sentence, after controls (study reports 28% higher odds)",
+   "es": "Mayor probabilidad de pena de prisión para hombres negros frente a hombres blancos, tras controles (el estudio reporta 28% más de probabilidad)",
+   "hi": null,
+   "id": "P-WI-BM-PRISON",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Black men are 28% more likely to receive prison sentences than White men\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "wi-courts-2020"
+   ],
+   "unit": "%",
+   "value": 28
+  },
+  {
+   "display": "",
+   "en": "Once sentenced to prison, Black and White men received similar sentence lengths",
+   "es": "Una vez condenados a prisión, hombres negros y blancos recibieron penas de duración similar",
+   "hi": null,
+   "id": "P-WI-BM-LENGTH",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Once sentenced to prison, Black and White men receive similar sentence lengths\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "wi-courts-2020"
+   ],
+   "unit": "text",
+   "value": null
+  },
+  {
+   "display": "2x",
+   "en": "Wisconsin, 2024: Black youth twice as likely as White youth to be waived to adult court when petitioned",
+   "es": "Wisconsin, 2024: jóvenes negros con el doble de probabilidad que jóvenes blancos de ser transferidos a tribunal de adultos",
+   "hi": null,
+   "id": "P-WI-GJJC-WAIVE",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Black youth were twice as likely as White youth to be waived to adult court when petitioned\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "wi-gjjc"
+   ],
+   "unit": "x",
+   "value": 2
+  },
+  {
+   "display": "17",
+   "en": "Wisconsin criminal law treats all 17-year-olds as adults (one of three states)",
+   "es": "La ley penal de Wisconsin trata como adultos a todos los jóvenes de 17 años (uno de tres estados)",
+   "hi": null,
+   "id": "P-WI-17",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Criminal law treats all 17-year-olds as adults\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "wi-im-2023-03"
+   ],
+   "unit": "age",
+   "value": 17
+  },
+  {
+   "display": "1 in 36",
+   "en": "One in 36 Black Wisconsin residents in prison (highest Black imprisonment rate of any state)",
+   "es": "Uno de cada 36 residentes negros de Wisconsin en prisión (la tasa más alta de cualquier estado)",
+   "hi": null,
+   "id": "P-SP-WI-1IN36",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"one of every 36 Black Wisconsinites is in prison\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "sp-color-of-justice"
+   ],
+   "unit": "1 in N",
+   "value": 36
+  },
+  {
+   "display": "2,742",
+   "en": "Wisconsin Black imprisonment rate per 100,000 Black residents",
+   "es": "Tasa de encarcelamiento de personas negras en Wisconsin por cada 100,000",
+   "hi": null,
+   "id": "P-SP-WI-BLACK-RATE",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Wisconsin 2742 230 11.9\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "sp-color-of-justice"
+   ],
+   "unit": "per 100,000",
+   "value": 2742
+  },
+  {
+   "display": "230",
+   "en": "Wisconsin White imprisonment rate per 100,000 White residents",
+   "es": "Tasa de encarcelamiento de personas blancas en Wisconsin por cada 100,000",
+   "hi": null,
+   "id": "P-SP-WI-WHITE-RATE",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Wisconsin 2742 230 11.9\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "sp-color-of-justice"
+   ],
+   "unit": "per 100,000",
+   "value": 230
+  },
+  {
+   "display": "11.9x",
+   "en": "Wisconsin Black-to-White imprisonment ratio (about 12 to 1)",
+   "es": "Razón de encarcelamiento negro/blanco en Wisconsin (unos 12 a 1)",
+   "hi": null,
+   "id": "P-SP-WI-RATIO",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"Wisconsin 2742 230 11.9\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "sp-color-of-justice"
+   ],
+   "unit": "x",
+   "value": 11.9
+  },
+  {
+   "display": "140,299",
+   "en": "Federal sentencing records linked to a judge by JUSTFAIR 2.0 (FY2018-FY2023)",
+   "es": "Registros federales de sentencias vinculados a un juez por JUSTFAIR 2.0 (FY2018-FY2023)",
+   "hi": null,
+   "id": "P-JF-LINKED",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"140,299 of the 396,081 USSC sentencing records\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "justfair"
+   ],
+   "unit": "records",
+   "value": 140299
+  },
+  {
+   "display": "396,081",
+   "en": "USSC sentencing records in the JUSTFAIR 2.0 period",
+   "es": "Registros de sentencias de la USSC en el período de JUSTFAIR 2.0",
+   "hi": null,
+   "id": "P-JF-TOTAL",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"140,299 of the 396,081 USSC sentencing records\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "justfair"
+   ],
+   "unit": "records",
+   "value": 396081
+  },
+  {
+   "display": "969",
+   "en": "Individual federal district judges covered by JUSTFAIR 2.0",
+   "es": "Jueces federales de distrito cubiertos por JUSTFAIR 2.0",
+   "hi": null,
+   "id": "P-JF-JUDGES",
+   "kind": "published",
+   "lo": null,
+   "method": "Quoted from source: \"140,299 sentencing records to 969 individual district judges\"",
+   "n": null,
+   "period": "",
+   "source": [
+    "justfair"
+   ],
+   "unit": "judges",
+   "value": 969
+  },
+  {
+   "display": "26.4%",
+   "en": "Black share of NIBRS arrestees, 2019 (computed from the FBI table counts)",
+   "es": "Proporción de personas negras entre los arrestados de NIBRS, 2019 (calculada con los conteos del FBI)",
+   "hi": null,
+   "id": "D-NIBRS19-BLACK-SHARE",
+   "kind": "derived",
+   "lo": null,
+   "method": "P-NIBRS19-BLACK / P-NIBRS19-TOTAL",
+   "n": 3931924,
+   "period": "2019",
+   "source": [
+    "fbi-nibrs-2019"
+   ],
+   "unit": "",
+   "value": 0.2645
+  },
+  {
+   "display": "5.3x",
+   "en": "Black-to-White adult imprisonment rate ratio, 2023 (computed from BJS rates)",
+   "es": "Razón de encarcelamiento adulto negro/blanco, 2023 (calculada con tasas de BJS)",
+   "hi": null,
+   "id": "D-BJS23-RATIO",
+   "kind": "derived",
+   "lo": null,
+   "method": "P-BJS23-BLACK-RATE / P-BJS23-WHITE-RATE",
+   "n": null,
+   "period": "2023",
+   "source": [
+    "bjs-p23"
+   ],
+   "unit": "",
+   "value": 5.27
+  },
+  {
+   "display": "35.4%",
+   "en": "Share of FY2018-FY2023 federal sentencing records that JUSTFAIR 2.0 links to a judge",
+   "es": "Proporción de registros federales de FY2018-FY2023 que JUSTFAIR 2.0 vincula a un juez",
+   "hi": null,
+   "id": "D-JF-COVERAGE",
+   "kind": "derived",
+   "lo": null,
+   "method": "P-JF-LINKED / P-JF-TOTAL",
+   "n": null,
+   "period": "FY2018-FY2023",
+   "source": [
+    "justfair"
+   ],
+   "unit": "",
+   "value": 0.3542
+  }
+ ],
+ "schema": "ana-justice-claims/1"
+}
