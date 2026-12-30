@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://anatracker.org/404.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/404.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/404.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/404.html"/>
+  </url>
+  <url>
     <loc>https://anatracker.org/about/</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/about/"/>
@@ -20,6 +27,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/compare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/compare/"/>
+  </url>
+  <url>
+    <loc>https://anatracker.org/es/404.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/404.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/404.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/404.html"/>
   </url>
   <url>
     <loc>https://anatracker.org/es/about/</loc>
@@ -202,13 +216,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/search.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/search.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/search.html"/>
-  </url>
-  <url>
-    <loc>https://anatracker.org/es/sms-terms/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/sms-terms/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/sms-terms/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/sms-terms/"/>
   </url>
   <url>
     <loc>https://anatracker.org/es/states/ak.html</loc>
@@ -776,13 +783,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/search.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/search.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/search.html"/>
-  </url>
-  <url>
-    <loc>https://anatracker.org/sms-terms/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://anatracker.org/sms-terms/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://anatracker.org/es/sms-terms/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://anatracker.org/sms-terms/"/>
   </url>
   <url>
     <loc>https://anatracker.org/states/ak.html</loc>
