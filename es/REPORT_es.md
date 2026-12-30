@@ -489,6 +489,9 @@ Caveats:
 | S-ABS2022-74 | MEASURED | 3,519.0000 | empresas con empleados | ABS 2022 | ABS 2022: empresas con empleados de propietarios de otros grupos de isleños del Pacífico |
 | S-SUBAWARDS-TOTAL-FY2025 | MEASURED | 148,804,600,980.9100 | USD | FY2025 | Dólares de subadjudicaciones (subcontratos) informados bajo contratos federales primarios en el AF2025: $148.80B. |
 | S-SUBAWARDS-TOTAL-FY2026 | MEASURED | 95,434,650,965.3300 | USD | FY2026 | Dólares de subadjudicaciones (subcontratos) informados bajo contratos federales primarios en el AF2026: $95.43B. |
+| E-FBA-PROXY-SHARE-OF-USBORN-BLACK-SELFEMP | ESTIMATED | 91.3263 | por ciento | CPS ASEC 2022-2026 | ESTIMACIÓN: porcentaje de trabajadores por cuenta propia solo negros nacidos en EE. UU. cuyos padres nacieron ambos en EE. UU. (CPS ASEC 2022-2026, combinado, ponderado) |
+| E-FBA-SHARE-OF-BLACK-OWNERS | ESTIMATED | 64.1992 | por ciento | ABS 2024 / CPS ASEC 2022-2026 | ESTIMACIÓN: porcentaje del indicador FBA entre los dueños afroamericanos de empresas con empleados = porcentaje de nacidos en EE. UU. (ABS) x porcentaje con ambos padres nacidos en EE. UU. (CPS) (CPS ASEC 2022-2026) |
+| E-FBA-CONTRACT-SHARE-FY2026 | ESTIMATED | 0.7049 | por ciento | FY2026 | ESTIMACIÓN: porcentaje de los dólares de contratos federales principales de los dueños del indicador FBA, AF2026 (rango; basado en supuestos) |
 
 ## 8b. Afirmaciones en lenguaje sencillo
 
@@ -647,6 +650,9 @@ Caveats:
 - **S-ABS2022-74** (MEASURED): Medido: ABS 2022: empresas con empleados de propietarios de otros grupos de isleños del Pacífico Valor: 3519.0 empresas con empleados.
 - **S-SUBAWARDS-TOTAL-FY2025** (MEASURED): Medido: en el AF2025, los contratistas primarios reportaron aproximadamente $148.80 mil millones en subcontratos (subadjudicaciones) bajo contratos federales primarios. Los dólares de subcontratos forman parte de los dólares de contratos primarios, por lo que no deben sumarse aparte. Los registros públicos de subadjudicaciones no indican quiénes son los propietarios de los subcontratistas, por lo que no se muestra un desglose por grupo de propietarios.
 - **S-SUBAWARDS-TOTAL-FY2026** (MEASURED): Medido: en el AF2026, los contratistas primarios reportaron aproximadamente $95.43 mil millones en subcontratos (subadjudicaciones) bajo contratos federales primarios. Este es el año fiscal más reciente, y los informes de subadjudicaciones llegan tarde, por lo que el total probablemente esté incompleto. Los dólares de subcontratos forman parte de los dólares de contratos primarios, por lo que no deben sumarse aparte. Los registros públicos de subadjudicaciones no indican quiénes son los propietarios de los subcontratistas, por lo que no se muestra un desglose por grupo de propietarios.
+- **E-FBA-PROXY-SHARE-OF-USBORN-BLACK-SELFEMP** (ESTIMATED): Estimación: entre los trabajadores por cuenta propia negros nacidos en EE. UU. de la encuesta CPS ASEC del Censo, alrededor del 91.3% (rango del 89.6% al 95.1%) tienen a ambos padres nacidos en EE. UU.
+- **E-FBA-SHARE-OF-BLACK-OWNERS** (ESTIMATED): Estimación: alrededor del 64.2% de los dueños afroamericanos de empresas con empleados (rango del 63.0% al 66.8%) corresponden al indicador FBA. Combina el porcentaje de nacidos en EE. UU. de la encuesta ABS del Censo con los datos de lugar de nacimiento de los padres de la encuesta CPS ASEC del Censo.
+- **E-FBA-CONTRACT-SHARE-FY2026** (ESTIMATED): Estimación, no medición: en el AF2026, se estima que las empresas de Foundational Black Americans (FBA, aproximados como personas negras nacidas en EE. UU. cuyos padres nacieron ambos en EE. UU.) recibieron alrededor del 0.70% de los dólares de contratos federales principales, dentro de un rango del 0.68% al 0.75%. Ningún registro federal indica qué dueños son FBA; es un indicador agregado y no se clasifica a nadie.
 
 ## 9. Pending / unavailable sections
 

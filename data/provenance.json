@@ -528,6 +528,66 @@
       "vintage": "ACS 2024 1-year"
     },
     {
+      "api_version": null,
+      "bytes": 742955,
+      "cache_file": "data/raw/census/cps_asec_2022_black_alone_api.json",
+      "dataset_or_table": "CPS ASEC 2022 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-30T06:56:56Z",
+      "sha256": "c193e75fb8985eaf7a8844283b5643267cf069168fa491437a8c788e1896a684",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2022/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+      "vintage": "CPS ASEC 2022"
+    },
+    {
+      "api_version": null,
+      "bytes": 692679,
+      "cache_file": "data/raw/census/cps_asec_2023_black_alone_api.json",
+      "dataset_or_table": "CPS ASEC 2023 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-30T06:56:56Z",
+      "sha256": "94613ac4355bdc9ef4e31df9795454853a42ff0b0f7191c06c78fb6469c64a51",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2023/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+      "vintage": "CPS ASEC 2023"
+    },
+    {
+      "api_version": null,
+      "bytes": 654538,
+      "cache_file": "data/raw/census/cps_asec_2024_black_alone_api.json",
+      "dataset_or_table": "CPS ASEC 2024 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-30T06:56:56Z",
+      "sha256": "938d41e1fc81c70d67ae84d3f317d9aaf6628a5e2d7d45d2c9c98de5f2594da8",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2024/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+      "vintage": "CPS ASEC 2024"
+    },
+    {
+      "api_version": null,
+      "bytes": 656858,
+      "cache_file": "data/raw/census/cps_asec_2025_black_alone_api.json",
+      "dataset_or_table": "CPS ASEC 2025 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-30T06:56:57Z",
+      "sha256": "d2eab00e058068b06d427a40265c565b12328e3b49110e94ff01475b073800d8",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2025/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+      "vintage": "CPS ASEC 2025"
+    },
+    {
+      "api_version": null,
+      "bytes": 618833,
+      "cache_file": "data/raw/census/cps_asec_2026_black_alone_api.json",
+      "dataset_or_table": "CPS ASEC 2026 public-use microdata via Census API (cps/asec/mar), Black alone (PRDTRACE=2): own, father's and mother's country of birth, class of worker, March supplement weight",
+      "request_body": null,
+      "retrieved_at_utc": "2026-12-30T06:56:57Z",
+      "sha256": "39a09ae3d6c7ee0f2070019f38c367ebb60fdfbead9a2137bbae54e980428c65",
+      "source_agency": "U.S. Census Bureau",
+      "url": "https://api.census.gov/data/2026/cps/asec/mar?get=PRDTRACE%2CPENATVTY%2CPEFNTVTY%2CPEMNTVTY%2CA_CLSWKR%2CMARSUPWT&PRDTRACE=2&key=REDACTED",
+      "vintage": "CPS ASEC 2026"
+    },
+    {
       "access_route": "api.census.gov",
       "api_version": null,
       "bytes": 4904,
