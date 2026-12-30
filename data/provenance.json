@@ -2961,10 +2961,10 @@
       "api_version": null,
       "awarding_agency": "Government-wide",
       "awarding_agency_code": null,
-      "bytes": 7266,
-      "cache_file": "data/raw/usaspending/over_time__govwide__subcontinent_asian_asian_indian_american_owned_business.json",
+      "bytes": 7730,
+      "cache_file": "data/raw/usaspending/over_time__govwide__subcontinent_asian_indian_american_owned_business.json",
       "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
-      "recipient_category": "subcontinent_asian_asian_indian_american_owned_business",
+      "recipient_category": "subcontinent_asian_indian_american_owned_business",
       "request_body": {
         "filters": {
           "award_type_codes": [
@@ -2974,7 +2974,7 @@
             "D"
           ],
           "recipient_type_names": [
-            "subcontinent_asian_asian_indian_american_owned_business"
+            "subcontinent_asian_indian_american_owned_business"
           ],
           "time_period": [
             {
@@ -2985,8 +2985,8 @@
         },
         "group": "fiscal_year"
       },
-      "retrieved_at_utc": "2026-12-29T08:44:32Z",
-      "sha256": "23875e51671e18774b2532510771c6779ef8b6c6f03116344afaaaf2584642e6",
+      "retrieved_at_utc": "2026-12-30T16:04:24Z",
+      "sha256": "7e84831ea154f6e4c407b94d85484257208df8a48b0411f0c91369d7b93371b3",
       "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
       "url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
       "vintage": "FY2008-FY2026"

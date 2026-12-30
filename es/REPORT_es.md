@@ -2,9 +2,9 @@
 
 # ANA Disparity Tracker — Informe resumido
 
-Publicado por American Native Assistance ANA Corporation · Creado por Global Based Electronics LLC (GBE).
+Publicado por American Native Assistance ANA Corporation.
 
-**Servicio público gratuito.** El ANA Disparity Tracker es de uso gratuito. No se cobra por el sitio, la búsqueda, los informes, las descargas, las explicaciones en lenguaje sencillo ni el acceso por mensaje de texto. Todos los datos provienen de fuentes públicas gratuitas del gobierno.
+**Servicio público gratuito.** El ANA Disparity Tracker es de uso gratuito. No se cobra por el sitio, la búsqueda, los informes, las descargas ni las explicaciones en lenguaje sencillo. Todos los datos provienen de fuentes públicas gratuitas del gobierno.
 
 Solo estadísticas públicas agregadas. Etiquetas: **MEASURED** = calculado directamente a partir de una extracción de una fuente primaria; **ESTIMATED** = derivado bajo un supuesto declarado.
 
@@ -191,7 +191,7 @@ Las tablas públicas de la ABS no dividen los ingresos por lugar de nacimiento d
 
 ## 6. División por lugar de nacimiento de los dólares de contratos de empresas de propietarios negros — ESTIMATED
 
-Método: proporción estimada de propietarios negros nacidos en EE. UU. = proporción de empresas de propiedad de afroamericanos en los dólares de contratos x proporción nacida en EE. UU. de los propietarios negros de empresas con empleados (ABS). Esto supone que los dólares de contratos se distribuyen por lugar de nacimiento en proporción al número de propietarios. **No está medido**: USAspending/SAM no tiene un campo de lugar de nacimiento. El rango de sensibilidad combina el muestreo de la ABS 90% con límites derivados de la falta de respuesta de la ABS; no captura la incertidumbre estructural del supuesto de proporcionalidad.
+Método: proporción estimada de propietarios negros nacidos en EE. UU. = proporción de empresas de propiedad de afroamericanos en los dólares de contratos x proporción nacida en EE. UU. de los propietarios negros de empresas con empleados (ABS). Esto supone que los dólares de contratos se distribuyen por lugar de nacimiento en proporción al número de propietarios. **not measured**: USAspending/SAM has no nativity field. El rango de sensibilidad combina el muestreo de la ABS 90% con límites derivados de la falta de respuesta de la ABS; no captura la incertidumbre estructural del supuesto de proporcionalidad.
 
 | AF | % de propietarios negros del total (MEASURED) | Proporción de propietarios negros nacidos en EE. UU. (MEASURED) | % est. de propietarios negros nacidos en EE. UU. | % est. de propietarios negros nacidos en el extranjero | Sensibilidad baja | Sensibilidad alta |
 |---|---|---|---|---|---|---|
