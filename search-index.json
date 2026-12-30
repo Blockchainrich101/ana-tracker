@@ -1,0 +1,742 @@
+{
+  "entries": [
+    {
+      "q": "Alabama",
+      "abbr": "AL",
+      "url": "states/al.html",
+      "kind": "state"
+    },
+    {
+      "q": "Alaska",
+      "abbr": "AK",
+      "url": "states/ak.html",
+      "kind": "state"
+    },
+    {
+      "q": "Arizona",
+      "abbr": "AZ",
+      "url": "states/az.html",
+      "kind": "state"
+    },
+    {
+      "q": "Arkansas",
+      "abbr": "AR",
+      "url": "states/ar.html",
+      "kind": "state"
+    },
+    {
+      "q": "California",
+      "abbr": "CA",
+      "url": "states/ca.html",
+      "kind": "state"
+    },
+    {
+      "q": "Colorado",
+      "abbr": "CO",
+      "url": "states/co.html",
+      "kind": "state"
+    },
+    {
+      "q": "Connecticut",
+      "abbr": "CT",
+      "url": "states/ct.html",
+      "kind": "state"
+    },
+    {
+      "q": "Delaware",
+      "abbr": "DE",
+      "url": "states/de.html",
+      "kind": "state"
+    },
+    {
+      "q": "District of Columbia",
+      "abbr": "DC",
+      "url": "states/dc.html",
+      "kind": "state"
+    },
+    {
+      "q": "Florida",
+      "abbr": "FL",
+      "url": "states/fl.html",
+      "kind": "state"
+    },
+    {
+      "q": "Georgia",
+      "abbr": "GA",
+      "url": "states/ga.html",
+      "kind": "state"
+    },
+    {
+      "q": "Hawaii",
+      "abbr": "HI",
+      "url": "states/hi.html",
+      "kind": "state"
+    },
+    {
+      "q": "Idaho",
+      "abbr": "ID",
+      "url": "states/id.html",
+      "kind": "state"
+    },
+    {
+      "q": "Illinois",
+      "abbr": "IL",
+      "url": "states/il.html",
+      "kind": "state"
+    },
+    {
+      "q": "Indiana",
+      "abbr": "IN",
+      "url": "states/in.html",
+      "kind": "state"
+    },
+    {
+      "q": "Iowa",
+      "abbr": "IA",
+      "url": "states/ia.html",
+      "kind": "state"
+    },
+    {
+      "q": "Kansas",
+      "abbr": "KS",
+      "url": "states/ks.html",
+      "kind": "state"
+    },
+    {
+      "q": "Kentucky",
+      "abbr": "KY",
+      "url": "states/ky.html",
+      "kind": "state"
+    },
+    {
+      "q": "Louisiana",
+      "abbr": "LA",
+      "url": "states/la.html",
+      "kind": "state"
+    },
+    {
+      "q": "Maine",
+      "abbr": "ME",
+      "url": "states/me.html",
+      "kind": "state"
+    },
+    {
+      "q": "Maryland",
+      "abbr": "MD",
+      "url": "states/md.html",
+      "kind": "state"
+    },
+    {
+      "q": "Massachusetts",
+      "abbr": "MA",
+      "url": "states/ma.html",
+      "kind": "state"
+    },
+    {
+      "q": "Michigan",
+      "abbr": "MI",
+      "url": "states/mi.html",
+      "kind": "state"
+    },
+    {
+      "q": "Minnesota",
+      "abbr": "MN",
+      "url": "states/mn.html",
+      "kind": "state"
+    },
+    {
+      "q": "Mississippi",
+      "abbr": "MS",
+      "url": "states/ms.html",
+      "kind": "state"
+    },
+    {
+      "q": "Missouri",
+      "abbr": "MO",
+      "url": "states/mo.html",
+      "kind": "state"
+    },
+    {
+      "q": "Montana",
+      "abbr": "MT",
+      "url": "states/mt.html",
+      "kind": "state"
+    },
+    {
+      "q": "Nebraska",
+      "abbr": "NE",
+      "url": "states/ne.html",
+      "kind": "state"
+    },
+    {
+      "q": "Nevada",
+      "abbr": "NV",
+      "url": "states/nv.html",
+      "kind": "state"
+    },
+    {
+      "q": "New Hampshire",
+      "abbr": "NH",
+      "url": "states/nh.html",
+      "kind": "state"
+    },
+    {
+      "q": "New Jersey",
+      "abbr": "NJ",
+      "url": "states/nj.html",
+      "kind": "state"
+    },
+    {
+      "q": "New Mexico",
+      "abbr": "NM",
+      "url": "states/nm.html",
+      "kind": "state"
+    },
+    {
+      "q": "New York",
+      "abbr": "NY",
+      "url": "states/ny.html",
+      "kind": "state"
+    },
+    {
+      "q": "North Carolina",
+      "abbr": "NC",
+      "url": "states/nc.html",
+      "kind": "state"
+    },
+    {
+      "q": "North Dakota",
+      "abbr": "ND",
+      "url": "states/nd.html",
+      "kind": "state"
+    },
+    {
+      "q": "Ohio",
+      "abbr": "OH",
+      "url": "states/oh.html",
+      "kind": "state"
+    },
+    {
+      "q": "Oklahoma",
+      "abbr": "OK",
+      "url": "states/ok.html",
+      "kind": "state"
+    },
+    {
+      "q": "Oregon",
+      "abbr": "OR",
+      "url": "states/or.html",
+      "kind": "state"
+    },
+    {
+      "q": "Pennsylvania",
+      "abbr": "PA",
+      "url": "states/pa.html",
+      "kind": "state"
+    },
+    {
+      "q": "Rhode Island",
+      "abbr": "RI",
+      "url": "states/ri.html",
+      "kind": "state"
+    },
+    {
+      "q": "South Carolina",
+      "abbr": "SC",
+      "url": "states/sc.html",
+      "kind": "state"
+    },
+    {
+      "q": "South Dakota",
+      "abbr": "SD",
+      "url": "states/sd.html",
+      "kind": "state"
+    },
+    {
+      "q": "Tennessee",
+      "abbr": "TN",
+      "url": "states/tn.html",
+      "kind": "state"
+    },
+    {
+      "q": "Texas",
+      "abbr": "TX",
+      "url": "states/tx.html",
+      "kind": "state"
+    },
+    {
+      "q": "Utah",
+      "abbr": "UT",
+      "url": "states/ut.html",
+      "kind": "state"
+    },
+    {
+      "q": "Vermont",
+      "abbr": "VT",
+      "url": "states/vt.html",
+      "kind": "state"
+    },
+    {
+      "q": "Virginia",
+      "abbr": "VA",
+      "url": "states/va.html",
+      "kind": "state"
+    },
+    {
+      "q": "Washington",
+      "abbr": "WA",
+      "url": "states/wa.html",
+      "kind": "state"
+    },
+    {
+      "q": "West Virginia",
+      "abbr": "WV",
+      "url": "states/wv.html",
+      "kind": "state"
+    },
+    {
+      "q": "Wisconsin",
+      "abbr": "WI",
+      "url": "states/wi.html",
+      "kind": "state"
+    },
+    {
+      "q": "Wyoming",
+      "abbr": "WY",
+      "url": "states/wy.html",
+      "kind": "state"
+    },
+    {
+      "q": "American Samoa",
+      "abbr": "AS",
+      "url": "states/as.html",
+      "kind": "state"
+    },
+    {
+      "q": "Guam",
+      "abbr": "GU",
+      "url": "states/gu.html",
+      "kind": "state"
+    },
+    {
+      "q": "Northern Mariana Islands",
+      "abbr": "MP",
+      "url": "states/mp.html",
+      "kind": "state"
+    },
+    {
+      "q": "Puerto Rico",
+      "abbr": "PR",
+      "url": "states/pr.html",
+      "kind": "state"
+    },
+    {
+      "q": "U.S. Virgin Islands",
+      "abbr": "VI",
+      "url": "states/vi.html",
+      "kind": "state"
+    },
+    {
+      "q": "Black business owners and federal contracts",
+      "abbr": "black",
+      "url": "results/black.html",
+      "kind": "topic"
+    },
+    {
+      "q": "White business owners",
+      "abbr": "white",
+      "url": "results/white.html",
+      "kind": "topic"
+    },
+    {
+      "q": "Asian business owners",
+      "abbr": "asian",
+      "url": "results/asian.html",
+      "kind": "topic"
+    },
+    {
+      "q": "Hispanic business owners",
+      "abbr": "hispanic",
+      "url": "results/hispanic.html",
+      "kind": "topic"
+    },
+    {
+      "q": "American Indian and Alaska Native business owners",
+      "abbr": "aian",
+      "url": "results/aian.html",
+      "kind": "topic"
+    },
+    {
+      "q": "Native Hawaiian and Pacific Islander business owners",
+      "abbr": "nhpi",
+      "url": "results/nhpi.html",
+      "kind": "topic"
+    },
+    {
+      "q": "USDA contracts",
+      "abbr": "usda",
+      "url": "results/usda.html",
+      "kind": "topic"
+    },
+    {
+      "q": "SBA contracts",
+      "abbr": "sba",
+      "url": "results/sba.html",
+      "kind": "topic"
+    },
+    {
+      "q": "DOT contracts",
+      "abbr": "dot",
+      "url": "results/dot.html",
+      "kind": "topic"
+    },
+    {
+      "q": "HHS contracts",
+      "abbr": "hhs",
+      "url": "results/hhs.html",
+      "kind": "topic"
+    },
+    {
+      "q": "Government-wide contracts",
+      "abbr": "united states",
+      "url": "results/national.html",
+      "kind": "topic"
+    },
+    {
+      "q": "Alabama",
+      "abbr": "AL",
+      "url": "states/al.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Alaska",
+      "abbr": "AK",
+      "url": "states/ak.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Arizona",
+      "abbr": "AZ",
+      "url": "states/az.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Arkansas",
+      "abbr": "AR",
+      "url": "states/ar.html",
+      "kind": "alias"
+    },
+    {
+      "q": "California",
+      "abbr": "CA",
+      "url": "states/ca.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Colorado",
+      "abbr": "CO",
+      "url": "states/co.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Connecticut",
+      "abbr": "CT",
+      "url": "states/ct.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Delaware",
+      "abbr": "DE",
+      "url": "states/de.html",
+      "kind": "alias"
+    },
+    {
+      "q": "District of Columbia",
+      "abbr": "DC",
+      "url": "states/dc.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Florida",
+      "abbr": "FL",
+      "url": "states/fl.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Georgia",
+      "abbr": "GA",
+      "url": "states/ga.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Hawaii",
+      "abbr": "HI",
+      "url": "states/hi.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Idaho",
+      "abbr": "ID",
+      "url": "states/id.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Illinois",
+      "abbr": "IL",
+      "url": "states/il.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Indiana",
+      "abbr": "IN",
+      "url": "states/in.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Iowa",
+      "abbr": "IA",
+      "url": "states/ia.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Kansas",
+      "abbr": "KS",
+      "url": "states/ks.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Kentucky",
+      "abbr": "KY",
+      "url": "states/ky.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Louisiana",
+      "abbr": "LA",
+      "url": "states/la.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Maine",
+      "abbr": "ME",
+      "url": "states/me.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Maryland",
+      "abbr": "MD",
+      "url": "states/md.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Massachusetts",
+      "abbr": "MA",
+      "url": "states/ma.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Michigan",
+      "abbr": "MI",
+      "url": "states/mi.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Minnesota",
+      "abbr": "MN",
+      "url": "states/mn.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Mississippi",
+      "abbr": "MS",
+      "url": "states/ms.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Missouri",
+      "abbr": "MO",
+      "url": "states/mo.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Montana",
+      "abbr": "MT",
+      "url": "states/mt.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Nebraska",
+      "abbr": "NE",
+      "url": "states/ne.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Nevada",
+      "abbr": "NV",
+      "url": "states/nv.html",
+      "kind": "alias"
+    },
+    {
+      "q": "New Hampshire",
+      "abbr": "NH",
+      "url": "states/nh.html",
+      "kind": "alias"
+    },
+    {
+      "q": "New Jersey",
+      "abbr": "NJ",
+      "url": "states/nj.html",
+      "kind": "alias"
+    },
+    {
+      "q": "New Mexico",
+      "abbr": "NM",
+      "url": "states/nm.html",
+      "kind": "alias"
+    },
+    {
+      "q": "New York",
+      "abbr": "NY",
+      "url": "states/ny.html",
+      "kind": "alias"
+    },
+    {
+      "q": "North Carolina",
+      "abbr": "NC",
+      "url": "states/nc.html",
+      "kind": "alias"
+    },
+    {
+      "q": "North Dakota",
+      "abbr": "ND",
+      "url": "states/nd.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Ohio",
+      "abbr": "OH",
+      "url": "states/oh.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Oklahoma",
+      "abbr": "OK",
+      "url": "states/ok.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Oregon",
+      "abbr": "OR",
+      "url": "states/or.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Pennsylvania",
+      "abbr": "PA",
+      "url": "states/pa.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Rhode Island",
+      "abbr": "RI",
+      "url": "states/ri.html",
+      "kind": "alias"
+    },
+    {
+      "q": "South Carolina",
+      "abbr": "SC",
+      "url": "states/sc.html",
+      "kind": "alias"
+    },
+    {
+      "q": "South Dakota",
+      "abbr": "SD",
+      "url": "states/sd.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Tennessee",
+      "abbr": "TN",
+      "url": "states/tn.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Texas",
+      "abbr": "TX",
+      "url": "states/tx.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Utah",
+      "abbr": "UT",
+      "url": "states/ut.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Vermont",
+      "abbr": "VT",
+      "url": "states/vt.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Virginia",
+      "abbr": "VA",
+      "url": "states/va.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Washington",
+      "abbr": "WA",
+      "url": "states/wa.html",
+      "kind": "alias"
+    },
+    {
+      "q": "West Virginia",
+      "abbr": "WV",
+      "url": "states/wv.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Wisconsin",
+      "abbr": "WI",
+      "url": "states/wi.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Wyoming",
+      "abbr": "WY",
+      "url": "states/wy.html",
+      "kind": "alias"
+    },
+    {
+      "q": "American Samoa",
+      "abbr": "AS",
+      "url": "states/as.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Guam",
+      "abbr": "GU",
+      "url": "states/gu.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Northern Mariana Islands",
+      "abbr": "MP",
+      "url": "states/mp.html",
+      "kind": "alias"
+    },
+    {
+      "q": "Puerto Rico",
+      "abbr": "PR",
+      "url": "states/pr.html",
+      "kind": "alias"
+    },
+    {
+      "q": "U.S. Virgin Islands",
+      "abbr": "VI",
+      "url": "states/vi.html",
+      "kind": "alias"
+    }
+  ]
+}
