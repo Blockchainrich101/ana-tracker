@@ -1,6 +1,6 @@
 {
-  "build_timestamp_utc": "2026-12-30T07:58:21Z",
-  "citation": "American Native Assistance ANA Corporation (2026). ANA Disparity Tracker, version 0.2.7. Built by Global Based Electronics LLC (GBE). Aggregate public statistics from USAspending.gov and the U.S. Census Bureau. Free public service.",
+  "build_timestamp_utc": "2026-12-30T16:19:14Z",
+  "citation": "American Native Assistance ANA Corporation (2026). ANA Disparity Tracker, version 0.2.8. Built by Global Based Electronics LLC (GBE). Aggregate public statistics from USAspending.gov and the U.S. Census Bureau. Free public service.",
   "files": [
     {
       "bytes": 1099,
@@ -28,14 +28,14 @@
       "sha256": "2ffb0d6f9baa60b6662abbc31b34cdd24d5100101042a6d75462641f40749dde"
     },
     {
-      "bytes": 108782,
+      "bytes": 108722,
       "path": "REPORT.md",
-      "sha256": "e9839dfa089ba7638fd61e8c02e7456bcb65af92a12b0e4add78b979a150a3af"
+      "sha256": "84fcd32729e3c2e720865dccc793259879dbc015c8685e98bb17ab4cebed3a9f"
     },
     {
-      "bytes": 125256,
+      "bytes": 125153,
       "path": "REPORT_es.md",
-      "sha256": "2c4516e99a57c8ba5a56389b6eb5a8d63bb1dc6aae9c7c8a73246d87a6f2229d"
+      "sha256": "fb6f1fbfe2d34110eb06e01b87f8e63aa0059c223fbc4821c74bade1f8d8bf54"
     },
     {
       "bytes": 2679,
@@ -43,284 +43,284 @@
       "sha256": "f95aad2c850b698b43cc35fb6a101afae9a1ca2cd447d7dea11f352265e8ec50"
     },
     {
-      "bytes": 105455,
+      "bytes": 105655,
       "path": "briefs/AK.pdf",
-      "sha256": "8f2cf5eea26a9721c904a9bac7c12f97480cffe9e09ab538f14dca514174926f"
+      "sha256": "951e896c35c542dd1fca69f0a142cde0b9afba94800930ff17c1ac362623edf0"
     },
     {
-      "bytes": 105503,
+      "bytes": 105702,
       "path": "briefs/AL.pdf",
-      "sha256": "1cc7033ccbac17c77a6b0dafd8ffa1f910c70291b6dbacfbe1f50ebc4390f40f"
+      "sha256": "b3e01c71b7dec1275f5551a42c41d7d9c23997d0d59a821027fcb691861e4165"
     },
     {
-      "bytes": 105401,
+      "bytes": 105610,
       "path": "briefs/AR.pdf",
-      "sha256": "845459c783cef978ff2c51ba1bf59469ab615e3348ed8f572e773651c9e3d470"
+      "sha256": "a29679657d1f0f1d080ee7adefc7494d62dc94c85486641e980112fa975c3071"
     },
     {
-      "bytes": 106144,
+      "bytes": 106379,
       "path": "briefs/AS.pdf",
-      "sha256": "e543eb34174660a89bc5fd75ec8e8d51e72b8229aee0a789331664fc8cc763c3"
+      "sha256": "192624076ac4b2db30e70d90fe436735eb8f470cd4d65acb6482dbe44b78fd3b"
     },
     {
-      "bytes": 105852,
+      "bytes": 106061,
       "path": "briefs/AZ.pdf",
-      "sha256": "7224e36105316816547639529e38164786a38fcb2a2551b054856d1662e20021"
+      "sha256": "3a8183f56abb1769fdd7e28e35e455765b6e33e9950080d6ea5809993cb2ff23"
     },
     {
-      "bytes": 105439,
+      "bytes": 105649,
       "path": "briefs/CA.pdf",
-      "sha256": "382d78f56e7e8010af40aedc53a82c2d10d42e9b49f6dfb020fd8151f2e79b39"
+      "sha256": "9af36fdfd3a41f98ba952cc3f46ab292cdb2a049378e8432fc31f464b5f6e7d2"
     },
     {
-      "bytes": 105600,
+      "bytes": 105798,
       "path": "briefs/CO.pdf",
-      "sha256": "273572f5602da8543942e21a4f27144e780412125bdda40344030fe1ee750d43"
+      "sha256": "2e92d4a8ab011bdbbc5e7351c6748bfde24d905ce832e45f6a2311f44dccb67a"
     },
     {
-      "bytes": 105694,
+      "bytes": 105896,
       "path": "briefs/CT.pdf",
-      "sha256": "a483811e83f8659ee32d94d81585895abbc9c818e14713199d501aeb395b7f57"
+      "sha256": "d0235e59b1e1a6fa6da137e79ac3583c38df8d87d21fbbbe9b37cc6f06e2bf52"
     },
     {
-      "bytes": 106326,
+      "bytes": 106533,
       "path": "briefs/DC.pdf",
-      "sha256": "2ce5c73a7939bd37b87d05e4949e2a17792c66afaf6689129406398889e10229"
+      "sha256": "22171d1a322d066a9fa82e84336ca9fa41160eca592aa44512d3da03c7ee74f6"
     },
     {
-      "bytes": 105780,
+      "bytes": 105990,
       "path": "briefs/DE.pdf",
-      "sha256": "21b802073e10573f28842f813984656977eba9bb1d40097f0ecfeea5182e0993"
+      "sha256": "5467f824d58bf422f816aba7e4603ca4bb4eb2628da127b3fa823604dfe1105a"
     },
     {
-      "bytes": 105474,
+      "bytes": 105684,
       "path": "briefs/FL.pdf",
-      "sha256": "fa9712633557cdce1388ee4a4f10b66f69201277bfdf44ce3283c77c40d18e16"
+      "sha256": "da7482ddf1f5b9978fca043d12f70f478af2242a13d3656cd1d02c98aa0fd7e8"
     },
     {
-      "bytes": 105857,
+      "bytes": 106064,
       "path": "briefs/GA.pdf",
-      "sha256": "2cec68e9a2006c9594daef88f78342349f1f66318e27e7b8d461b0ad15731703"
+      "sha256": "5dd5939f2b4a0ccfbe0e6225090aa8757536b7c52b1f8af215aabe571153670d"
     },
     {
-      "bytes": 106046,
+      "bytes": 106268,
       "path": "briefs/GU.pdf",
-      "sha256": "eae6160aff8d5bfa51206b42d4bdf31b4767b9595afb0fa0a41f81350011fdcc"
+      "sha256": "d50762b7a1c8566d3d2ab369d5661587357f43771e03a3706a8d10d5f88a772e"
     },
     {
-      "bytes": 105902,
+      "bytes": 106115,
       "path": "briefs/HI.pdf",
-      "sha256": "85ab869bc548fff22ddd4a7cace9ab60f373c42f956d78140cb1fdb6709ad55f"
+      "sha256": "4aff6b6434183d81321a90de1761ef539281af4a4cdb9a6597f093842c8172fc"
     },
     {
-      "bytes": 105826,
+      "bytes": 106041,
       "path": "briefs/IA.pdf",
-      "sha256": "61dcfd4098dce0a8b5162bfc9c2320167e87d7d865383c795faf4f26ec09e334"
+      "sha256": "624f3166ba6fbb77494a19b0deb47faed957f9ba8495ecbe5eb0f7e5a73daf25"
     },
     {
-      "bytes": 105501,
+      "bytes": 105703,
       "path": "briefs/ID.pdf",
-      "sha256": "c51fad2c44c6dfc16497358c7455b5d39a5da029763e123ddb7347259f555098"
+      "sha256": "445dc83a9cfd6456737f71ac34b2b3a33aa1e6e1aeb752c2eac40bf90d7d64fd"
     },
     {
-      "bytes": 105299,
+      "bytes": 105507,
       "path": "briefs/IL.pdf",
-      "sha256": "5e67f132d127213215866764f21beb07e8aa5fec525488e2d56384cab0b0a548"
+      "sha256": "29e25da45bd8dbe8263ddb1917b97b16e45f9be2092c28337a8a19dda183fd68"
     },
     {
-      "bytes": 105299,
+      "bytes": 105505,
       "path": "briefs/IN.pdf",
-      "sha256": "d7d6890f6e9f4c207feaff1c1890eec30185bb2b48b1889ea7f3075831b996bd"
+      "sha256": "ceaead1378c613d193b3a4f907366ef4891cd7d260d7c793e9aba6c73ac4def4"
     },
     {
-      "bytes": 105574,
+      "bytes": 105774,
       "path": "briefs/KS.pdf",
-      "sha256": "4fcf6df0f99a45d973e5fd9568b74da8250c30970f070e3e21db3a15188ba372"
+      "sha256": "7ac24a96d533969677288e81972eb45853cda9e329d186fd403c5939d3f79d2f"
     },
     {
-      "bytes": 105500,
+      "bytes": 105706,
       "path": "briefs/KY.pdf",
-      "sha256": "abf409c96120801bd00994bca555e7f40e76b56b8332adc79074d782ac03dcad"
+      "sha256": "488814e0f5d7b16bdaec0d62b6a016654651e66eef69615819f0e54dab7d5a38"
     },
     {
-      "bytes": 105524,
+      "bytes": 105723,
       "path": "briefs/LA.pdf",
-      "sha256": "59258c366d8676a26406f9980eeb5f85f355a2d28781cb8c2e20243b58561ed9"
+      "sha256": "4ec1a34ebe4a5638f7ba6dc0b13446ef229bcac0ed356da718328affea1956cb"
     },
     {
-      "bytes": 105924,
+      "bytes": 106134,
       "path": "briefs/MA.pdf",
-      "sha256": "c273651bd5b77657da7ae0c62763129a3cebbb3d95e131ad754a91e1a09f2621"
+      "sha256": "663f76c149cffe562777659312d55750eae1b53bea44758348b35749981c12e3"
     },
     {
-      "bytes": 105699,
+      "bytes": 105904,
       "path": "briefs/MD.pdf",
-      "sha256": "92f078f49722c97cf138edf700be7df065b0a04382253ebe52de9291950092de"
+      "sha256": "642e4839ce165fcde2eace48d26ec17851f6ee32c1024e4bf73e03163ee3b19e"
     },
     {
-      "bytes": 105551,
+      "bytes": 105757,
       "path": "briefs/ME.pdf",
-      "sha256": "2f2ee04c99f184dd6f77845ca84df2bf98360c087b205c533a210d7765628c96"
+      "sha256": "097ae7fffc4b8b5d77deb483be53fd8d0d2d4935eb43f71696d250322584e7cc"
     },
     {
-      "bytes": 105844,
+      "bytes": 106048,
       "path": "briefs/MI.pdf",
-      "sha256": "c1d766057e74265022e5e7f0150f59115eaddd3a08dc2a4268e42d712d796a03"
+      "sha256": "8ec62df088d6e495c4a91c49645562ccffd080c9d63abe9289ea07655464d11c"
     },
     {
-      "bytes": 105704,
+      "bytes": 105914,
       "path": "briefs/MN.pdf",
-      "sha256": "9820f84cc97e1a4b7cfef02981e362870f82ae5ceac6681b7db3b052b4963f80"
+      "sha256": "7fa2ac02028c1db3ad98f2c1fb0512c40a3a4f426b8d98a42ee2ad017b3a8784"
     },
     {
-      "bytes": 105801,
+      "bytes": 106005,
       "path": "briefs/MO.pdf",
-      "sha256": "79b7c75dc79e313f7ece301082f02220bd4b187810cd8aac076c5b041b7f9cf1"
+      "sha256": "b373b2bf82d5420c11e81f8b18b8148d600cc37f6e8e1e8aad2b7926cb40853e"
     },
     {
-      "bytes": 106991,
+      "bytes": 107219,
       "path": "briefs/MP.pdf",
-      "sha256": "1452baad0f9cc2f95edc3dab48533ed3360e62aa89bef4f3717e22a9f132b321"
+      "sha256": "3b74e5b7f2f6e3cc807aa11a0d9eb29afb962b4c1f57dc17ab97b6a20fb07da5"
     },
     {
-      "bytes": 105503,
+      "bytes": 105708,
       "path": "briefs/MS.pdf",
-      "sha256": "9ca55f84ec7aedfea70e8182b6863984a05e9d0a4419f6a6de53c50615d9b801"
+      "sha256": "cdca0cf9e47ce4c30f8619a5bf37dd3be3da7cd3a02bfb91177eb6c6cb6c13dd"
     },
     {
-      "bytes": 105764,
+      "bytes": 105973,
       "path": "briefs/MT.pdf",
-      "sha256": "82ef9d18bb6714e4c66a18b41a271f5b8be8a60dae60298b51c0964d89db32ac"
+      "sha256": "54e732ad78e991e0f712b026492ca2b62a649280cf95a21b7168c467efaaa034"
     },
     {
-      "bytes": 105780,
+      "bytes": 105990,
       "path": "briefs/NC.pdf",
-      "sha256": "305b5798ab3515310728adf7522121e6c482a25e75a8348006503afead3b8382"
+      "sha256": "bbe6f503bd0b00632c33a3981727e8f038588cc5e8aa694fbb99a11d70f4cd95"
     },
     {
-      "bytes": 105960,
+      "bytes": 106169,
       "path": "briefs/ND.pdf",
-      "sha256": "87d4fa652e4d7034a2f0371b9d9ce0647b06c6d5bfa6912071b966cb3e420d4e"
+      "sha256": "133d65c7b0bf36ec0814536ce5adff5a22bce63816dfbc256685f3097c93bd86"
     },
     {
-      "bytes": 105367,
+      "bytes": 105576,
       "path": "briefs/NE.pdf",
-      "sha256": "1d19c7f9cccf035621865e2890a2fdbd422b9df414d5aa72c664c86fab52574a"
-    },
-    {
-      "bytes": 106372,
-      "path": "briefs/NH.pdf",
-      "sha256": "d60ce86e083346e44923f96c5e8c08142135222e0307dab774448a5d45d4ff75"
-    },
-    {
-      "bytes": 106020,
-      "path": "briefs/NJ.pdf",
-      "sha256": "9dade382a9ffa07fa84cc633122f76449d4357927b417af31b6860ff2a6ef253"
-    },
-    {
-      "bytes": 106937,
-      "path": "briefs/NM.pdf",
-      "sha256": "7ddc701a5b6cb82e378a91e53c1a6d5e2e8a42a45c9f89af7eeee16acadd63a8"
-    },
-    {
-      "bytes": 105474,
-      "path": "briefs/NV.pdf",
-      "sha256": "45cc6fd36bc7aefc2225fa8724edb85fbb40a346928149662e0eabe2c3eaa629"
-    },
-    {
-      "bytes": 106216,
-      "path": "briefs/NY.pdf",
-      "sha256": "a12077ec17e76858dd78eb0f38ce570fd761339e27d4f080a9600ae7bdcf3d61"
-    },
-    {
-      "bytes": 105592,
-      "path": "briefs/OH.pdf",
-      "sha256": "9425cb73e58539a8689737d0808d614dd9b2f2a5880b271d1b6d72f92f3f40f2"
-    },
-    {
-      "bytes": 106235,
-      "path": "briefs/OK.pdf",
-      "sha256": "a28fd2541626d9315affce5b4b3de7922c0c34dadc68e3b19bda63109396d277"
-    },
-    {
-      "bytes": 105755,
-      "path": "briefs/OR.pdf",
-      "sha256": "4f7a27dd43a58d67bcbf475028889bdb1e5d6cde866cc4fad1148f0eab40239e"
-    },
-    {
-      "bytes": 105967,
-      "path": "briefs/PA.pdf",
-      "sha256": "d3e5583aedb4b03ec97b3100654eec99ea4b46d802f4c9da45904d9686fa0420"
+      "sha256": "83f333b79ff8aa53da52b82ecef7fe771f9e6cedad92dd31e538caba0d0c896d"
     },
     {
       "bytes": 106579,
+      "path": "briefs/NH.pdf",
+      "sha256": "b8c120225c65b2b95137fbf77b271836ceb05cb6b534092c11eaadd342625938"
+    },
+    {
+      "bytes": 106222,
+      "path": "briefs/NJ.pdf",
+      "sha256": "67f5f9b4ace518b06ea652ddb9376715c13d1a6b89601f2a58c33eea62914ab5"
+    },
+    {
+      "bytes": 107140,
+      "path": "briefs/NM.pdf",
+      "sha256": "531aa2f6a94776e1395268afd1cb72cee3ae1a50a173eac97378b1ca11dcf6e4"
+    },
+    {
+      "bytes": 105675,
+      "path": "briefs/NV.pdf",
+      "sha256": "3ffa4da49a8eefdf37315ca38dc6d4de14e511578bf69ae6f6893948420e4fa0"
+    },
+    {
+      "bytes": 106420,
+      "path": "briefs/NY.pdf",
+      "sha256": "b33b251a8008cc401e18e0392f65b4db17629a83485b966fada5db98fd5df668"
+    },
+    {
+      "bytes": 105801,
+      "path": "briefs/OH.pdf",
+      "sha256": "3aefdf147f5daddaabcc2a9459b794885e94d7df8ad89bfa971336e81b7c643f"
+    },
+    {
+      "bytes": 106444,
+      "path": "briefs/OK.pdf",
+      "sha256": "f9cfb3f9b1a7a895de58120ecd4cfd3b9f18a75f8b5480710106f6fb703a7505"
+    },
+    {
+      "bytes": 105959,
+      "path": "briefs/OR.pdf",
+      "sha256": "c86e20848913dc3fccbdea2a38356c0f3ebbb399985c6288d8c234c161e9219a"
+    },
+    {
+      "bytes": 106167,
+      "path": "briefs/PA.pdf",
+      "sha256": "216c2349d00cf536c1332755a747904b9e2c5a254080ef162d244b40a25f3d9a"
+    },
+    {
+      "bytes": 106805,
       "path": "briefs/PR.pdf",
-      "sha256": "6e7b80f0821c4830a76ef230a6c88e090ccdcd24d18d9b2e43eb9a870b798bff"
-    },
-    {
-      "bytes": 106092,
-      "path": "briefs/RI.pdf",
-      "sha256": "635dd1c8d9143c3a396817d02e1482395b6eeab62ce55dc5680fb911e10f1b82"
-    },
-    {
-      "bytes": 106329,
-      "path": "briefs/SC.pdf",
-      "sha256": "493f136e3a2ca945e5fd9086fab09409632cba6d1301701ae03a4fbc3b0cfa14"
+      "sha256": "b9c8663c6d25ae4d6281e4fa5deb028a16b2634cdd6f15c7922c3f59e53c7f2d"
     },
     {
       "bytes": 106292,
+      "path": "briefs/RI.pdf",
+      "sha256": "d4f6f6ba4efa5fcde7655344d5026715d57c8bcaf00034710bb68a772bd37005"
+    },
+    {
+      "bytes": 106539,
+      "path": "briefs/SC.pdf",
+      "sha256": "27bc5fc2b760c71a553780f6ec3cc8cfa259a57f377c6c391de209e6ff54546b"
+    },
+    {
+      "bytes": 106497,
       "path": "briefs/SD.pdf",
-      "sha256": "4975f9684bf08bb274276e3fd02a939519778e9cb7062b58fbbc0a5bc2b83e24"
+      "sha256": "18ef08f77d3a8c366dbc785da0b51b5fe9386d3b15516e0282f41b1c3c1f329c"
     },
     {
-      "bytes": 105146,
+      "bytes": 105349,
       "path": "briefs/TN.pdf",
-      "sha256": "bc4af896b046a4148a479c08bca46ac0eb0137c3aa88e121e706bcd1d4df0c19"
+      "sha256": "47831b103b7c21bfd3a897864dbd372c9a910d34f5606ed1d4ca7e2f26a3976d"
     },
     {
-      "bytes": 105636,
+      "bytes": 105847,
       "path": "briefs/TX.pdf",
-      "sha256": "a2f9c9fef016b2cd9bb41dfacc3d9ed63e078a8e73c44839e12f4ccecca5f4cc"
+      "sha256": "4d316c5cb5e794cf426940dad015e868758da8858a081978faaf8d620dd8e3c9"
     },
     {
-      "bytes": 105378,
+      "bytes": 105575,
       "path": "briefs/UT.pdf",
-      "sha256": "b6c213ac18472135a38631fb0041f01e66a9c19ec8ac1e9249511eef387a4ff5"
+      "sha256": "30840cc5e56deb728bd66c3f65f1d399d97903b20be58073d00538ce090215a3"
     },
     {
-      "bytes": 105434,
+      "bytes": 105645,
       "path": "briefs/VA.pdf",
-      "sha256": "671dfe82110ca2d3178f221132f4a5833e2a3a446cfa76ea36f135ee53327dc2"
+      "sha256": "1f99da317faeac47002d0d21dba35bfa5b14108321ac9d9ee7d741cf8b866eb0"
     },
     {
-      "bytes": 106515,
+      "bytes": 106729,
       "path": "briefs/VI.pdf",
-      "sha256": "62eac1a7256c764342eacbc825283d4adf96fcff2dafc52f5197bfff7f30e6c7"
+      "sha256": "d7ac891fb0e9cdeef6ba2f46be4cb186dea67e216c5d30c44cbf4bda22a5ba07"
     },
     {
-      "bytes": 105733,
+      "bytes": 105949,
       "path": "briefs/VT.pdf",
-      "sha256": "f69458ade2489f9941b6a699e4ba188130826278d4f28543b5e7623ef1f6f9b6"
+      "sha256": "d05727c50d6096cd28833fbeb4d7569540e0b20bf60ab5cc22dc5a453ffdfa3a"
     },
     {
-      "bytes": 107055,
+      "bytes": 107257,
       "path": "briefs/WA.pdf",
-      "sha256": "89e400f6da0afa45518858054aec0abfdd472ac8561789e87ac20543bc4a73d8"
+      "sha256": "ce1e97fbbe60779cc256564726fc92334b90ae3ac49dd53988426100ed118b56"
     },
     {
-      "bytes": 106461,
+      "bytes": 106665,
       "path": "briefs/WI.pdf",
-      "sha256": "fb9f6d23d7d15efd58aac8018221a42b12981f2a2d174b1fe7728b96637a136d"
+      "sha256": "5570f523b1ed86e9db2b8a3899f1a91ce16af89efbd4d9d43fdd9a9dd36e167f"
     },
     {
-      "bytes": 106945,
+      "bytes": 107146,
       "path": "briefs/WV.pdf",
-      "sha256": "2238029c9bd6199a6aeed1e3f20a09e991e3152bce10ce7326d3becfe092e348"
+      "sha256": "316d4b68064d65336389e89230e130d6307bc0eda8c958c9c5c98136f2c83e23"
     },
     {
-      "bytes": 106809,
+      "bytes": 107024,
       "path": "briefs/WY.pdf",
-      "sha256": "41e5cfac26d10c002462e959bf158a03d5fc17d5cff0260d0458e4141f5d9c82"
+      "sha256": "b465d77a9ef513a1050dd4224f7c6b93e4880a1fd1e8d69286745ee55dd0f33c"
     },
     {
       "bytes": 99336,
@@ -328,9 +328,9 @@
       "sha256": "fe810a3b6e1c0b4c8440a55d323d7b9d7d1af00f7085fa31a9f81020f781d11d"
     },
     {
-      "bytes": 271945,
+      "bytes": 271932,
       "path": "claims.json",
-      "sha256": "0e598e07cb3db0dd0554bc6a9515d0353c2684cc7d071d58275371a093de0995"
+      "sha256": "c53b359b713a77819ba8b47e19749a09b03cfd0734ce5f83358555d3a06241b8"
     },
     {
       "bytes": 18657,
@@ -338,9 +338,9 @@
       "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
     },
     {
-      "bytes": 2883,
+      "bytes": 2871,
       "path": "config/defaults.json",
-      "sha256": "8635ded8acc0479ea7c5ef5de1788db63ffeb5877a7d470548f92d84c9483403"
+      "sha256": "754e2ac929d77db9dfa4de7dc02d956d602d2772c2daa23c6ef0ad4da9f428f2"
     },
     {
       "bytes": 1909,
@@ -423,14 +423,14 @@
       "sha256": "8e05c8077fe3665252324c306fdacdd2ec9db346465ae3b53b48884af8667da4"
     },
     {
-      "bytes": 25678,
+      "bytes": 26026,
       "path": "data/processed/contracts_by_fy.csv",
-      "sha256": "b7e79ff700088844abf22260532c6052e9b18714ede95b1c12fc286f7679f096"
+      "sha256": "0c24f4b26fd3240e6de1aa695ce9aa558bfd28047a9cd38bd2899f69bcfc4f25"
     },
     {
-      "bytes": 200327,
+      "bytes": 198635,
       "path": "data/processed/contracts_by_fy.json",
-      "sha256": "76c9e7847155f8adfa3b2eb7201e7f0888d307cc140a0d60deb7ea2f3bce98cf"
+      "sha256": "439703db68308c7c8705ad62dac79ab5de86e21639ada0a95f408116025974db"
     },
     {
       "bytes": 7408,
@@ -3913,19 +3913,19 @@
       "sha256": "f3ef70c87f6a794bab708b025749634d8af0d36b6ea2e143a689266b31c96d19"
     },
     {
-      "bytes": 7266,
+      "bytes": 7730,
       "dataset_or_table": "search/spending_over_time (prime contract transactions, award types A-D)",
-      "path": "data/raw/usaspending/over_time__govwide__subcontinent_asian_asian_indian_american_owned_business.json",
-      "retrieved_at_utc": "2026-12-29T08:44:32Z",
-      "sha256": "23875e51671e18774b2532510771c6779ef8b6c6f03116344afaaaf2584642e6",
+      "path": "data/raw/usaspending/over_time__govwide__subcontinent_asian_indian_american_owned_business.json",
+      "retrieved_at_utc": "2026-12-30T16:04:24Z",
+      "sha256": "7e84831ea154f6e4c407b94d85484257208df8a48b0411f0c91369d7b93371b3",
       "source_agency": "U.S. Department of the Treasury (USAspending.gov)",
       "source_url": "https://api.usaspending.gov/api/v2/search/spending_over_time/",
       "vintage": "FY2008-FY2026"
     },
     {
-      "bytes": 1114,
-      "path": "data/raw/usaspending/over_time__govwide__subcontinent_asian_asian_indian_american_owned_business.json.provenance.json",
-      "sha256": "f7f51c6705ae86885328285b23031e90ab47a8c4f35abc7c343e2d9bbf4ce546"
+      "bytes": 1096,
+      "path": "data/raw/usaspending/over_time__govwide__subcontinent_asian_indian_american_owned_business.json.provenance.json",
+      "sha256": "8d7332281fdef5b7c1cc53c388e3477cdf920964f6f1d3937294456f10677930"
     },
     {
       "bytes": 7728,
@@ -3943,9 +3943,9 @@
       "sha256": "183af35eafb4fa7029bbe02aee893a9a55170fd8c6d5112507f96e6fe432644f"
     },
     {
-      "bytes": 113695,
+      "bytes": 113677,
       "path": "provenance.json",
-      "sha256": "d4b28ccdd396cd06fead1fb66a73976da4d0d0a6d9a9ecd9225f7468ae200982"
+      "sha256": "fd93b70e231351ac8d8ebf1dae185bc7c5f84dd439d5d0df69648e435a777dca"
     },
     {
       "bytes": 59,
@@ -3968,6 +3968,11 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "bytes": 6957,
+      "path": "site/404.html",
+      "sha256": "1a2fa37e545b9b6f5c68aa513ee75f4c145df1cd3dd3841624311c6061748f8a"
+    },
+    {
       "bytes": 15,
       "path": "site/CNAME",
       "sha256": "6bfa2456b2a1aed27388d52c71dc73865a67b3a4b6062f941a6550c73c8b9d86"
@@ -3983,14 +3988,14 @@
       "sha256": "4d8e766d6a80a51880242a9c12d7d0b8d9cbe834563b348808f7702099a44535"
     },
     {
-      "bytes": 12591,
+      "bytes": 13333,
       "path": "site/about/index.html",
-      "sha256": "c0d7eae45c1d8a008177ad80eff198c51a6d1e0f91738757dc9bf325cf62567c"
+      "sha256": "c345629f34accc6c660ea523bd8e055bc5734d0a15c97d14e0bdb2e59b005ebc"
     },
     {
-      "bytes": 8729,
+      "bytes": 10287,
       "path": "site/assets/ana.css",
-      "sha256": "8f6550e9a2d873e8b6fde26cb8edf900ac3067bb359c276ec9ca578463d03b8f"
+      "sha256": "02b12f664ef3a3f7df3e1ad925a91046b6d9be5171430fabdf6850a402e72f19"
     },
     {
       "bytes": 411,
@@ -4003,299 +4008,304 @@
       "sha256": "70d5240f2ffcdb0d9fdaf7980374fd768a05c032612440865d2e6a1a30b16d74"
     },
     {
-      "bytes": 105455,
+      "bytes": 320408,
+      "path": "site/assets/og-image.png",
+      "sha256": "e7a7c3bcf5f11e0b3bdd0e0a8ee60836047348e24e74a0e4ce8328f3ca2f4050"
+    },
+    {
+      "bytes": 105655,
       "path": "site/briefs/AK.pdf",
-      "sha256": "8f2cf5eea26a9721c904a9bac7c12f97480cffe9e09ab538f14dca514174926f"
+      "sha256": "951e896c35c542dd1fca69f0a142cde0b9afba94800930ff17c1ac362623edf0"
     },
     {
-      "bytes": 105503,
+      "bytes": 105702,
       "path": "site/briefs/AL.pdf",
-      "sha256": "1cc7033ccbac17c77a6b0dafd8ffa1f910c70291b6dbacfbe1f50ebc4390f40f"
+      "sha256": "b3e01c71b7dec1275f5551a42c41d7d9c23997d0d59a821027fcb691861e4165"
     },
     {
-      "bytes": 105401,
+      "bytes": 105610,
       "path": "site/briefs/AR.pdf",
-      "sha256": "845459c783cef978ff2c51ba1bf59469ab615e3348ed8f572e773651c9e3d470"
+      "sha256": "a29679657d1f0f1d080ee7adefc7494d62dc94c85486641e980112fa975c3071"
     },
     {
-      "bytes": 106144,
+      "bytes": 106379,
       "path": "site/briefs/AS.pdf",
-      "sha256": "e543eb34174660a89bc5fd75ec8e8d51e72b8229aee0a789331664fc8cc763c3"
+      "sha256": "192624076ac4b2db30e70d90fe436735eb8f470cd4d65acb6482dbe44b78fd3b"
     },
     {
-      "bytes": 105852,
+      "bytes": 106061,
       "path": "site/briefs/AZ.pdf",
-      "sha256": "7224e36105316816547639529e38164786a38fcb2a2551b054856d1662e20021"
+      "sha256": "3a8183f56abb1769fdd7e28e35e455765b6e33e9950080d6ea5809993cb2ff23"
     },
     {
-      "bytes": 105439,
+      "bytes": 105649,
       "path": "site/briefs/CA.pdf",
-      "sha256": "382d78f56e7e8010af40aedc53a82c2d10d42e9b49f6dfb020fd8151f2e79b39"
+      "sha256": "9af36fdfd3a41f98ba952cc3f46ab292cdb2a049378e8432fc31f464b5f6e7d2"
     },
     {
-      "bytes": 105600,
+      "bytes": 105798,
       "path": "site/briefs/CO.pdf",
-      "sha256": "273572f5602da8543942e21a4f27144e780412125bdda40344030fe1ee750d43"
+      "sha256": "2e92d4a8ab011bdbbc5e7351c6748bfde24d905ce832e45f6a2311f44dccb67a"
     },
     {
-      "bytes": 105694,
+      "bytes": 105896,
       "path": "site/briefs/CT.pdf",
-      "sha256": "a483811e83f8659ee32d94d81585895abbc9c818e14713199d501aeb395b7f57"
+      "sha256": "d0235e59b1e1a6fa6da137e79ac3583c38df8d87d21fbbbe9b37cc6f06e2bf52"
     },
     {
-      "bytes": 106326,
+      "bytes": 106533,
       "path": "site/briefs/DC.pdf",
-      "sha256": "2ce5c73a7939bd37b87d05e4949e2a17792c66afaf6689129406398889e10229"
+      "sha256": "22171d1a322d066a9fa82e84336ca9fa41160eca592aa44512d3da03c7ee74f6"
     },
     {
-      "bytes": 105780,
+      "bytes": 105990,
       "path": "site/briefs/DE.pdf",
-      "sha256": "21b802073e10573f28842f813984656977eba9bb1d40097f0ecfeea5182e0993"
+      "sha256": "5467f824d58bf422f816aba7e4603ca4bb4eb2628da127b3fa823604dfe1105a"
     },
     {
-      "bytes": 105474,
+      "bytes": 105684,
       "path": "site/briefs/FL.pdf",
-      "sha256": "fa9712633557cdce1388ee4a4f10b66f69201277bfdf44ce3283c77c40d18e16"
+      "sha256": "da7482ddf1f5b9978fca043d12f70f478af2242a13d3656cd1d02c98aa0fd7e8"
     },
     {
-      "bytes": 105857,
+      "bytes": 106064,
       "path": "site/briefs/GA.pdf",
-      "sha256": "2cec68e9a2006c9594daef88f78342349f1f66318e27e7b8d461b0ad15731703"
+      "sha256": "5dd5939f2b4a0ccfbe0e6225090aa8757536b7c52b1f8af215aabe571153670d"
     },
     {
-      "bytes": 106046,
+      "bytes": 106268,
       "path": "site/briefs/GU.pdf",
-      "sha256": "eae6160aff8d5bfa51206b42d4bdf31b4767b9595afb0fa0a41f81350011fdcc"
+      "sha256": "d50762b7a1c8566d3d2ab369d5661587357f43771e03a3706a8d10d5f88a772e"
     },
     {
-      "bytes": 105902,
+      "bytes": 106115,
       "path": "site/briefs/HI.pdf",
-      "sha256": "85ab869bc548fff22ddd4a7cace9ab60f373c42f956d78140cb1fdb6709ad55f"
+      "sha256": "4aff6b6434183d81321a90de1761ef539281af4a4cdb9a6597f093842c8172fc"
     },
     {
-      "bytes": 105826,
+      "bytes": 106041,
       "path": "site/briefs/IA.pdf",
-      "sha256": "61dcfd4098dce0a8b5162bfc9c2320167e87d7d865383c795faf4f26ec09e334"
+      "sha256": "624f3166ba6fbb77494a19b0deb47faed957f9ba8495ecbe5eb0f7e5a73daf25"
     },
     {
-      "bytes": 105501,
+      "bytes": 105703,
       "path": "site/briefs/ID.pdf",
-      "sha256": "c51fad2c44c6dfc16497358c7455b5d39a5da029763e123ddb7347259f555098"
+      "sha256": "445dc83a9cfd6456737f71ac34b2b3a33aa1e6e1aeb752c2eac40bf90d7d64fd"
     },
     {
-      "bytes": 105299,
+      "bytes": 105507,
       "path": "site/briefs/IL.pdf",
-      "sha256": "5e67f132d127213215866764f21beb07e8aa5fec525488e2d56384cab0b0a548"
+      "sha256": "29e25da45bd8dbe8263ddb1917b97b16e45f9be2092c28337a8a19dda183fd68"
     },
     {
-      "bytes": 105299,
+      "bytes": 105505,
       "path": "site/briefs/IN.pdf",
-      "sha256": "d7d6890f6e9f4c207feaff1c1890eec30185bb2b48b1889ea7f3075831b996bd"
+      "sha256": "ceaead1378c613d193b3a4f907366ef4891cd7d260d7c793e9aba6c73ac4def4"
     },
     {
-      "bytes": 105574,
+      "bytes": 105774,
       "path": "site/briefs/KS.pdf",
-      "sha256": "4fcf6df0f99a45d973e5fd9568b74da8250c30970f070e3e21db3a15188ba372"
+      "sha256": "7ac24a96d533969677288e81972eb45853cda9e329d186fd403c5939d3f79d2f"
     },
     {
-      "bytes": 105500,
+      "bytes": 105706,
       "path": "site/briefs/KY.pdf",
-      "sha256": "abf409c96120801bd00994bca555e7f40e76b56b8332adc79074d782ac03dcad"
+      "sha256": "488814e0f5d7b16bdaec0d62b6a016654651e66eef69615819f0e54dab7d5a38"
     },
     {
-      "bytes": 105524,
+      "bytes": 105723,
       "path": "site/briefs/LA.pdf",
-      "sha256": "59258c366d8676a26406f9980eeb5f85f355a2d28781cb8c2e20243b58561ed9"
+      "sha256": "4ec1a34ebe4a5638f7ba6dc0b13446ef229bcac0ed356da718328affea1956cb"
     },
     {
-      "bytes": 105924,
+      "bytes": 106134,
       "path": "site/briefs/MA.pdf",
-      "sha256": "c273651bd5b77657da7ae0c62763129a3cebbb3d95e131ad754a91e1a09f2621"
+      "sha256": "663f76c149cffe562777659312d55750eae1b53bea44758348b35749981c12e3"
     },
     {
-      "bytes": 105699,
+      "bytes": 105904,
       "path": "site/briefs/MD.pdf",
-      "sha256": "92f078f49722c97cf138edf700be7df065b0a04382253ebe52de9291950092de"
+      "sha256": "642e4839ce165fcde2eace48d26ec17851f6ee32c1024e4bf73e03163ee3b19e"
     },
     {
-      "bytes": 105551,
+      "bytes": 105757,
       "path": "site/briefs/ME.pdf",
-      "sha256": "2f2ee04c99f184dd6f77845ca84df2bf98360c087b205c533a210d7765628c96"
+      "sha256": "097ae7fffc4b8b5d77deb483be53fd8d0d2d4935eb43f71696d250322584e7cc"
     },
     {
-      "bytes": 105844,
+      "bytes": 106048,
       "path": "site/briefs/MI.pdf",
-      "sha256": "c1d766057e74265022e5e7f0150f59115eaddd3a08dc2a4268e42d712d796a03"
+      "sha256": "8ec62df088d6e495c4a91c49645562ccffd080c9d63abe9289ea07655464d11c"
     },
     {
-      "bytes": 105704,
+      "bytes": 105914,
       "path": "site/briefs/MN.pdf",
-      "sha256": "9820f84cc97e1a4b7cfef02981e362870f82ae5ceac6681b7db3b052b4963f80"
+      "sha256": "7fa2ac02028c1db3ad98f2c1fb0512c40a3a4f426b8d98a42ee2ad017b3a8784"
     },
     {
-      "bytes": 105801,
+      "bytes": 106005,
       "path": "site/briefs/MO.pdf",
-      "sha256": "79b7c75dc79e313f7ece301082f02220bd4b187810cd8aac076c5b041b7f9cf1"
+      "sha256": "b373b2bf82d5420c11e81f8b18b8148d600cc37f6e8e1e8aad2b7926cb40853e"
     },
     {
-      "bytes": 106991,
+      "bytes": 107219,
       "path": "site/briefs/MP.pdf",
-      "sha256": "1452baad0f9cc2f95edc3dab48533ed3360e62aa89bef4f3717e22a9f132b321"
+      "sha256": "3b74e5b7f2f6e3cc807aa11a0d9eb29afb962b4c1f57dc17ab97b6a20fb07da5"
     },
     {
-      "bytes": 105503,
+      "bytes": 105708,
       "path": "site/briefs/MS.pdf",
-      "sha256": "9ca55f84ec7aedfea70e8182b6863984a05e9d0a4419f6a6de53c50615d9b801"
+      "sha256": "cdca0cf9e47ce4c30f8619a5bf37dd3be3da7cd3a02bfb91177eb6c6cb6c13dd"
     },
     {
-      "bytes": 105764,
+      "bytes": 105973,
       "path": "site/briefs/MT.pdf",
-      "sha256": "82ef9d18bb6714e4c66a18b41a271f5b8be8a60dae60298b51c0964d89db32ac"
+      "sha256": "54e732ad78e991e0f712b026492ca2b62a649280cf95a21b7168c467efaaa034"
     },
     {
-      "bytes": 105780,
+      "bytes": 105990,
       "path": "site/briefs/NC.pdf",
-      "sha256": "305b5798ab3515310728adf7522121e6c482a25e75a8348006503afead3b8382"
+      "sha256": "bbe6f503bd0b00632c33a3981727e8f038588cc5e8aa694fbb99a11d70f4cd95"
     },
     {
-      "bytes": 105960,
+      "bytes": 106169,
       "path": "site/briefs/ND.pdf",
-      "sha256": "87d4fa652e4d7034a2f0371b9d9ce0647b06c6d5bfa6912071b966cb3e420d4e"
+      "sha256": "133d65c7b0bf36ec0814536ce5adff5a22bce63816dfbc256685f3097c93bd86"
     },
     {
-      "bytes": 105367,
+      "bytes": 105576,
       "path": "site/briefs/NE.pdf",
-      "sha256": "1d19c7f9cccf035621865e2890a2fdbd422b9df414d5aa72c664c86fab52574a"
-    },
-    {
-      "bytes": 106372,
-      "path": "site/briefs/NH.pdf",
-      "sha256": "d60ce86e083346e44923f96c5e8c08142135222e0307dab774448a5d45d4ff75"
-    },
-    {
-      "bytes": 106020,
-      "path": "site/briefs/NJ.pdf",
-      "sha256": "9dade382a9ffa07fa84cc633122f76449d4357927b417af31b6860ff2a6ef253"
-    },
-    {
-      "bytes": 106937,
-      "path": "site/briefs/NM.pdf",
-      "sha256": "7ddc701a5b6cb82e378a91e53c1a6d5e2e8a42a45c9f89af7eeee16acadd63a8"
-    },
-    {
-      "bytes": 105474,
-      "path": "site/briefs/NV.pdf",
-      "sha256": "45cc6fd36bc7aefc2225fa8724edb85fbb40a346928149662e0eabe2c3eaa629"
-    },
-    {
-      "bytes": 106216,
-      "path": "site/briefs/NY.pdf",
-      "sha256": "a12077ec17e76858dd78eb0f38ce570fd761339e27d4f080a9600ae7bdcf3d61"
-    },
-    {
-      "bytes": 105592,
-      "path": "site/briefs/OH.pdf",
-      "sha256": "9425cb73e58539a8689737d0808d614dd9b2f2a5880b271d1b6d72f92f3f40f2"
-    },
-    {
-      "bytes": 106235,
-      "path": "site/briefs/OK.pdf",
-      "sha256": "a28fd2541626d9315affce5b4b3de7922c0c34dadc68e3b19bda63109396d277"
-    },
-    {
-      "bytes": 105755,
-      "path": "site/briefs/OR.pdf",
-      "sha256": "4f7a27dd43a58d67bcbf475028889bdb1e5d6cde866cc4fad1148f0eab40239e"
-    },
-    {
-      "bytes": 105967,
-      "path": "site/briefs/PA.pdf",
-      "sha256": "d3e5583aedb4b03ec97b3100654eec99ea4b46d802f4c9da45904d9686fa0420"
+      "sha256": "83f333b79ff8aa53da52b82ecef7fe771f9e6cedad92dd31e538caba0d0c896d"
     },
     {
       "bytes": 106579,
+      "path": "site/briefs/NH.pdf",
+      "sha256": "b8c120225c65b2b95137fbf77b271836ceb05cb6b534092c11eaadd342625938"
+    },
+    {
+      "bytes": 106222,
+      "path": "site/briefs/NJ.pdf",
+      "sha256": "67f5f9b4ace518b06ea652ddb9376715c13d1a6b89601f2a58c33eea62914ab5"
+    },
+    {
+      "bytes": 107140,
+      "path": "site/briefs/NM.pdf",
+      "sha256": "531aa2f6a94776e1395268afd1cb72cee3ae1a50a173eac97378b1ca11dcf6e4"
+    },
+    {
+      "bytes": 105675,
+      "path": "site/briefs/NV.pdf",
+      "sha256": "3ffa4da49a8eefdf37315ca38dc6d4de14e511578bf69ae6f6893948420e4fa0"
+    },
+    {
+      "bytes": 106420,
+      "path": "site/briefs/NY.pdf",
+      "sha256": "b33b251a8008cc401e18e0392f65b4db17629a83485b966fada5db98fd5df668"
+    },
+    {
+      "bytes": 105801,
+      "path": "site/briefs/OH.pdf",
+      "sha256": "3aefdf147f5daddaabcc2a9459b794885e94d7df8ad89bfa971336e81b7c643f"
+    },
+    {
+      "bytes": 106444,
+      "path": "site/briefs/OK.pdf",
+      "sha256": "f9cfb3f9b1a7a895de58120ecd4cfd3b9f18a75f8b5480710106f6fb703a7505"
+    },
+    {
+      "bytes": 105959,
+      "path": "site/briefs/OR.pdf",
+      "sha256": "c86e20848913dc3fccbdea2a38356c0f3ebbb399985c6288d8c234c161e9219a"
+    },
+    {
+      "bytes": 106167,
+      "path": "site/briefs/PA.pdf",
+      "sha256": "216c2349d00cf536c1332755a747904b9e2c5a254080ef162d244b40a25f3d9a"
+    },
+    {
+      "bytes": 106805,
       "path": "site/briefs/PR.pdf",
-      "sha256": "6e7b80f0821c4830a76ef230a6c88e090ccdcd24d18d9b2e43eb9a870b798bff"
-    },
-    {
-      "bytes": 106092,
-      "path": "site/briefs/RI.pdf",
-      "sha256": "635dd1c8d9143c3a396817d02e1482395b6eeab62ce55dc5680fb911e10f1b82"
-    },
-    {
-      "bytes": 106329,
-      "path": "site/briefs/SC.pdf",
-      "sha256": "493f136e3a2ca945e5fd9086fab09409632cba6d1301701ae03a4fbc3b0cfa14"
+      "sha256": "b9c8663c6d25ae4d6281e4fa5deb028a16b2634cdd6f15c7922c3f59e53c7f2d"
     },
     {
       "bytes": 106292,
+      "path": "site/briefs/RI.pdf",
+      "sha256": "d4f6f6ba4efa5fcde7655344d5026715d57c8bcaf00034710bb68a772bd37005"
+    },
+    {
+      "bytes": 106539,
+      "path": "site/briefs/SC.pdf",
+      "sha256": "27bc5fc2b760c71a553780f6ec3cc8cfa259a57f377c6c391de209e6ff54546b"
+    },
+    {
+      "bytes": 106497,
       "path": "site/briefs/SD.pdf",
-      "sha256": "4975f9684bf08bb274276e3fd02a939519778e9cb7062b58fbbc0a5bc2b83e24"
+      "sha256": "18ef08f77d3a8c366dbc785da0b51b5fe9386d3b15516e0282f41b1c3c1f329c"
     },
     {
-      "bytes": 105146,
+      "bytes": 105349,
       "path": "site/briefs/TN.pdf",
-      "sha256": "bc4af896b046a4148a479c08bca46ac0eb0137c3aa88e121e706bcd1d4df0c19"
+      "sha256": "47831b103b7c21bfd3a897864dbd372c9a910d34f5606ed1d4ca7e2f26a3976d"
     },
     {
-      "bytes": 105636,
+      "bytes": 105847,
       "path": "site/briefs/TX.pdf",
-      "sha256": "a2f9c9fef016b2cd9bb41dfacc3d9ed63e078a8e73c44839e12f4ccecca5f4cc"
+      "sha256": "4d316c5cb5e794cf426940dad015e868758da8858a081978faaf8d620dd8e3c9"
     },
     {
-      "bytes": 105378,
+      "bytes": 105575,
       "path": "site/briefs/UT.pdf",
-      "sha256": "b6c213ac18472135a38631fb0041f01e66a9c19ec8ac1e9249511eef387a4ff5"
+      "sha256": "30840cc5e56deb728bd66c3f65f1d399d97903b20be58073d00538ce090215a3"
     },
     {
-      "bytes": 105434,
+      "bytes": 105645,
       "path": "site/briefs/VA.pdf",
-      "sha256": "671dfe82110ca2d3178f221132f4a5833e2a3a446cfa76ea36f135ee53327dc2"
+      "sha256": "1f99da317faeac47002d0d21dba35bfa5b14108321ac9d9ee7d741cf8b866eb0"
     },
     {
-      "bytes": 106515,
+      "bytes": 106729,
       "path": "site/briefs/VI.pdf",
-      "sha256": "62eac1a7256c764342eacbc825283d4adf96fcff2dafc52f5197bfff7f30e6c7"
+      "sha256": "d7ac891fb0e9cdeef6ba2f46be4cb186dea67e216c5d30c44cbf4bda22a5ba07"
     },
     {
-      "bytes": 105733,
+      "bytes": 105949,
       "path": "site/briefs/VT.pdf",
-      "sha256": "f69458ade2489f9941b6a699e4ba188130826278d4f28543b5e7623ef1f6f9b6"
+      "sha256": "d05727c50d6096cd28833fbeb4d7569540e0b20bf60ab5cc22dc5a453ffdfa3a"
     },
     {
-      "bytes": 107055,
+      "bytes": 107257,
       "path": "site/briefs/WA.pdf",
-      "sha256": "89e400f6da0afa45518858054aec0abfdd472ac8561789e87ac20543bc4a73d8"
+      "sha256": "ce1e97fbbe60779cc256564726fc92334b90ae3ac49dd53988426100ed118b56"
     },
     {
-      "bytes": 106461,
+      "bytes": 106665,
       "path": "site/briefs/WI.pdf",
-      "sha256": "fb9f6d23d7d15efd58aac8018221a42b12981f2a2d174b1fe7728b96637a136d"
+      "sha256": "5570f523b1ed86e9db2b8a3899f1a91ce16af89efbd4d9d43fdd9a9dd36e167f"
     },
     {
-      "bytes": 106945,
+      "bytes": 107146,
       "path": "site/briefs/WV.pdf",
-      "sha256": "2238029c9bd6199a6aeed1e3f20a09e991e3152bce10ce7326d3becfe092e348"
+      "sha256": "316d4b68064d65336389e89230e130d6307bc0eda8c958c9c5c98136f2c83e23"
     },
     {
-      "bytes": 106809,
+      "bytes": 107024,
       "path": "site/briefs/WY.pdf",
-      "sha256": "41e5cfac26d10c002462e959bf158a03d5fc17d5cff0260d0458e4141f5d9c82"
+      "sha256": "b465d77a9ef513a1050dd4224f7c6b93e4880a1fd1e8d69286745ee55dd0f33c"
     },
     {
-      "bytes": 230584,
+      "bytes": 231329,
       "path": "site/claims.html",
-      "sha256": "05a6b5212e3ad4dcca1c2d0548549d97f548095356ac2487cc3c13c59d64adf7"
+      "sha256": "2bcf2aa01d30251eec50f2a71e6149a4b711788a31cf3f8c3caa9661d5952aa3"
     },
     {
-      "bytes": 22811,
+      "bytes": 23877,
       "path": "site/compare/index.html",
-      "sha256": "062234fc135cfad71f308c0a6cf3f37542a5a40ae480d69d6f6f5a46d4879400"
+      "sha256": "d7e29e897c65cf9d15346d33d09512279dc869b07ab83f630c1a65ab1c78c381"
     },
     {
-      "bytes": 5201,
+      "bytes": 2499,
       "path": "site/compare.html",
-      "sha256": "ffc0b04f5528d9279e3a270b2e3ca1dc5357cab07d1fa84694b598cefcbb42cf"
+      "sha256": "141fdf37fdf3dcb889918d5d0dfbff9cca334bc278fce813b2e6049cc25c9779"
     },
     {
       "bytes": 1886,
@@ -4338,9 +4348,9 @@
       "sha256": "fe810a3b6e1c0b4c8440a55d323d7b9d7d1af00f7085fa31a9f81020f781d11d"
     },
     {
-      "bytes": 271945,
+      "bytes": 271932,
       "path": "site/data/claims.json",
-      "sha256": "0e598e07cb3db0dd0554bc6a9515d0353c2684cc7d071d58275371a093de0995"
+      "sha256": "c53b359b713a77819ba8b47e19749a09b03cfd0734ce5f83358555d3a06241b8"
     },
     {
       "bytes": 10498,
@@ -4353,9 +4363,9 @@
       "sha256": "f5dfdf948f46437d05b3ff8f772534ca000f4458257341a41b149af8ab5dee7f"
     },
     {
-      "bytes": 25678,
+      "bytes": 26026,
       "path": "site/data/contracts_by_fy.csv",
-      "sha256": "b7e79ff700088844abf22260532c6052e9b18714ede95b1c12fc286f7679f096"
+      "sha256": "0c24f4b26fd3240e6de1aa695ce9aa558bfd28047a9cd38bd2899f69bcfc4f25"
     },
     {
       "bytes": 7408,
@@ -4388,9 +4398,9 @@
       "sha256": "4e215b5b305b5dd346c72527b50de7d7a16fac4896d0241911c7b37c0b727f41"
     },
     {
-      "bytes": 113695,
+      "bytes": 113677,
       "path": "site/data/provenance.json",
-      "sha256": "d4b28ccdd396cd06fead1fb66a73976da4d0d0a6d9a9ecd9225f7468ae200982"
+      "sha256": "fd93b70e231351ac8d8ebf1dae185bc7c5f84dd439d5d0df69648e435a777dca"
     },
     {
       "bytes": 14494,
@@ -4423,314 +4433,314 @@
       "sha256": "9e6d20e0b0dccc54cb0d391e2d8271eb7c03550621a5f07a1bad2d23a17fa5ca"
     },
     {
-      "bytes": 125256,
+      "bytes": 11185,
+      "path": "site/es/404.html",
+      "sha256": "b6ea69ca349926e05eef060ec5c5c3a8b11c520cb1c5168ff913884a1707618a"
+    },
+    {
+      "bytes": 125153,
       "path": "site/es/REPORT_es.md",
-      "sha256": "2c4516e99a57c8ba5a56389b6eb5a8d63bb1dc6aae9c7c8a73246d87a6f2229d"
+      "sha256": "fb6f1fbfe2d34110eb06e01b87f8e63aa0059c223fbc4821c74bade1f8d8bf54"
     },
     {
-      "bytes": 13492,
+      "bytes": 14319,
       "path": "site/es/about/index.html",
-      "sha256": "5a8671679d29597ecb29e18e9c31dcd014204698cd7b3b7ef5f85a91c2296925"
+      "sha256": "8dc92edea48b488c9385991994d55e987e95d0bad6fcbb902f1e4b35190ba84d"
     },
     {
-      "bytes": 105455,
+      "bytes": 108929,
       "path": "site/es/briefs/AK.pdf",
-      "sha256": "8f2cf5eea26a9721c904a9bac7c12f97480cffe9e09ab538f14dca514174926f"
+      "sha256": "92eec1829d9d263671cd3f6beb14d95cfc6085e1d6e235f0b88edf713457a045"
     },
     {
-      "bytes": 105503,
+      "bytes": 108701,
       "path": "site/es/briefs/AL.pdf",
-      "sha256": "1cc7033ccbac17c77a6b0dafd8ffa1f910c70291b6dbacfbe1f50ebc4390f40f"
+      "sha256": "c17ceeedca62d449cf5586dce19569d866b7b7a278da7e543d333e08a006194e"
     },
     {
-      "bytes": 105401,
+      "bytes": 108681,
       "path": "site/es/briefs/AR.pdf",
-      "sha256": "845459c783cef978ff2c51ba1bf59469ab615e3348ed8f572e773651c9e3d470"
+      "sha256": "aea6e5b8dbb0cdd58c4ac731e746a36c61340d55dc755af82224df89690c6164"
     },
     {
-      "bytes": 106144,
+      "bytes": 109860,
       "path": "site/es/briefs/AS.pdf",
-      "sha256": "e543eb34174660a89bc5fd75ec8e8d51e72b8229aee0a789331664fc8cc763c3"
+      "sha256": "b386855c87b3696db6f9a0fdc1a4d401160f21803f035dea36656c61da654908"
     },
     {
-      "bytes": 105852,
+      "bytes": 109065,
       "path": "site/es/briefs/AZ.pdf",
-      "sha256": "7224e36105316816547639529e38164786a38fcb2a2551b054856d1662e20021"
+      "sha256": "b9b4123b182fd07fda6795ceb8d29937b762a14b4ab9ad26a1cf05d7244aeb0f"
     },
     {
-      "bytes": 105439,
+      "bytes": 108556,
       "path": "site/es/briefs/CA.pdf",
-      "sha256": "382d78f56e7e8010af40aedc53a82c2d10d42e9b49f6dfb020fd8151f2e79b39"
+      "sha256": "511d2695e445f67e5df9763f3d24c41ec59201fdf1769beb160148f13fc522b9"
     },
     {
-      "bytes": 105600,
+      "bytes": 108572,
       "path": "site/es/briefs/CO.pdf",
-      "sha256": "273572f5602da8543942e21a4f27144e780412125bdda40344030fe1ee750d43"
+      "sha256": "3493aa4a8453d73d271675f4b8c880d491483f430355592c5399a4b8d3483feb"
     },
     {
-      "bytes": 105694,
+      "bytes": 108473,
       "path": "site/es/briefs/CT.pdf",
-      "sha256": "a483811e83f8659ee32d94d81585895abbc9c818e14713199d501aeb395b7f57"
+      "sha256": "9fb97b279be2d371485a44859986544fc89e6cdb497ac8a014953ae38a04bdf5"
     },
     {
-      "bytes": 106326,
+      "bytes": 109258,
       "path": "site/es/briefs/DC.pdf",
-      "sha256": "2ce5c73a7939bd37b87d05e4949e2a17792c66afaf6689129406398889e10229"
+      "sha256": "6f10dbb52f16e28166bb36265a2846e7568d8fd455b00ebf29dcce2b75c8397e"
     },
     {
-      "bytes": 105780,
+      "bytes": 109433,
       "path": "site/es/briefs/DE.pdf",
-      "sha256": "21b802073e10573f28842f813984656977eba9bb1d40097f0ecfeea5182e0993"
+      "sha256": "927b7707166386f9a65d6611bd801e300d5aa7399313fda6207b8a75ad859fd2"
     },
     {
-      "bytes": 105474,
+      "bytes": 108370,
       "path": "site/es/briefs/FL.pdf",
-      "sha256": "fa9712633557cdce1388ee4a4f10b66f69201277bfdf44ce3283c77c40d18e16"
+      "sha256": "8ce6820828ddbf2c53a7c94c23201275bdc263d67a3dfd8ceaff565ff1461967"
     },
     {
-      "bytes": 105857,
+      "bytes": 109312,
       "path": "site/es/briefs/GA.pdf",
-      "sha256": "2cec68e9a2006c9594daef88f78342349f1f66318e27e7b8d461b0ad15731703"
+      "sha256": "be5edff64a208f03de00ee88308819d7e60d0886446a9fd5769e77fdaaf5c61d"
     },
     {
-      "bytes": 106046,
+      "bytes": 108873,
       "path": "site/es/briefs/GU.pdf",
-      "sha256": "eae6160aff8d5bfa51206b42d4bdf31b4767b9595afb0fa0a41f81350011fdcc"
+      "sha256": "99638dca426dea7abff42eddeb5caf883a1cdda56c29640219bcf7ba4e3dd000"
     },
     {
-      "bytes": 105902,
+      "bytes": 109696,
       "path": "site/es/briefs/HI.pdf",
-      "sha256": "85ab869bc548fff22ddd4a7cace9ab60f373c42f956d78140cb1fdb6709ad55f"
+      "sha256": "d8eafe49d90bb38f97625d7baaaebac17df8d18c8e6e9dfa72ba5edfc9cac1d9"
     },
     {
-      "bytes": 105826,
+      "bytes": 109319,
       "path": "site/es/briefs/IA.pdf",
-      "sha256": "61dcfd4098dce0a8b5162bfc9c2320167e87d7d865383c795faf4f26ec09e334"
+      "sha256": "c214cafe51321f98209f1ef437d2ea3b9647c65014bfbe2f3e7969100164e01a"
     },
     {
-      "bytes": 105501,
+      "bytes": 108731,
       "path": "site/es/briefs/ID.pdf",
-      "sha256": "c51fad2c44c6dfc16497358c7455b5d39a5da029763e123ddb7347259f555098"
+      "sha256": "31230bb4c2db069418c4442e08078cdfc302d550ce4dffc243339ab3d4b8ad1b"
     },
     {
-      "bytes": 105299,
+      "bytes": 108446,
       "path": "site/es/briefs/IL.pdf",
-      "sha256": "5e67f132d127213215866764f21beb07e8aa5fec525488e2d56384cab0b0a548"
+      "sha256": "8c29255b38f93b7e5ca5fd4b231d7056e1ac551f4d5d14de4c3c2e84cd3288f7"
     },
     {
-      "bytes": 105299,
+      "bytes": 108290,
       "path": "site/es/briefs/IN.pdf",
-      "sha256": "d7d6890f6e9f4c207feaff1c1890eec30185bb2b48b1889ea7f3075831b996bd"
+      "sha256": "b7a4b374fdea185c353247ca71b00e44cb0a62000ed37af7877bb4598ad71ad5"
     },
     {
-      "bytes": 105574,
+      "bytes": 108761,
       "path": "site/es/briefs/KS.pdf",
-      "sha256": "4fcf6df0f99a45d973e5fd9568b74da8250c30970f070e3e21db3a15188ba372"
+      "sha256": "58793df553659577ab6056b4d3138858b8bf28a909bdc6b3bffc97f94fd3abd3"
     },
     {
-      "bytes": 105500,
+      "bytes": 108896,
       "path": "site/es/briefs/KY.pdf",
-      "sha256": "abf409c96120801bd00994bca555e7f40e76b56b8332adc79074d782ac03dcad"
+      "sha256": "b20a30d1eec43774ce26fbd3ea3061b307ad1430ea87647793d5230fa30ced86"
     },
     {
-      "bytes": 105524,
+      "bytes": 108339,
       "path": "site/es/briefs/LA.pdf",
-      "sha256": "59258c366d8676a26406f9980eeb5f85f355a2d28781cb8c2e20243b58561ed9"
+      "sha256": "25bcf2a775dd44af1644e40c3696d68f5c2fa2c5954954b5075b345e2b99eec2"
     },
     {
-      "bytes": 105924,
+      "bytes": 109146,
       "path": "site/es/briefs/MA.pdf",
-      "sha256": "c273651bd5b77657da7ae0c62763129a3cebbb3d95e131ad754a91e1a09f2621"
+      "sha256": "3991dd350e384d47b3f4363eef6b7792117fcb401e545318ff0b11de7b3e1ec3"
     },
     {
-      "bytes": 105699,
+      "bytes": 108969,
       "path": "site/es/briefs/MD.pdf",
-      "sha256": "92f078f49722c97cf138edf700be7df065b0a04382253ebe52de9291950092de"
+      "sha256": "f5dec96c960353875fb5f089eeac7b6b8f5e7f5142abf5bf49547d1a77750743"
     },
     {
-      "bytes": 105551,
+      "bytes": 108651,
       "path": "site/es/briefs/ME.pdf",
-      "sha256": "2f2ee04c99f184dd6f77845ca84df2bf98360c087b205c533a210d7765628c96"
+      "sha256": "8e751ef92da4d5cb9b8d3fc247e176e6214b163d2ec6ea02bb34cebf89ede610"
     },
     {
-      "bytes": 105844,
+      "bytes": 109390,
       "path": "site/es/briefs/MI.pdf",
-      "sha256": "c1d766057e74265022e5e7f0150f59115eaddd3a08dc2a4268e42d712d796a03"
+      "sha256": "b4204ed031db548bd39e3a72b872b24464028cb5a77e3d92dbaccbfecb742d09"
     },
     {
-      "bytes": 105704,
+      "bytes": 108817,
       "path": "site/es/briefs/MN.pdf",
-      "sha256": "9820f84cc97e1a4b7cfef02981e362870f82ae5ceac6681b7db3b052b4963f80"
+      "sha256": "0fb530c019e2b84f286fed3284f3b9c5b7d932a9ea7a10e703b82c133177214f"
     },
     {
-      "bytes": 105801,
+      "bytes": 108824,
       "path": "site/es/briefs/MO.pdf",
-      "sha256": "79b7c75dc79e313f7ece301082f02220bd4b187810cd8aac076c5b041b7f9cf1"
+      "sha256": "247f5f34a5c8555ad57bc1d1e8a4a0518ab40b32f8265d41ed008a0bc14ffde3"
     },
     {
-      "bytes": 106991,
+      "bytes": 110555,
       "path": "site/es/briefs/MP.pdf",
-      "sha256": "1452baad0f9cc2f95edc3dab48533ed3360e62aa89bef4f3717e22a9f132b321"
+      "sha256": "77e2cce760acfb5e2e341a944357e0eb9a6978aa858746fdb0de1a4c46577b31"
     },
     {
-      "bytes": 105503,
+      "bytes": 108806,
       "path": "site/es/briefs/MS.pdf",
-      "sha256": "9ca55f84ec7aedfea70e8182b6863984a05e9d0a4419f6a6de53c50615d9b801"
+      "sha256": "99de6378c36bcb09a948515bac462abdbae756cc1300d6086760bd88613aedcc"
     },
     {
-      "bytes": 105764,
+      "bytes": 108837,
       "path": "site/es/briefs/MT.pdf",
-      "sha256": "82ef9d18bb6714e4c66a18b41a271f5b8be8a60dae60298b51c0964d89db32ac"
+      "sha256": "f4447fab89de8586cf543c578cefe29738e46c3fd9796adff22883a67e2b759c"
     },
     {
-      "bytes": 105780,
+      "bytes": 108893,
       "path": "site/es/briefs/NC.pdf",
-      "sha256": "305b5798ab3515310728adf7522121e6c482a25e75a8348006503afead3b8382"
+      "sha256": "1a7e22b87f93c0a44c637aeacae21ba6a82838833073fa1d038b6697ce754b22"
     },
     {
-      "bytes": 105960,
+      "bytes": 109352,
       "path": "site/es/briefs/ND.pdf",
-      "sha256": "87d4fa652e4d7034a2f0371b9d9ce0647b06c6d5bfa6912071b966cb3e420d4e"
+      "sha256": "68f57e196ab6edc6026e9ab355785ab9fc4cfc253f32b183a7c6f69f95a30b6e"
     },
     {
-      "bytes": 105367,
+      "bytes": 109091,
       "path": "site/es/briefs/NE.pdf",
-      "sha256": "1d19c7f9cccf035621865e2890a2fdbd422b9df414d5aa72c664c86fab52574a"
+      "sha256": "a16df81a0d80b6d2d194be7209974e01855f8c73794f6da69877b0a123cc245a"
     },
     {
-      "bytes": 106372,
+      "bytes": 109946,
       "path": "site/es/briefs/NH.pdf",
-      "sha256": "d60ce86e083346e44923f96c5e8c08142135222e0307dab774448a5d45d4ff75"
+      "sha256": "cad0ca63656b886185c3abd6c572352d5b07bb78dd840c4388f1e35a1b43b30c"
     },
     {
-      "bytes": 106020,
+      "bytes": 109820,
       "path": "site/es/briefs/NJ.pdf",
-      "sha256": "9dade382a9ffa07fa84cc633122f76449d4357927b417af31b6860ff2a6ef253"
+      "sha256": "983b1f373d3d07cc21d306461cd0fb4b1e18fc88ffebb437050ed9db82834526"
     },
     {
-      "bytes": 106937,
+      "bytes": 110603,
       "path": "site/es/briefs/NM.pdf",
-      "sha256": "7ddc701a5b6cb82e378a91e53c1a6d5e2e8a42a45c9f89af7eeee16acadd63a8"
+      "sha256": "8ede2bf6a26036d2c46eb038fbf316843bd82187755c0f517f0be3cf4ffbf0f0"
     },
     {
-      "bytes": 105474,
+      "bytes": 108699,
       "path": "site/es/briefs/NV.pdf",
-      "sha256": "45cc6fd36bc7aefc2225fa8724edb85fbb40a346928149662e0eabe2c3eaa629"
+      "sha256": "4e0a7b2e016c4eb37b20f15b2338d3788cbbc3017735e8e58961687e2f7fdb2f"
     },
     {
-      "bytes": 106216,
+      "bytes": 110123,
       "path": "site/es/briefs/NY.pdf",
-      "sha256": "a12077ec17e76858dd78eb0f38ce570fd761339e27d4f080a9600ae7bdcf3d61"
+      "sha256": "13b27adc419c719defea8e21e6b86b910f93b8f18c056cc2bf2f306088c8e863"
     },
     {
-      "bytes": 105592,
+      "bytes": 108890,
       "path": "site/es/briefs/OH.pdf",
-      "sha256": "9425cb73e58539a8689737d0808d614dd9b2f2a5880b271d1b6d72f92f3f40f2"
+      "sha256": "9dd5bb1c52aa06a9dbf9d067d51ad82c1f4145f4fc1621eb6cd3b83414386d05"
     },
     {
-      "bytes": 106235,
+      "bytes": 109483,
       "path": "site/es/briefs/OK.pdf",
-      "sha256": "a28fd2541626d9315affce5b4b3de7922c0c34dadc68e3b19bda63109396d277"
+      "sha256": "ab28b7342fab818cbb8dab73a83a4d1485f76d99a02138cdbd8445f801b88bae"
     },
     {
-      "bytes": 105755,
+      "bytes": 109058,
       "path": "site/es/briefs/OR.pdf",
-      "sha256": "4f7a27dd43a58d67bcbf475028889bdb1e5d6cde866cc4fad1148f0eab40239e"
+      "sha256": "b10040455b87cc03de07e185e72d1f49dc390cb2a5baa6932e1d3c632c28f186"
     },
     {
-      "bytes": 105967,
+      "bytes": 109167,
       "path": "site/es/briefs/PA.pdf",
-      "sha256": "d3e5583aedb4b03ec97b3100654eec99ea4b46d802f4c9da45904d9686fa0420"
+      "sha256": "0533ddb99ab796b6cc060c782ec46c16c5c5599c9451048d819523500ebd19fa"
     },
     {
-      "bytes": 106579,
+      "bytes": 110375,
       "path": "site/es/briefs/PR.pdf",
-      "sha256": "6e7b80f0821c4830a76ef230a6c88e090ccdcd24d18d9b2e43eb9a870b798bff"
+      "sha256": "fcef7e6921bedfcf68c2412dc8cfd0aac4a64d782c5ecc0ed2a55fcf624c915a"
     },
     {
-      "bytes": 106092,
+      "bytes": 109483,
       "path": "site/es/briefs/RI.pdf",
-      "sha256": "635dd1c8d9143c3a396817d02e1482395b6eeab62ce55dc5680fb911e10f1b82"
+      "sha256": "70e02a1f7cdaa6b90cb8c090a823ec007205e123d9f157f5ce683928605f6706"
     },
     {
-      "bytes": 106329,
+      "bytes": 109301,
       "path": "site/es/briefs/SC.pdf",
-      "sha256": "493f136e3a2ca945e5fd9086fab09409632cba6d1301701ae03a4fbc3b0cfa14"
+      "sha256": "a5e0c7b5c2a14472b8e428a73f8594f4e7c3121c7ec3de555e93235ed4e82694"
     },
     {
-      "bytes": 106292,
+      "bytes": 109740,
       "path": "site/es/briefs/SD.pdf",
-      "sha256": "4975f9684bf08bb274276e3fd02a939519778e9cb7062b58fbbc0a5bc2b83e24"
+      "sha256": "f3cc078e1e84aad79b78b3051178e7dc006da3ee2e61057b6952b15eac5644eb"
     },
     {
-      "bytes": 105146,
+      "bytes": 108238,
       "path": "site/es/briefs/TN.pdf",
-      "sha256": "bc4af896b046a4148a479c08bca46ac0eb0137c3aa88e121e706bcd1d4df0c19"
+      "sha256": "545f215893045ef12edb73a3047dfbff555c347cefef33990bd78990ee9f5454"
     },
     {
-      "bytes": 105636,
+      "bytes": 108891,
       "path": "site/es/briefs/TX.pdf",
-      "sha256": "a2f9c9fef016b2cd9bb41dfacc3d9ed63e078a8e73c44839e12f4ccecca5f4cc"
+      "sha256": "ede89db9f215b242198ac21b003eaf8c08374d2a8c63771ca853e9fba6aa0acb"
     },
     {
-      "bytes": 105378,
+      "bytes": 108716,
       "path": "site/es/briefs/UT.pdf",
-      "sha256": "b6c213ac18472135a38631fb0041f01e66a9c19ec8ac1e9249511eef387a4ff5"
+      "sha256": "27a8845c82bd2649b41408758c2651383fde9161b6de6fe809a1c46c77dd60d7"
     },
     {
-      "bytes": 105434,
+      "bytes": 108850,
       "path": "site/es/briefs/VA.pdf",
-      "sha256": "671dfe82110ca2d3178f221132f4a5833e2a3a446cfa76ea36f135ee53327dc2"
+      "sha256": "547f9f08c3987df0761a94a3ef960d5aec7cfae4a78d6244ad31c145ae30ee70"
     },
     {
-      "bytes": 106515,
+      "bytes": 110789,
       "path": "site/es/briefs/VI.pdf",
-      "sha256": "62eac1a7256c764342eacbc825283d4adf96fcff2dafc52f5197bfff7f30e6c7"
+      "sha256": "74ec24feef501614887ae4db6c970817493e83e51490dc07fbc161380963e8b9"
     },
     {
-      "bytes": 105733,
+      "bytes": 108707,
       "path": "site/es/briefs/VT.pdf",
-      "sha256": "f69458ade2489f9941b6a699e4ba188130826278d4f28543b5e7623ef1f6f9b6"
+      "sha256": "f62e29d6c815fa4a725ae99c80d6e8b4fc1c6ad35a2f8fa858b248707e721bfb"
     },
     {
-      "bytes": 107055,
+      "bytes": 110630,
       "path": "site/es/briefs/WA.pdf",
-      "sha256": "89e400f6da0afa45518858054aec0abfdd472ac8561789e87ac20543bc4a73d8"
+      "sha256": "2f5e7a046b717a5a0354bc61a8feb457ffdc1d9b1d75cb49649bca916c7ab454"
     },
     {
-      "bytes": 106461,
+      "bytes": 109679,
       "path": "site/es/briefs/WI.pdf",
-      "sha256": "fb9f6d23d7d15efd58aac8018221a42b12981f2a2d174b1fe7728b96637a136d"
+      "sha256": "3c9c386e8f667a0a41dc5586a17674846510ebccbe976ed9b76876e5e07e8a3e"
     },
     {
-      "bytes": 106945,
+      "bytes": 109773,
       "path": "site/es/briefs/WV.pdf",
-      "sha256": "2238029c9bd6199a6aeed1e3f20a09e991e3152bce10ce7326d3becfe092e348"
+      "sha256": "4879e09dc42d1c44ad9b624f392d9dc1117f04b4919dd7fa9fa5b891ac6405d8"
     },
     {
-      "bytes": 106809,
+      "bytes": 110355,
       "path": "site/es/briefs/WY.pdf",
-      "sha256": "41e5cfac26d10c002462e959bf158a03d5fc17d5cff0260d0458e4141f5d9c82"
+      "sha256": "876f2daace45b7f56186720b0efd2c7251316b1f9c92a70645445910e776b947"
     },
     {
-      "bytes": 244379,
+      "bytes": 244939,
       "path": "site/es/claims.html",
-      "sha256": "129fd0171242142f64ff148a122ce033942487c988e8392efd4329bbe98833d8"
+      "sha256": "c673148d2c8b1756317093bd4b47bc71de0e380a51a939c03c90e19020a30e0d"
     },
     {
-      "bytes": 25560,
+      "bytes": 26747,
       "path": "site/es/compare/index.html",
-      "sha256": "9be02f5b91c0251c44e91b9b0def5ec433da01c6886258f7ef4d2bc2d2daed93"
+      "sha256": "8f85701d232b23f4e357013c6aaab0ae462fd1275044d83fa758c47315bbb981"
     },
     {
-      "bytes": 5534,
+      "bytes": 2744,
       "path": "site/es/compare.html",
-      "sha256": "b3632bdf839e0fe1ba3a352fa4cf262deba5a0e8d6136f930a81dedcd0b23045"
-    },
-    {
-      "bytes": 356789,
-      "path": "site/es/data/MANIFEST.json",
-      "sha256": "64af9d456afe930607a41120922b4f6404596536afd99509b8a4afda1676488a"
+      "sha256": "a3d6a07ec08530455636edcbc4a547d730cd521c12081edbfd4c02767c7127a5"
     },
     {
       "bytes": 1886,
@@ -4773,9 +4783,9 @@
       "sha256": "fe810a3b6e1c0b4c8440a55d323d7b9d7d1af00f7085fa31a9f81020f781d11d"
     },
     {
-      "bytes": 271945,
+      "bytes": 271932,
       "path": "site/es/data/claims.json",
-      "sha256": "0e598e07cb3db0dd0554bc6a9515d0353c2684cc7d071d58275371a093de0995"
+      "sha256": "c53b359b713a77819ba8b47e19749a09b03cfd0734ce5f83358555d3a06241b8"
     },
     {
       "bytes": 10498,
@@ -4788,9 +4798,9 @@
       "sha256": "f5dfdf948f46437d05b3ff8f772534ca000f4458257341a41b149af8ab5dee7f"
     },
     {
-      "bytes": 25678,
+      "bytes": 26026,
       "path": "site/es/data/contracts_by_fy.csv",
-      "sha256": "b7e79ff700088844abf22260532c6052e9b18714ede95b1c12fc286f7679f096"
+      "sha256": "0c24f4b26fd3240e6de1aa695ce9aa558bfd28047a9cd38bd2899f69bcfc4f25"
     },
     {
       "bytes": 7408,
@@ -4823,9 +4833,9 @@
       "sha256": "4e215b5b305b5dd346c72527b50de7d7a16fac4896d0241911c7b37c0b727f41"
     },
     {
-      "bytes": 113695,
+      "bytes": 113677,
       "path": "site/es/data/provenance.json",
-      "sha256": "d4b28ccdd396cd06fead1fb66a73976da4d0d0a6d9a9ecd9225f7468ae200982"
+      "sha256": "fd93b70e231351ac8d8ebf1dae185bc7c5f84dd439d5d0df69648e435a777dca"
     },
     {
       "bytes": 14494,
@@ -4858,124 +4868,124 @@
       "sha256": "9e6d20e0b0dccc54cb0d391e2d8271eb7c03550621a5f07a1bad2d23a17fa5ca"
     },
     {
-      "bytes": 17477,
+      "bytes": 18512,
       "path": "site/es/fba/index.html",
-      "sha256": "168b8275ebf27476c8d6308d10417c7de2207dae79a3460cf65e109a41ccc743"
+      "sha256": "62ab6acf7e6b9a06d612784c982b976c389d823b7fffd5120cd494c1db23225e"
     },
     {
-      "bytes": 11806,
+      "bytes": 11590,
       "path": "site/es/feedback/index.html",
-      "sha256": "7ccd5a1bf12044c13612bb045ef8d3f92d34d87411831990c0b43d4354330399"
+      "sha256": "87522678284a41e22ce76c96f78e164871843104b671925f37c0fe3ca66b5c49"
     },
     {
-      "bytes": 55717,
+      "bytes": 57075,
       "path": "site/es/history/index.html",
-      "sha256": "341060dbc1274548ca95da506f5d859d2f2a6974a41311a4cfe2ae176d531ca5"
+      "sha256": "d018f1a4055052cbb97ca2ed3ed16e95cc05ef6f02b74def0eb4010334d38e9a"
     },
     {
-      "bytes": 5652,
+      "bytes": 2862,
       "path": "site/es/history.html",
-      "sha256": "84fe7777abfc5033b44351c2aa3ad87dc46c205421a3c487f22cfa35b7a23e93"
+      "sha256": "82ce225d7441f9e87607e73241510bfe5373760128ec50269d262889df7c77ce"
     },
     {
-      "bytes": 104296,
+      "bytes": 103583,
       "path": "site/es/index.html",
-      "sha256": "7a16fcc8b25a8dfec9a420dd88ace3d4c5fa05000ac41d153b7e0a99790fad31"
+      "sha256": "1538ccac282f91635cc425713c2af79c810385f67292d1af41d8263969215c02"
     },
     {
-      "bytes": 85798,
+      "bytes": 86727,
       "path": "site/es/methodology.html",
-      "sha256": "7a421e7a4d48130216ff9305ea92f8fc82654237d393f58d6ae015f909d09813"
+      "sha256": "dd0ffba5f133fd98c9dfec1d70a2dd49c3252a6a91d758ce4e8cef0f43741f28"
     },
     {
-      "bytes": 218880,
+      "bytes": 219809,
       "path": "site/es/metro/index.html",
-      "sha256": "8f9e9ebee9904f638d1395ce29181cbdeafaa91104a757cb81af1a470c7debb0"
+      "sha256": "c428d77a7154030df3ae7486c8f2c32a361898debac13f40dd792ea4dea0937b"
     },
     {
-      "bytes": 29703,
+      "bytes": 30840,
       "path": "site/es/origins/index.html",
-      "sha256": "ac6270e7af7ada178988a8a1e30cb84d08ae1ca69338ae2b9012b03961a2d2a7"
+      "sha256": "545f7fc7a6edd957fd3754a2a4a2fad9d0ffb17f462f01a99f4aaaf07753fd28"
     },
     {
-      "bytes": 11764,
+      "bytes": 12349,
       "path": "site/es/privacy/index.html",
-      "sha256": "6dadc72f34d401d0c07c10d024a08abbc9dcd76574dd173252b04542919f042a"
+      "sha256": "ce9d685a6228df5e1285a81ad177735b685b1c855bec62e7317341d20af79cce"
     },
     {
-      "bytes": 5490,
+      "bytes": 2664,
       "path": "site/es/privacy.html",
-      "sha256": "fe2f8aeda0f3b8367a79600d0684e2bbc396338c4e38db04bdd4c1f640bdd993"
+      "sha256": "5547db7f99245ea7b26db40c75321c27c99502cf27ccee54c3d644540e189e87"
     },
     {
-      "bytes": 137763,
+      "bytes": 170519,
       "path": "site/es/report.html",
-      "sha256": "85c52309315a2d75b3d67b3cef70fc545af739dc5b8c749e70d4c961955c18b6"
+      "sha256": "1d93d7ad2d192bf4f6309eeec7a1f9be7ea09fd4245c4def141f3f76322cfae0"
     },
     {
-      "bytes": 135882,
+      "bytes": 168679,
       "path": "site/es/report_es.html",
-      "sha256": "5788693c0220a3382a7d0bf89519fcab8005b89ca1cf5b29c2fced3f23b7ee27"
+      "sha256": "46453b291fc1c94031a0f52047fc1f6240208b6a21b0d458a57ec98e6d7509d6"
     },
     {
-      "bytes": 13087,
+      "bytes": 14307,
       "path": "site/es/reproduce.html",
-      "sha256": "4b79b20d2d8d8924703a35e41edeb4013c7386e3bb068b51375b452aac1c865b"
+      "sha256": "7fd923f3e8d4b58f95be4296df0827a9392e6845e1d988aeae6206b71275bba3"
     },
     {
-      "bytes": 17306,
+      "bytes": 18341,
       "path": "site/es/results/aian.html",
-      "sha256": "4542d4de71660f390dbb170c8ccb697f9b88e1b83e07a9f986ae5244a91898b5"
+      "sha256": "bc6cda0714f6156bff8e9fb1f41fb4017b79fc2ce13bfbea03835801e8e4bfae"
     },
     {
-      "bytes": 16699,
+      "bytes": 17734,
       "path": "site/es/results/asian.html",
-      "sha256": "3277eea211a3fad5bb2df8b1dd1cb352c8cd47d1728ec56cec6b01f5f07c983b"
+      "sha256": "2717eb0520dcfe56a5d21b06970611b12ba05015559582bcda3f6f09e4fca4ec"
     },
     {
-      "bytes": 40361,
+      "bytes": 42037,
       "path": "site/es/results/black.html",
-      "sha256": "13b236c142474fc157a562457107baddf7ec1609a65b64c9824f33af05157710"
+      "sha256": "ca13a219c6a117190a1d88269f60087cafcfa2ffb8760596b9cb9aff45a60a6b"
     },
     {
-      "bytes": 19252,
+      "bytes": 20273,
       "path": "site/es/results/dot.html",
-      "sha256": "7b2b6193fec5f0aca9a5aa31a154803ad2d3e07f0f46c126f3abc522936e27fe"
+      "sha256": "c3ac2fdb8ef12dbfe2d318a66014c70c2801d85856ab5636df7321735165e8c0"
     },
     {
-      "bytes": 19315,
+      "bytes": 20336,
       "path": "site/es/results/hhs.html",
-      "sha256": "c0fdf5a86548fcaaf69fae57842b67cf31faa214928dba4590dfdc909c8b2442"
+      "sha256": "7526f1c2b6a69c3a24b8502ec35b54eedf323488f231aa47b781137a4645b0d8"
     },
     {
-      "bytes": 16974,
+      "bytes": 18009,
       "path": "site/es/results/hispanic.html",
-      "sha256": "b5e04496369e6aa5d50e3957125344d1734b53363d1c8876ae37bb75cbe14717"
+      "sha256": "cedb8b92f3530090af210b9dfcc6461919e5d358f004ce0173cf8b6dbdae4082"
     },
     {
-      "bytes": 91373,
+      "bytes": 92495,
       "path": "site/es/results/national.html",
-      "sha256": "9a3c0d217ccaa35744d7a44d628a4991fd3efb97e877d421345b3fdfeba64bb2"
+      "sha256": "1c43cc296d145d74963a6809b4a8a87bf78a98c2d997c2a6eccb81bca9a9e929"
     },
     {
-      "bytes": 17337,
+      "bytes": 18372,
       "path": "site/es/results/nhpi.html",
-      "sha256": "da39249e3991a6ddf0c9a60b01208e3b63fec69ac2e3d982181961cb51e61b40"
+      "sha256": "60bb9eab33cd04dc7f6472fae720bb1015ccd828517dbd007d1a26c904d1024a"
     },
     {
-      "bytes": 19830,
+      "bytes": 20853,
       "path": "site/es/results/sba.html",
-      "sha256": "1bfb83ea2a5faf936c411537cea1f99520c5a749e2577e9998142416c37b8684"
+      "sha256": "d05626486558d0e9bb3ac136a14b2a13ce4d517d6155e93063aa48206cf013be"
     },
     {
-      "bytes": 19283,
+      "bytes": 20304,
       "path": "site/es/results/usda.html",
-      "sha256": "cc90503b64bfc42e7fba459e2b09f5084bc997e3a1f6857bb37c9d958f9d7d0e"
+      "sha256": "3983315dc880c4d7c6624caf0b0af89a6ed31930a864330d86c82af760aa94ed"
     },
     {
-      "bytes": 16695,
+      "bytes": 17730,
       "path": "site/es/results/white.html",
-      "sha256": "ec3ef310bd51583a1920e71a5b9c233cb835f52384b2b7e99519c4c66a0401a1"
+      "sha256": "da90d910cad283c048f104f2d5288df43a9bfbf1d7793edb77835ad35e8ee44d"
     },
     {
       "bytes": 13837,
@@ -4983,429 +4993,419 @@
       "sha256": "47c5cfdda58da0c99e0b2e3b0d3fcd6e2a3ea3e11e2a22d26795f02201500efd"
     },
     {
-      "bytes": 10897,
+      "bytes": 11727,
       "path": "site/es/search.html",
-      "sha256": "2e3f1970459d55a60bab02743c0ff3445d0fade618c1caa712f15f6d31bab89d"
+      "sha256": "341534caedde1e74bfa77ccd3cb9a10c8dc106e8785fa25661ced11a469478aa"
     },
     {
-      "bytes": 11439,
-      "path": "site/es/sms-terms/index.html",
-      "sha256": "d0c617b9dd54c1c7fdd1662f7bb03bed17747a70e0d78f98f41e66d04310c691"
-    },
-    {
-      "bytes": 5471,
-      "path": "site/es/sms-terms.html",
-      "sha256": "ab4f84892378446b2bb80d29b744502a498dee97f7296786d4a46e5f995a332d"
-    },
-    {
-      "bytes": 14074,
+      "bytes": 18132,
       "path": "site/es/states/ak.html",
-      "sha256": "979e8e34fb8b60a65308cc310dee3a0e42e55dc5d11d7f169d992eb83ff3550d"
+      "sha256": "d88d7f43c6a228693e2db33792c12c0180d93126467b2e071ca9533c1b034251"
     },
     {
-      "bytes": 14085,
+      "bytes": 18159,
       "path": "site/es/states/al.html",
-      "sha256": "2e4be9a8bbf2e2796e3cacdbe7b46a6058bb86f177d06d826d1f9ed9eacc83b0"
+      "sha256": "b2ba4dea22a80ffc81e08adaa72655bab0ac0b07d75c79bc86768a3f60792b19"
     },
     {
-      "bytes": 14094,
+      "bytes": 18159,
       "path": "site/es/states/ar.html",
-      "sha256": "4b7db5f44d751d4f0620157896308e9a8832ac4db3ce8f79f66301c072c2cfd1"
+      "sha256": "4a6fb42fbe04129cb2b6d69eacba6aaa34d21a531c7a79e1f8d105f2977f338a"
     },
     {
-      "bytes": 14663,
+      "bytes": 18322,
       "path": "site/es/states/as.html",
-      "sha256": "a1f46cadc2f4b1aadfb62270481974e33ab800e70a977fedbe922ede2ba14987"
+      "sha256": "46e030e014997da71ca5a4a22254759de4da26c7293e9d9c6b58f68159cf24c7"
     },
     {
-      "bytes": 14086,
+      "bytes": 18156,
       "path": "site/es/states/az.html",
-      "sha256": "d2eecb3fa7eb92284218b62d70707fffcb75643594bf92b041507f2680c545b9"
+      "sha256": "cf63f5cdfe4309ce4a020fd9af1254c38c1500a731522a6b89b4b49ad2b1c962"
     },
     {
-      "bytes": 14122,
+      "bytes": 18210,
       "path": "site/es/states/ca.html",
-      "sha256": "403959a9af88e05ac4375854ec3a3cc29f8f7917f88c278c8c244f4ed9331142"
+      "sha256": "ffab08337a109d4b9c78b26956bab4900e04f5e73a9442578231c1b7e7520645"
     },
     {
-      "bytes": 14100,
+      "bytes": 18179,
       "path": "site/es/states/co.html",
-      "sha256": "64c345be2012734d4cffe4884d76d11b1e5b861ed639cf93ef03a9ef37c13c65"
+      "sha256": "3fe69c93bbff171c83d36b2d1300babbc3f11c482e0153ab15e84f6446f15f1d"
     },
     {
-      "bytes": 14130,
+      "bytes": 18191,
       "path": "site/es/states/ct.html",
-      "sha256": "569658434d4f332cef5941f97da86b69ae2e4155cc138822d640b0ff1974d472"
+      "sha256": "42ad23e90fd5718e117ace007a72ae1423754304e173d76ff2c48b65a484d763"
     },
     {
-      "bytes": 14231,
+      "bytes": 18366,
       "path": "site/es/states/dc.html",
-      "sha256": "fc39600f6fa6aa5953c2c9c4332aaf554d86b16a4d72ea491cedc02392e32b48"
+      "sha256": "20d46283a53e1041d767ce49f08d9493d4e70a79f1c5658092c0f5e0968e18ed"
     },
     {
-      "bytes": 14095,
+      "bytes": 18154,
       "path": "site/es/states/de.html",
-      "sha256": "231c12456e63e413197150ae5328170aef2e99daa6aeec142899b1207f689708"
+      "sha256": "70641975484e459c4c72d3b162075370235fa8354753c9dcc4ecc4803744c0e0"
     },
     {
-      "bytes": 14090,
+      "bytes": 18146,
       "path": "site/es/states/fl.html",
-      "sha256": "abaf2bf6bdf3f2d560025eaf811ec00ddd55e5679e5f65c200ac3365e2db6bb9"
+      "sha256": "0081d9434abcaa84c6836f7de0152b9df5b1c413750e50bf27e07ac0e440332d"
     },
     {
-      "bytes": 14089,
+      "bytes": 18164,
       "path": "site/es/states/ga.html",
-      "sha256": "c00bb8af6e5eb80bced1bb7cdcde11652154d665f674e631b61e46d7d784bc52"
+      "sha256": "4fde20ece16c6dd33919c942d44de96434e5d9481694e49840aec21a55e0d627"
     },
     {
-      "bytes": 14468,
+      "bytes": 18227,
       "path": "site/es/states/gu.html",
-      "sha256": "5535981beb478def04f8633ec4656ca4c7cd84c98e68a59c168a7f9e3beac53f"
+      "sha256": "616ed60b52ad9639772da92dbd1145ec13e90f02919ebacbb493bafa979725ac"
     },
     {
-      "bytes": 14071,
+      "bytes": 18126,
       "path": "site/es/states/hi.html",
-      "sha256": "7b66ac38b279b8980f9f118501dd215af7a60386ecd8c7308b96a65d00704318"
+      "sha256": "64b15cc6e33b8a469a6f7034f9093c57ec26f20fc437f70dacdfaed9fab5d7d6"
     },
     {
-      "bytes": 14229,
+      "bytes": 17943,
       "path": "site/es/states/ia.html",
-      "sha256": "2eb34765286ce0d88043d0fdadf6b10e7a68484ad2ca3c6cc48c1e4c04005886"
+      "sha256": "357fd44f069fc8ab13d982ee458d7411f8f75632dd2d7261d2642689530af4a4"
     },
     {
-      "bytes": 14063,
+      "bytes": 18120,
       "path": "site/es/states/id.html",
-      "sha256": "be693e1e20aee16cbca5076902cca0e5e822ce36b6bbd0dc1cf3143d70953296"
+      "sha256": "afe33cdb3902e5797ca0f5bd1fe45b75f98c445ef6a57c0a2d7fb0cf608d269f"
     },
     {
-      "bytes": 14097,
+      "bytes": 18171,
       "path": "site/es/states/il.html",
-      "sha256": "3242554fa7d00d8dae1a068547fd666b96dbd569b56f3b47310745f15974a6bf"
+      "sha256": "480a38b6e98af31cd94b46dd1229b57bc28e02bdf842ac81f71a3f501b8571c9"
     },
     {
-      "bytes": 14085,
+      "bytes": 18153,
       "path": "site/es/states/in.html",
-      "sha256": "d7a82b3704a25b6404d39c5463de30d8aabca0080b01077b196dbe70bf5448c2"
+      "sha256": "5b3c4538d9e79498858004bdb4d911e6e7f7907184899d8e0250db4fa158e56c"
     },
     {
-      "bytes": 14072,
+      "bytes": 18133,
       "path": "site/es/states/ks.html",
-      "sha256": "fbec5a8adc11a2e7dbfb7d674ba6c0b5dab23da4815031dfa5269b6e39939cae"
+      "sha256": "6727e6de7bfe99f17fd1d326e0e73d982a9fe10d5d9ef6bf9c574d4b1cc421b1"
     },
     {
-      "bytes": 14095,
+      "bytes": 18167,
       "path": "site/es/states/ky.html",
-      "sha256": "d6fff17c09d436b316962ea0958d26d9dc6bda79702d8fca7e79b665949c03fd"
+      "sha256": "fcb33d99bbbf3249d8902bb1a83c63d8a8cdc936946fc8fc960215ffae119a84"
     },
     {
-      "bytes": 14108,
+      "bytes": 18179,
       "path": "site/es/states/la.html",
-      "sha256": "bb46379bd2f29325a10012791896036523a20e34479bceb31bd96263a3c9592b"
+      "sha256": "fba7d6e17656d665ccc1082205d55225c87e733583f686a6a492cbe8c8566737"
     },
     {
-      "bytes": 14152,
+      "bytes": 18247,
       "path": "site/es/states/ma.html",
-      "sha256": "d237b86861579ecc0e2975ea5c3188bb36614f306f968b2f08def0bca30d2fec"
+      "sha256": "996709c21c482bc6cbb5a749ff62b7fa6b9bbdb797ba08227d8b8d912c38df5c"
     },
     {
-      "bytes": 14098,
+      "bytes": 18191,
       "path": "site/es/states/md.html",
-      "sha256": "002b010855ceb35f66464ebe506e2156ba716a5f5346d9263d4208b9612035db"
+      "sha256": "6a97ad0294506f9428302092b656e57159cb5703e60eb3df4f25277b87349d2b"
     },
     {
-      "bytes": 14061,
+      "bytes": 18114,
       "path": "site/es/states/me.html",
-      "sha256": "9930147f5f41f9ca759da5b5040bc83eda1161072b902c99a4b530015e90f489"
+      "sha256": "869d609aa030496d238d90a31b967541c227edbab4f1679df200787cd56e805e"
     },
     {
-      "bytes": 14097,
+      "bytes": 18168,
       "path": "site/es/states/mi.html",
-      "sha256": "244265756834cd45e3cdc77ce04d25198bd16cc6d325bfceff145f057812573e"
+      "sha256": "38f2364803b736c4feedc5fc627d62872625cf6e3f6b612424620b047d76a7ee"
     },
     {
-      "bytes": 14107,
+      "bytes": 18182,
       "path": "site/es/states/mn.html",
-      "sha256": "117a72110acaa80007f5e3a3e828b5d8d0a548acb6390d8d5d7b82191b0bf2a1"
+      "sha256": "ecd5772be7095290fab4142399614fba94d2cd219272f697e8f29e10a71f4958"
     },
     {
-      "bytes": 14099,
+      "bytes": 18177,
       "path": "site/es/states/mo.html",
-      "sha256": "6159dc547ab963f81b8fed2e101682d651ebfc7ea0ec28cf5ab0655e12943b34"
+      "sha256": "38bba3df39736f320a1112cfef2399d939ad60fffa7a6ada51ad34bae211a420"
     },
     {
-      "bytes": 14770,
+      "bytes": 18467,
       "path": "site/es/states/mp.html",
-      "sha256": "3d4065d104bccccc6220a0fd1ccead7a5b36e8d95a9e5f2868a64651867f3266"
+      "sha256": "729423be16fe38f8474b54f48107555545972ade1fdefb8a80726a4d51c3b745"
     },
     {
-      "bytes": 14126,
+      "bytes": 18210,
       "path": "site/es/states/ms.html",
-      "sha256": "45ae8edfeb1c1ff5ad70fd0918bfa2f95e41d57c0627f76ae205addc8b260501"
+      "sha256": "d6af03cf88de222e29181fb35481f77dacb544c926f5d7fc97c955a15f7334f7"
     },
     {
-      "bytes": 14057,
+      "bytes": 17924,
       "path": "site/es/states/mt.html",
-      "sha256": "14b74e8b51c9e8c358b32913626c5e04689f14005670a32b82f0aa9bf3400056"
+      "sha256": "cb6d17f3f48264b1ada604a497cc8bbaee3b63b96d31cf0897775f421fbb52a3"
     },
     {
-      "bytes": 14164,
+      "bytes": 18295,
       "path": "site/es/states/nc.html",
-      "sha256": "587e3d0390a96b4b18b0da754691c2e98390bd384b6a4427fe39afd2856a03d4"
+      "sha256": "4fada0a22876cdf6bd8ac1110710389bdb3b178a99fe9c80cd944acc9c7dc0ec"
     },
     {
-      "bytes": 14316,
+      "bytes": 18095,
       "path": "site/es/states/nd.html",
-      "sha256": "c65414f155e3e49ecb415f38d2b3d2892ac6521d64bb983cf822208499b037a2"
+      "sha256": "1dcd0c9b7760819c4620630d9e7f05878197f96ae89f4b697be4d76e481061f9"
     },
     {
-      "bytes": 14094,
+      "bytes": 18162,
       "path": "site/es/states/ne.html",
-      "sha256": "804c361882ffd7c0cdf3493dba45b4fb70c529b30e312a9e3db77f96ab7f7150"
+      "sha256": "5a1f14371039a168d2d4773e44d80033dc062ed7a745d7a7fce5b58e6a6fdfa2"
     },
     {
-      "bytes": 14148,
+      "bytes": 18248,
       "path": "site/es/states/nh.html",
-      "sha256": "7793421acfa9efbc6cee1537ec6ddfaf1485c6f1161551763dcc4790d1d245b6"
+      "sha256": "a2e96c4c12fb1e24204f890e1b19f8c38a2fca7efa5b91c53f533078924c3d1b"
     },
     {
-      "bytes": 14119,
+      "bytes": 18217,
       "path": "site/es/states/nj.html",
-      "sha256": "871d7cdeaaa5602a002b92c5f2c21da15efbce37635831b29dfabed2913c920f"
+      "sha256": "dd8f442fa73ffab0456c14d2c1472b4b6027cbd44615064f7b4c54455d02f195"
     },
     {
-      "bytes": 14117,
+      "bytes": 18216,
       "path": "site/es/states/nm.html",
-      "sha256": "eda3ad4eddb5acbba88a372032af438e68df5a8644cc80bc7ac9220d45bf322d"
+      "sha256": "a1c652e4c11498f945bf0b5a8e0b3b6766b5a038f1ffd037d955602641864a1d"
     },
     {
-      "bytes": 14073,
+      "bytes": 18136,
       "path": "site/es/states/nv.html",
-      "sha256": "6c69ce1f166f27b4a70a95738c6adecae43b6cfc0f64ed621ea558a9d11844c6"
+      "sha256": "d8e9c4292cc9fe40a4a963bbcef42f2668be0353615d854a921f69dc0e2e63b4"
     },
     {
-      "bytes": 14099,
+      "bytes": 18196,
       "path": "site/es/states/ny.html",
-      "sha256": "952b08080bbfbae82e2794d45601fadee789d61241b249a8a0104c9ca79fbfe4"
+      "sha256": "acd6e33feb13c6c506323fef8a08157e87d411ad4b09ef03c544c0dbe7533cde"
     },
     {
-      "bytes": 14053,
+      "bytes": 18117,
       "path": "site/es/states/oh.html",
-      "sha256": "1bd956aaa98140a61bae2555996c91f080b447c2db8b09673b5c03d722c68a4f"
+      "sha256": "d0c5a49098d0e843fbb444658899b60065265e0c0e57cdbfee97b9f2fa05eba8"
     },
     {
-      "bytes": 14097,
+      "bytes": 18169,
       "path": "site/es/states/ok.html",
-      "sha256": "6631fd025b604c20f616ccc5254415e190ff8bab010fae9001fa17d91b9b3cac"
+      "sha256": "e8110268a7d7d24bb08bf72246f6f1ebbce7d6cd1fb3e2c3de4de96bc0fc3428"
     },
     {
-      "bytes": 14073,
+      "bytes": 18132,
       "path": "site/es/states/or.html",
-      "sha256": "b74f3a5a26df8dab79350d02657827bc48a99d0be6df52a2f5bc2b50befbeb0c"
+      "sha256": "8249b5cfbf99b0474e10490d92ecd4729aa680ac61d6ffb765779ff6766ee426"
     },
     {
-      "bytes": 14141,
+      "bytes": 18223,
       "path": "site/es/states/pa.html",
-      "sha256": "3393a314c2679b32fa0b118f5dbb4ca92975f851c9d0ee89fc113ff239df654e"
+      "sha256": "ca334f3f585635b627d2982ab3907c5fe493fac815996867c423bdbdee5f65f5"
     },
     {
-      "bytes": 14629,
+      "bytes": 18298,
       "path": "site/es/states/pr.html",
-      "sha256": "7fbb9e8350a1416282af557b2034272c3f90d083bdfa24b1a8649cd6ec71d959"
+      "sha256": "04f526b9fd4a74092ce76283afe6a972e463d687cc5ae4ab64cb25bb124c951d"
     },
     {
-      "bytes": 14136,
+      "bytes": 18210,
       "path": "site/es/states/ri.html",
-      "sha256": "4ed1034923220a96fbb54172c70a344d3c9c118f5f1a4cdf2246fe9059789e29"
+      "sha256": "89cac355c021b8e9c67c616a68e11bded693e380a8e3e0cb90b2b0afeb54ae37"
     },
     {
-      "bytes": 14162,
+      "bytes": 18280,
       "path": "site/es/states/sc.html",
-      "sha256": "f184ba2a705fb3eb8f35dbf9c067c1329753dbc6f7a44b2a3d086dc272d30cf9"
+      "sha256": "bbeb0d1ce8e496262eb0498bbe80b31d3ab82a93ded838583f3a321038e01723"
     },
     {
-      "bytes": 14340,
+      "bytes": 18306,
       "path": "site/es/states/sd.html",
-      "sha256": "e85b5848564b65489f44cf0820419b321c478690d49a3cf80782d044bf1aeb87"
+      "sha256": "f6957db39a0b91f60d5244d24324f465d6e43c1b8bf78f3cec8659da64ae5015"
     },
     {
-      "bytes": 14108,
+      "bytes": 18192,
       "path": "site/es/states/tn.html",
-      "sha256": "84496f0e1a384663fd38ec6d3ea275e525adaac5e4a8e9934d3606d0e282f22e"
+      "sha256": "35be410ad641386dbc82343da36636fd3f3d4f6a3a661aaae59ba6ae475279a0"
     },
     {
-      "bytes": 14067,
+      "bytes": 18136,
       "path": "site/es/states/tx.html",
-      "sha256": "2ab66d68a0e402fc48a0426a4c35a3022b3520701cbd4e287e22e1bd3bb4e741"
+      "sha256": "c4c75cadacf5eee0f4689b95c230c26ea4981318731718d00b86ac31212fa526"
     },
     {
-      "bytes": 14023,
+      "bytes": 17881,
       "path": "site/es/states/ut.html",
-      "sha256": "137909647ded54d306fc4cbb142bbb3c538fd0a49d39f42cbb0b12451dc1fa0f"
+      "sha256": "045215e28967857f9848c70d66aad316a259764931b545905d71640e395014df"
     },
     {
-      "bytes": 14102,
+      "bytes": 18194,
       "path": "site/es/states/va.html",
-      "sha256": "96648263f8501abd30387ad8d315d879650f4f6fe786248684a85469c5aa6c5e"
+      "sha256": "d36cf64cabe51d5349e76b14953a7044c473a3a47d13d45d1e3874328bf0a7f7"
     },
     {
-      "bytes": 14471,
+      "bytes": 18439,
       "path": "site/es/states/vi.html",
-      "sha256": "c308fe5e5af05ed26a81bcad9182df8107432545ecb991d9dcb78c29cc8ab2c5"
+      "sha256": "a6ce02a9b3eaeb75fdd12656e3b6c8f8242df1577f19cb414a6cedcb931e0e99"
     },
     {
-      "bytes": 14368,
+      "bytes": 18181,
       "path": "site/es/states/vt.html",
-      "sha256": "3fe26cbe98bb5deb853a58ae23010b8d7295c20e4cbeae704dd13ebe72af732b"
+      "sha256": "33998e7a0c544c5a991a559f9a5b38be8aee85cfd89e950aaac3790412206fe1"
     },
     {
-      "bytes": 14120,
+      "bytes": 18202,
       "path": "site/es/states/wa.html",
-      "sha256": "41588ca498035c3c861e8a235a46dac72bbd966c27d93687fba1ca40cf9c54fe"
+      "sha256": "8ac017f5a4a968405cfe9c8b6a28bdb51eefc5d1e7c56371029b357a22b73e1f"
     },
     {
-      "bytes": 14108,
+      "bytes": 18161,
       "path": "site/es/states/wi.html",
-      "sha256": "623b7d50505b6d78a6edd22f1fcd8399140640ec13ae67ab653780aa9d1dcdfc"
+      "sha256": "64e87c8a29131dd389041799e2059221080a1772b5ea45b8a7af240e9dea33d0"
     },
     {
-      "bytes": 14149,
+      "bytes": 18279,
       "path": "site/es/states/wv.html",
-      "sha256": "b0013830ef75df436b0b78160b58eb888d13b663743bb992dd6cfe4299e48d76"
+      "sha256": "276d05c4f5870a92180b8bcfb325a58f7379bc6dbd867ad594a5cae9ec3df14c"
     },
     {
-      "bytes": 14288,
+      "bytes": 18220,
       "path": "site/es/states/wy.html",
-      "sha256": "a84b88f68a75f1c5d33112a03a283d965472899a1bc11b331cdee93945c03805"
+      "sha256": "14568c3fc94c78bc7adaf27853837b38e7c264e22000a030821b34074da64c80"
     },
     {
-      "bytes": 50529,
+      "bytes": 51666,
       "path": "site/es/subcontracts/index.html",
-      "sha256": "73b52349add3603467a3a3fd8432f65c1dc60a8d3fb87ead9c9820f655b47c05"
+      "sha256": "cad62a9af66d20c96a3ae9ee3f11d66c9b9fe22199058ed090cd7e98da500d2e"
     },
     {
-      "bytes": 10694,
+      "bytes": 11490,
       "path": "site/es/support/index.html",
-      "sha256": "a9ab663f7333c4d1d99cc4edc4d2c6febb8cd65ab9b9d92ee21ca9d35edc95f1"
+      "sha256": "923bf170d5fc030b52635276917d471f128d295e905e4d88a01ad5e85d19c3e7"
     },
     {
-      "bytes": 44732,
+      "bytes": 45848,
       "path": "site/es/verify/index.html",
-      "sha256": "179c12436a0b1d088f551168ef8232d350e7ea52a88a5ba5e962b7b08953242f"
+      "sha256": "d99ee1ce68e97f6e79d96cbf7b8a218c6e283a1938df296b86c82874995bb3fe"
     },
     {
-      "bytes": 15981,
+      "bytes": 16923,
       "path": "site/fba/index.html",
-      "sha256": "45935a4e826c15011587d18c7f967f183ed8bd7549ec0cf9f3c198acc9602227"
+      "sha256": "8b51d9b4e29375c4af069e9811cc54b30b04681a4a1fae6b40fcfa49378fcc93"
     },
     {
-      "bytes": 11199,
+      "bytes": 10826,
       "path": "site/feedback/index.html",
-      "sha256": "ef685713f4fb3ebc5ff689b6c787648b4044f0880b8fba8521104c20b015f4f6"
+      "sha256": "f249bd593c8799a3999a2beaa67354ee587ea05771bb92b69e8df36ee1b5f06d"
     },
     {
-      "bytes": 53731,
+      "bytes": 54988,
       "path": "site/history/index.html",
-      "sha256": "7dae8d4a31b81d3077a4b4c96a9e7850800db8a653c5674d1195df874685ee2d"
+      "sha256": "13c4415842ffd6b5f8289ede132b68ac48da0f5327785f99fc880ce1cf346b63"
     },
     {
-      "bytes": 5215,
+      "bytes": 2513,
       "path": "site/history.html",
-      "sha256": "b95072f9449c8576ead7c91c5146ec93f1a58ad4b1df7c443c6da4cb15771b60"
+      "sha256": "207765a10f52493a4dc4c8531862538013617f393d46c74c47e594537da619d0"
     },
     {
-      "bytes": 92118,
+      "bytes": 91699,
       "path": "site/index.html",
-      "sha256": "9f323dd087a9625681fd6c2b9f0028d157d770721fb52c1199d7e0d12fa07110"
+      "sha256": "889972584dba122a48e998b674df936552835941ddeed2670eaee4e2f632c3ac"
     },
     {
-      "bytes": 81286,
+      "bytes": 82125,
       "path": "site/methodology.html",
-      "sha256": "523a1670e85a377bd7b612a745dadd4ebf68359840aad420c04f6f28c1819352"
+      "sha256": "6dc5cb8cd52ec15b660bbdce27814cebff4b1f104f1466cb15c71607436abf08"
     },
     {
-      "bytes": 195214,
+      "bytes": 196056,
       "path": "site/metro/index.html",
-      "sha256": "e8d6c259b252c1abd8f2a8ca3e986e6306789f104e1d80ba943bf1311d0612d4"
+      "sha256": "5b5daa6975355dafa45b55554ab5695b2aa9d258f8d7d9a55008059d601ca53c"
     },
     {
-      "bytes": 28438,
+      "bytes": 29480,
       "path": "site/origins/index.html",
-      "sha256": "52b24681253f7049a69ec72945eddc8b93a18f24592a9de968cfc3662ff362ee"
+      "sha256": "d7df2e4e1073f9c1bf0332acbe826148a4cc055bf54ed91d574b93932bfec801"
     },
     {
-      "bytes": 10849,
+      "bytes": 11459,
       "path": "site/privacy/index.html",
-      "sha256": "77b07c98b2485548994eb8e4c1ea7cf70fe1f4457dcd44ab319a3220118c9830"
+      "sha256": "e8c59b956803384f60114a21d7ca20405a8a73285373a5395fbc133254ec6605"
     },
     {
-      "bytes": 5064,
+      "bytes": 2336,
       "path": "site/privacy.html",
-      "sha256": "098024e2f34e34361c0747edd6f2847c17004711f5363e316bc9521abebea83c"
+      "sha256": "eb9d9105023a7a3d114e9503522849c597d95e4a5a672f4891ae445f86c93d0d"
     },
     {
-      "bytes": 120862,
+      "bytes": 154105,
       "path": "site/report.html",
-      "sha256": "5fcba073f97d3885f33398d0ce98453b5729d9ec0df66532b44acd085a98bf36"
+      "sha256": "04c916530b6add04e518c5144f2f4fce1c2206675db9790229d1b009bb949d28"
     },
     {
-      "bytes": 12154,
+      "bytes": 13332,
       "path": "site/reproduce.html",
-      "sha256": "e353c5b9f1ced718b04f09896fa8ce2e5f808f3df90d94f997d0c57f514d80ba"
+      "sha256": "5a9776b958a11ea961ef1e23f5b3803dfa3ced86b6db8ff9492df2cede270fa8"
     },
     {
-      "bytes": 16446,
+      "bytes": 17388,
       "path": "site/results/aian.html",
-      "sha256": "6398c1dc7567531b08b582b4e53de157512ff3427305af9b4b399d34243fff6e"
+      "sha256": "3657fdb155dcd488c892af82e3ded2bff3053afa80754e000cd7e9c2bba435fc"
     },
     {
-      "bytes": 15905,
+      "bytes": 16847,
       "path": "site/results/asian.html",
-      "sha256": "2d1f35f50f29b41503c64872993989f108445f450a5440f2d6b97d7a3c6b8a56"
+      "sha256": "1699feabd19f7dceabf0edb166c919374974f96b9713d51fa87f32cab9980a17"
     },
     {
-      "bytes": 37376,
+      "bytes": 38966,
       "path": "site/results/black.html",
-      "sha256": "d7b12d798d10e0c6f6bfb4fd2821e44948bcb6d5156fbaa1849f977e4d7faf40"
+      "sha256": "cfe8d5162c0e393bd70838925a1251835e1d9b4512857dae051b88373d9fd3fb"
     },
     {
-      "bytes": 18528,
+      "bytes": 19458,
       "path": "site/results/dot.html",
-      "sha256": "18253a31e228b61f30d2000c5ee410ce413792776e2ce4e23f72487d74debe53"
+      "sha256": "c2df56abddd8604fd418afd850c6324d5c8462f6a81432ca95fcc8ec880b8e33"
     },
     {
-      "bytes": 18587,
+      "bytes": 19517,
       "path": "site/results/hhs.html",
-      "sha256": "2f59f6da354641f8a9fc7b808974d43d9b10e869e774001ce0e93b4637640c6e"
+      "sha256": "5da0b5878bfe96887dc9a2af3fabc1ea1f27ad764e80ca9f3070023616e04590"
     },
     {
-      "bytes": 16194,
+      "bytes": 17136,
       "path": "site/results/hispanic.html",
-      "sha256": "1b813b6303a62e0f76bad08953b2dd26433fd90b0f26ea1e9f0154ab5ab6ad6e"
+      "sha256": "1cfccdd6639dce1d7dae76c498214252f1af3a571fa033d4c66e31b721919738"
     },
     {
-      "bytes": 81266,
+      "bytes": 82556,
       "path": "site/results/national.html",
-      "sha256": "a086c218b717a48ef0b619c792fca2f5ce1d318038241cf05b38bbae57c0b282"
+      "sha256": "9c9f1ee3dab755572bf954cc4e4fcb2a9dd22c2138d59674e2c3189d5472b2b8"
     },
     {
-      "bytes": 16569,
+      "bytes": 17511,
       "path": "site/results/nhpi.html",
-      "sha256": "ad9d3d76c971ec482a1074329e077b26ff9ecab63aeb8152d96042ba2d1fbf44"
+      "sha256": "11ca74791776e6d70d805733078e04647007242415f5803003758c6ede957ef2"
     },
     {
-      "bytes": 18966,
+      "bytes": 19896,
       "path": "site/results/sba.html",
-      "sha256": "7c2e6ceb37613bf095a4dd2e22138b8bc2af53dafd9a810af3a0a4dd3dff53a2"
+      "sha256": "f889f8be8b40261c44b535cdd92bb4f8835034bc677de4b1d7283db6b551d7a6"
     },
     {
-      "bytes": 18555,
+      "bytes": 19485,
       "path": "site/results/usda.html",
-      "sha256": "b7bc762c5db6349476d066f2384e0de99371ba8e346d52bd51021726ce45d7b7"
+      "sha256": "c6b3a78ee038fa9d935bc81f3c01504526e17446ab06727cbce8197c0e957399"
     },
     {
-      "bytes": 15967,
+      "bytes": 16909,
       "path": "site/results/white.html",
-      "sha256": "68a285b5409939fdf1c2d94125c116ebe2c0a2a62ca11921da400469adb56f68"
+      "sha256": "ce316568dbda3b3fc5d0d39b7f570575cf1e3da80237dbbff59be97efd639e18"
     },
     {
       "bytes": 68,
@@ -5418,324 +5418,314 @@
       "sha256": "47c5cfdda58da0c99e0b2e3b0d3fcd6e2a3ea3e11e2a22d26795f02201500efd"
     },
     {
-      "bytes": 10243,
+      "bytes": 10988,
       "path": "site/search.html",
-      "sha256": "2f9676b6638b88d86331c9e9f641faa7b896986a8d7722d446abd107b6cb9b70"
+      "sha256": "45575e4aec095c310009f2294a3deb79bcbc725e928d9339b48b4201734b565f"
     },
     {
-      "bytes": 67184,
+      "bytes": 67168,
       "path": "site/sitemap.xml",
-      "sha256": "30a1365708fa122cfa6687855cd6c33515c0e786c0d4bcaad21c63ca598bbae3"
+      "sha256": "e3a749d1f66ae4d13acd735173547039767b3016a3d0f3bd1bf8dcdd93a4ecb6"
     },
     {
-      "bytes": 10557,
-      "path": "site/sms-terms/index.html",
-      "sha256": "ade5443e99bb867509e15435d7b88edbef5f95bfa6d2de4bb7b5f782b10e442a"
-    },
-    {
-      "bytes": 5059,
-      "path": "site/sms-terms.html",
-      "sha256": "f02a00cfbc3639f58426734f6c8e64e78c0d4264e433322ced847549afb0d853"
-    },
-    {
-      "bytes": 13083,
+      "bytes": 16541,
       "path": "site/states/ak.html",
-      "sha256": "f0df895a6e0e142b00c89feac3c35b199d21d653ffdd5f6c807c4027f8b7e253"
+      "sha256": "9a58a1907d56ae4b89b9f2e19288f85172f6b617795cca401f3e96a752ff9756"
     },
     {
-      "bytes": 13094,
+      "bytes": 16568,
       "path": "site/states/al.html",
-      "sha256": "1b39d57d6b3fcac9888d137d540e87d95a2a485d67edbbdae0a0ee62ca91dbdf"
+      "sha256": "97a3e901f15b3508cf2e4a90ba367b1c9810b57da5adeb9ce4a716284ce46282"
     },
     {
-      "bytes": 13103,
+      "bytes": 16577,
       "path": "site/states/ar.html",
-      "sha256": "44932a952ccc337f4af13c975675f1f289ad6d54c7b827b1ddbe9513490cf62e"
+      "sha256": "ad261d78ca475c8d553c839b1dd04a832961356583648aa64ba7b2313c7f054d"
     },
     {
-      "bytes": 13541,
+      "bytes": 16765,
       "path": "site/states/as.html",
-      "sha256": "ae069a7c77e5c9010fdb44619c8792172bd190eacacb2a434b9b7bbaf6442c79"
+      "sha256": "cc878fee52d753df1b1561a4e9fdadd202f22df92bb2005619c1ec66c8bdbf62"
     },
     {
-      "bytes": 13095,
+      "bytes": 16565,
       "path": "site/states/az.html",
-      "sha256": "5e82b226b0a6dd8b409f2ee85a743c05d203149d2a02f96a58527b05abc44426"
+      "sha256": "d7ba4589933424132935d2f3829e32b59cc4df9a613c5d9141f03129cbb5ab4f"
     },
     {
-      "bytes": 13131,
+      "bytes": 16619,
       "path": "site/states/ca.html",
-      "sha256": "772ad8bc4ebc2e160ca117bb2aeafcc4b63cd3d9fa559249ae3dd7e58bada06e"
+      "sha256": "69d29f39aad83e84c92680a5715b0b48aaff0a945b873a08891bb4203493cbb5"
     },
     {
-      "bytes": 13109,
+      "bytes": 16588,
       "path": "site/states/co.html",
-      "sha256": "5ae8b7eb6f38a2cb90fcfccb112794f901781c4cdf493e963b9216a06b62cc22"
+      "sha256": "fd9995e5c583ef89fe9e111d37660f6622680526326a90603fa5be9d37462428"
     },
     {
-      "bytes": 13139,
+      "bytes": 16602,
       "path": "site/states/ct.html",
-      "sha256": "f379aabc7d37dac1ddf25ba63c20b0f55a18cfa15b91b1f2d028bd26407e56f7"
+      "sha256": "4d121a690228c1070a69750eec608b05f54be39f356adf958706d5125682205e"
     },
     {
-      "bytes": 13240,
+      "bytes": 16776,
       "path": "site/states/dc.html",
-      "sha256": "d0d228ab73b5582e42156aca0cf8f3bc3c130ec8000dfe6549f52e7305bba5e7"
+      "sha256": "215d6e3dbb857eb3c6b807e319fb1b28556b3e0bb0ed76c7753711e5ba1c431f"
     },
     {
-      "bytes": 13104,
+      "bytes": 16575,
       "path": "site/states/de.html",
-      "sha256": "67e6cfb193f27d8c9ab1ddb26c47c543b6baac93409def542720e431d7509e0b"
+      "sha256": "1fca4cc1ff30bb25a811147f0fb435939dafca5fe8d64a139031e032f220dd65"
     },
     {
-      "bytes": 13099,
+      "bytes": 16557,
       "path": "site/states/fl.html",
-      "sha256": "6b1567aa55d713650951658e35f5208c301c9f3aacdcb239b81b40c866e7b1bf"
+      "sha256": "229891e51b1365803da39e642832270220fc01d8ca72e010cc2aea091c09d7c0"
     },
     {
-      "bytes": 13098,
+      "bytes": 16573,
       "path": "site/states/ga.html",
-      "sha256": "74178db07c88e81a74ec52ff8ad8e94146656dbfd49c9b9c9d13be822cd50bf3"
+      "sha256": "0cc1ef18ca8150595d8731c66c9ed33212e778b74e34dfd0e203830a29aeca1d"
     },
     {
-      "bytes": 13338,
+      "bytes": 16629,
       "path": "site/states/gu.html",
-      "sha256": "5455eaff536cee5f46b0c58b6651ec4c17bf8f10f02eaea09e42b57c7483fdc3"
+      "sha256": "c65584e1cc2e3c3c5988ea2fd00822da59721318613bd32e6aa98a3630a5eb28"
     },
     {
-      "bytes": 13080,
+      "bytes": 16535,
       "path": "site/states/hi.html",
-      "sha256": "f7bfe8ad7254243a9243abd7f75e4c444281dc76ed5157369c25f7f6ca171a1b"
+      "sha256": "ec2e212cecb8157cd0c7ab672079ed6c15af2316571abc9255525e48af0bdee2"
     },
     {
-      "bytes": 13158,
+      "bytes": 16402,
       "path": "site/states/ia.html",
-      "sha256": "d6af75433fbf99ae452d45a19993351e69e1e8ef10d8e6ae221cecd040bc392a"
+      "sha256": "8c3451f0d20913b0af3dc10895f316a7fa93a1a16af50884731605e1e7b5c668"
     },
     {
-      "bytes": 13072,
+      "bytes": 16526,
       "path": "site/states/id.html",
-      "sha256": "d7dcc475a372972722d727b8ba46f2322fbe6589de3d5e7a0cff5e5b12701282"
+      "sha256": "529a94002db54cc78958f8963da58a209d0233a2de11aa13169d94be91789687"
     },
     {
-      "bytes": 13106,
+      "bytes": 16580,
       "path": "site/states/il.html",
-      "sha256": "c163eefebe2412e131efcf2cd29862666e4377450f36265bc742e1aff4dd2765"
+      "sha256": "26129285af4bf9c5fe70c5f589da948c8532b0994b701bd8c15b0cda8db6df1e"
     },
     {
-      "bytes": 13094,
+      "bytes": 16559,
       "path": "site/states/in.html",
-      "sha256": "a16132715fa9ab81e441970da4f8ad6501eaeb6e18feef1d0e2fa223d4edd3aa"
+      "sha256": "f3f68cf7948a7d276a30294fca27d2dcc80e7754403632f15354787b4bdb6fd5"
     },
     {
-      "bytes": 13081,
+      "bytes": 16542,
       "path": "site/states/ks.html",
-      "sha256": "aa0cb9c9e2feb6c917f93fcc3d0214f1775b0aeae378138742e82f3e5dedbe26"
+      "sha256": "d2b83a981840b4d21c9deb1fa6084fcb1a106aaa7e5c906977578845e758c80f"
     },
     {
-      "bytes": 13104,
+      "bytes": 16573,
       "path": "site/states/ky.html",
-      "sha256": "ae4423f1c1781ef955b93a29317cb6a21f05f23cd6f76056e1ee4634da31877d"
+      "sha256": "6c239041a999ef79574ad81636a14eb40c375a67ef895be8ee1a9063a2ed4fbb"
     },
     {
-      "bytes": 13117,
+      "bytes": 16596,
       "path": "site/states/la.html",
-      "sha256": "20936885d2da84be80d86598ef3aa028d83f530a99df17734ceac2f64edc38dc"
+      "sha256": "4eb8a87e45d198df7f0b076f3af9e049e97b312648a380ee8310cb0b31f69b22"
     },
     {
-      "bytes": 13161,
+      "bytes": 16653,
       "path": "site/states/ma.html",
-      "sha256": "a6abaac885dae1dbae1e22d89077d4c329844dc56485392e0a26d2a0414ffb55"
+      "sha256": "4f2f4c4c6d4ab6a17a6250899b300c6e2183bfc30f1efc0ed9897fed7f48403c"
     },
     {
-      "bytes": 13107,
+      "bytes": 16580,
       "path": "site/states/md.html",
-      "sha256": "a94da64bbd48efc445accfee68d9ba7f1de1c1651c947433e24d37ef08763cb5"
+      "sha256": "fb2064c883a38969d5bc100ec282dc2c47082e1d3eaf40c8bce03182b82f13e6"
     },
     {
-      "bytes": 13070,
+      "bytes": 16520,
       "path": "site/states/me.html",
-      "sha256": "37d25e650f6ee79f7fde3bed79db8dcd9f2d97e2b644da5132cb67f77fa38951"
+      "sha256": "ae83d32c099b3e5a290d74986bdfa8bdf5bc5408343f4ee3de54be91f9d2b330"
     },
     {
-      "bytes": 13106,
+      "bytes": 16577,
       "path": "site/states/mi.html",
-      "sha256": "77de99a14c6bcbef10586fd57579fea219b3742228cd05ee2cc85e6681729b83"
+      "sha256": "a5b1be270b17efb3c9bd956187040b3a9fc63c3bdb61a65023481bd044465d61"
     },
     {
-      "bytes": 13116,
+      "bytes": 16588,
       "path": "site/states/mn.html",
-      "sha256": "5e52148860eade95de6db4320e8e5878b68793d167b491e686fe20671c1aeefe"
+      "sha256": "510a6929fa33e9fe36f17ba9c06fcd4d6b655e84c05fa16042679f4572376100"
     },
     {
-      "bytes": 13108,
+      "bytes": 16586,
       "path": "site/states/mo.html",
-      "sha256": "4f6ea9b19ad9fc8e69330fec45362c969427aa8575dccdd464f0f0322a3f8c79"
+      "sha256": "aaf59fb308d71973ea34967bc0239882b97def6eccf716c961719ae80f0699bf"
     },
     {
-      "bytes": 13654,
+      "bytes": 16908,
       "path": "site/states/mp.html",
-      "sha256": "ad4bc6aa1ffb898fdd9e917045de25048616581b262c06933da16b0aae459cdc"
+      "sha256": "2ecf23bb9983bee6a7b32f85509e755528cdd7a7481ce27bc2c5e77948edd634"
     },
     {
-      "bytes": 13135,
+      "bytes": 16619,
       "path": "site/states/ms.html",
-      "sha256": "edbccf0ca8b65d9b2d21ae6ed949bf6431bbb19a942ac22a36400a62bbfedfed"
+      "sha256": "2a6878b9488d5a4aa7828158ee58e9ee5705df0747244e0932e39c9c24d9bd16"
     },
     {
-      "bytes": 13066,
+      "bytes": 16396,
       "path": "site/states/mt.html",
-      "sha256": "a9d422c609c1f321ce820fbbd6ee2c1c84257ce0d43e210f1ef0e58b49aec074"
+      "sha256": "8b2d7bc18f306dd08ef2048a28021ca508de06732bd32b7b2746a81a34be1b32"
     },
     {
-      "bytes": 13173,
+      "bytes": 16672,
       "path": "site/states/nc.html",
-      "sha256": "4d593217b844f541eb53390f1f0734945bad57e7e6219d9f737da4f942b49b5b"
+      "sha256": "04fb07ab3817467e76eec1546c69df3de57ea0ee54642eaa5342de6df9f6e281"
     },
     {
-      "bytes": 13245,
+      "bytes": 16533,
       "path": "site/states/nd.html",
-      "sha256": "671d9c32833d7b0fd27dc59b1f35043bc88193a815ee165b9cafe2ed448abc22"
+      "sha256": "5eec5f308a5c02b9f2bfaa6317964899e250a6597a8710cb7a8ea721a40c579f"
     },
     {
-      "bytes": 13103,
+      "bytes": 16571,
       "path": "site/states/ne.html",
-      "sha256": "441d9bcd89724aacb94670ffc239618becb89bbe8bce931282ea01acebe98226"
+      "sha256": "1b00773108cb09b1cfcfda4ab53eff75ac8d67441105bd1921073d44ff50f6cc"
     },
     {
-      "bytes": 13157,
+      "bytes": 16641,
       "path": "site/states/nh.html",
-      "sha256": "c44c2e49403b4f0c6afdf9dacfdd0998b4864775cc714ffb915487e1e8ee2c63"
+      "sha256": "eaf670fc62bd69cbc934991c9e16b89b933ae3b335e4dedf32243c9c4dfb3c42"
     },
     {
-      "bytes": 13128,
+      "bytes": 16610,
       "path": "site/states/nj.html",
-      "sha256": "371abdcf66601a384403566a3187170ae9b3000055ac159c9b1f9c6e78bcdded"
+      "sha256": "7cc6e7a822fe66d268abbb5542c939bc799df05c71fb2fdeb6ebc3328ab5ed71"
     },
     {
-      "bytes": 13126,
+      "bytes": 16598,
       "path": "site/states/nm.html",
-      "sha256": "b8998e03345c9ab9734cbc7f28467cea755e7fdf19af34f1174a7631282a7de2"
+      "sha256": "b3b152c54b0c6be1ed92a8cab944f5dc3d736822ff03c1c8a99465337ac9a148"
     },
     {
-      "bytes": 13082,
+      "bytes": 16545,
       "path": "site/states/nv.html",
-      "sha256": "c5ce5f2899064f27b6502a29e2904ad29d2b16a5bafab0d424192f0e18527f3d"
+      "sha256": "9c54b7bb3da937c398e557b1d52e05c82c51913562bcde9c5d35acfa12177a4a"
     },
     {
-      "bytes": 13108,
+      "bytes": 16589,
       "path": "site/states/ny.html",
-      "sha256": "23ab8413a228ff630e556a1041427e9e4d7d38228c4909e4c537771619bb4bb7"
+      "sha256": "146171c43db59bc34adc443b4cd9d206621fad782483f4929c01ae96a936f82f"
     },
     {
-      "bytes": 13062,
+      "bytes": 16526,
       "path": "site/states/oh.html",
-      "sha256": "7136a226dadb3cecfe2650c2383996e1d172d855f3452638d9bb74998eeb458d"
+      "sha256": "8a28915c8d3c3be4922da7dc68d5a250c2fc0528bd5322f16a94f348bb6836f0"
     },
     {
-      "bytes": 13106,
+      "bytes": 16578,
       "path": "site/states/ok.html",
-      "sha256": "273babc998de37f483a33ea9cca66fd618aa797132fdd07f3036459ccdb03e7b"
+      "sha256": "290461ee8f657e3e7231507b278f6551d50ea343ce61a17330f4040e92e9d0f9"
     },
     {
-      "bytes": 13082,
+      "bytes": 16541,
       "path": "site/states/or.html",
-      "sha256": "81f2b98b702604120599c3a450943f7e4d6dfd935b127f451d2ecd2c63ac54db"
+      "sha256": "b7829ff31eff9895751c0adbc398c5dcc0f17e59220ce48e52225c21766a95ea"
     },
     {
-      "bytes": 13150,
+      "bytes": 16640,
       "path": "site/states/pa.html",
-      "sha256": "99b79b542036044ef40c37117465f952c4e066c55b0c732ed04b7c94b0eb066c"
+      "sha256": "7168edbca5105c92df18fc6274e683fccff392e58811f208f37db21e1fd4943a"
     },
     {
-      "bytes": 13513,
+      "bytes": 16727,
       "path": "site/states/pr.html",
-      "sha256": "709f2a6d51b132f043bad8408252c3a365c4f0b667fef4d640c7d7ce6a30e280"
+      "sha256": "a4e1aacf80d0ecefe43fb2233639a839b6769f896260e0fff31bfcb92ced3226"
     },
     {
-      "bytes": 13145,
+      "bytes": 16631,
       "path": "site/states/ri.html",
-      "sha256": "b540c6167481a697ed81db967df7ea0f624eb1d397e41bffc04cff55f191728c"
+      "sha256": "a74b8ee2d242536befc576a2b7ab4aeb91760f8f7a32c5d39e1814b5ec17dc8d"
     },
     {
-      "bytes": 13171,
+      "bytes": 16673,
       "path": "site/states/sc.html",
-      "sha256": "a386ab25d538f46369b0d43c6552567a1cf6ae1ccaef71a2f21b47da4a1e0822"
+      "sha256": "a866e5b759b5b53e62dfcfc3f63b095bc343e69b3b089226c62d8cb5f540fbd7"
     },
     {
-      "bytes": 13269,
+      "bytes": 16684,
       "path": "site/states/sd.html",
-      "sha256": "13e3ac05e890a936847878ccd60137b21b2507dc3db5113329713be1091f7b22"
+      "sha256": "248ba29e1ca2a0bcc231003cfd5f23a1041bcce38ebcc22cf547db556aff33ee"
     },
     {
-      "bytes": 13117,
+      "bytes": 16601,
       "path": "site/states/tn.html",
-      "sha256": "bbb7cae0307119c83fa283898ff2f6e84ccc19936efeb0b8ca6fbea4b89ab532"
+      "sha256": "f18937284b70bf84968976b214865133cb56d805ff0bc9f191fa63878d3c057f"
     },
     {
-      "bytes": 13076,
+      "bytes": 16542,
       "path": "site/states/tx.html",
-      "sha256": "207e77c5c89a6ceaac3b64ff379f5a579f834b444bc68aad440ef1d44bd9f02e"
+      "sha256": "ea93ff7551bf2b816967784277a6e56677d931c014de4bb58fa86a0b01a56030"
     },
     {
-      "bytes": 13032,
+      "bytes": 16353,
       "path": "site/states/ut.html",
-      "sha256": "17995e7d6827be8b88c2d90b231edecc620dd6c8168c8cdb55b1d1c05e17e53b"
+      "sha256": "ec31b2d40ef371d93476d2637e91f14e6a26b1f0d68786df660ee98e120745d6"
     },
     {
-      "bytes": 13111,
+      "bytes": 16583,
       "path": "site/states/va.html",
-      "sha256": "ba4666f6625c82c4cf9632420095e54cb39006e3f264fb0ee9ff3e1d8f7593a7"
+      "sha256": "63a80de254f05374a2125399c156e0322473aa144720e6de8d4b42351254cdeb"
     },
     {
-      "bytes": 13379,
+      "bytes": 16780,
       "path": "site/states/vi.html",
-      "sha256": "faedf1281de094a50ac24cdd02524fff72608d0b20eb357436caea884da516ca"
+      "sha256": "895c80d794ab98fd5f6680d0c00b42c01225cdf0742481e39be39f2f83901063"
     },
     {
-      "bytes": 13311,
+      "bytes": 16611,
       "path": "site/states/vt.html",
-      "sha256": "6abae7806fb60f4fb7c479bfc6ddbe7d75f044ea4db1fad21c941208705ce370"
+      "sha256": "09e110bcd89ec17446157a674881d5c9731d2c2e4de5ad61a3994593a4da2a13"
     },
     {
-      "bytes": 13129,
+      "bytes": 16611,
       "path": "site/states/wa.html",
-      "sha256": "37c183b1fafb466647d8408c79560ef93f1683602e8b2518f3e4a99eef4d14fb"
+      "sha256": "62aa62e8b32c29b6f5121af14c153bfaf8c47a395d2f799668f4470bf8ddcc4b"
     },
     {
-      "bytes": 13117,
+      "bytes": 16572,
       "path": "site/states/wi.html",
-      "sha256": "18eea9da301a8c881d7ae889f11aa37b6751f1e39935b56c57492394a9cc3fec"
+      "sha256": "8c433357ff31cfafcab03fc0dd1152b3ebf9a2aba41db3248cb3f5fa8d4056e5"
     },
     {
-      "bytes": 13158,
+      "bytes": 16649,
       "path": "site/states/wv.html",
-      "sha256": "dfb4b4af094355a712ad08636480db5c79dc632664d6256d69ae2236c1fd2a75"
+      "sha256": "900c4e568aff766e3ef2657ddb6f2b6ff70b47e2e3cbfeadba2bec1424e0aabb"
     },
     {
-      "bytes": 13217,
+      "bytes": 16621,
       "path": "site/states/wy.html",
-      "sha256": "6dd2a010184107f196b18349b7b11ed96f663fec34209a9f9eba238c3630542f"
+      "sha256": "911d674e099b6e33ae1db230b52eea4029573a8f8136051b01f37981131e547f"
     },
     {
-      "bytes": 48595,
+      "bytes": 49637,
       "path": "site/subcontracts/index.html",
-      "sha256": "356760ded32dcd8ffa3533755300620fa2bb2bc0d9b94d151d888580054be97e"
+      "sha256": "4b80856d8808438fec49149e5dd0a7e3cf88635ceb8764d3e834a63dd766139b"
     },
     {
-      "bytes": 10211,
+      "bytes": 10940,
       "path": "site/support/index.html",
-      "sha256": "54a52087bb81b436f79d18d701b548b10269286dcc9ceb0d89318088098a8ed2"
+      "sha256": "039454a00fc4b9cca3d5a3259030171d5c936debcc46033dd3946c7d6a7bde99"
     },
     {
-      "bytes": 42050,
+      "bytes": 43073,
       "path": "site/verify/index.html",
-      "sha256": "13f60c3a085145f3a88e55a221801f5ae14e0a30e38d0af9d52a6e1a6ac91133"
+      "sha256": "d1fdc904e5ebc26a705f015bab011ecd2dbb4df05074e3b37f5198308c95f6e7"
     },
     {
       "bytes": 105,
       "path": "src/tracker/__init__.py",
-      "sha256": "c76a81112d2f3403fd4ca8428a3e1ac16a16c63b6b4ad67e5a9c85ee22a1e7d0"
+      "sha256": "8859ab2ca711f12c9f0715412b257ac0d4d592a8d9ad6b6078a6360c48249038"
     },
     {
       "bytes": 55,
@@ -5748,14 +5738,14 @@
       "sha256": "2cbac8bcf22c65a00b12f2223c7ae992d76efe8288dac18a6b69974e48605be5"
     },
     {
-      "bytes": 39689,
+      "bytes": 39424,
       "path": "src/tracker/audit.py",
-      "sha256": "465744ac4e1e9484094358a41bd72e564c37b1089f92d6cb820b546c486bfe70"
+      "sha256": "1ff4fba2d1e411829a2059978ba44e90ea71748722314bf5fa9d4fee2c4aa9d2"
     },
     {
-      "bytes": 10168,
+      "bytes": 16381,
       "path": "src/tracker/briefs.py",
-      "sha256": "1521a8e5d9941d9e070307555d04ab367ac4966e639695f17f7b1b34461bcdc7"
+      "sha256": "498d54ba96f4fb72c16a3fe8464f5d9a35cafcdf1028ab486de12b7071588dc4"
     },
     {
       "bytes": 23079,
@@ -5783,9 +5773,9 @@
       "sha256": "cc2678b48889d07536b551ad7dfa11aed84316db05c53db3ad0a56896297aba0"
     },
     {
-      "bytes": 80686,
+      "bytes": 83122,
       "path": "src/tracker/design.py",
-      "sha256": "a479fad6df15cf75fddc8085a9c3e7c435840e88a537e3da2599c191b14aa9df"
+      "sha256": "d9bd71a18a0c9f03d3eed2a0213fef8241c040daa4259e9e495be93c41064b3e"
     },
     {
       "bytes": 6504,
@@ -5803,9 +5793,9 @@
       "sha256": "dbbdce28aa4f2a56cf1356f52f9a4a5b51df7e870fb3f0cadfb48bc836da30d3"
     },
     {
-      "bytes": 11468,
+      "bytes": 11600,
       "path": "src/tracker/feedback.py",
-      "sha256": "47473bc3ded958d64ca40fd468f6cad9b608e78b6e5067b5e3be52def9acc91b"
+      "sha256": "89846fb95d67af5682c9fbaf1548498c48547e16a4bc79f3a0137b03a1ef0ad8"
     },
     {
       "bytes": 1798,
@@ -5813,9 +5803,9 @@
       "sha256": "f4a1fef272e604ca05919d70bd93e825ef081ff41c036301b9159f30b32debac"
     },
     {
-      "bytes": 16827,
+      "bytes": 17535,
       "path": "src/tracker/history.py",
-      "sha256": "955ea1d6995701cf0404fd9b1e4e8db7c133a94fe80fa118a64b62b45ba33312"
+      "sha256": "08da75d5b724a7191da0beb0f686376ed1b5feb8e1bcf42448d5f87a994b635f"
     },
     {
       "bytes": 2759,
@@ -5838,24 +5828,34 @@
       "sha256": "77ffe5080e088abaeb688e0bb914fe8b0c8306a577ec636d5e0cbaaade7980bf"
     },
     {
+      "bytes": 7109,
+      "path": "src/tracker/mdhtml.py",
+      "sha256": "e6ba6e9f256990b15c27059c5b04369ca7c5a6799dbd956ba29b3cc83ea18013"
+    },
+    {
+      "bytes": 320408,
+      "path": "src/tracker/og-image.png",
+      "sha256": "e7a7c3bcf5f11e0b3bdd0e0a8ee60836047348e24e74a0e4ce8328f3ca2f4050"
+    },
+    {
       "bytes": 17208,
       "path": "src/tracker/pipeline.py",
       "sha256": "be9df49f26626cce3fd1d8d21b879f9dd44d6a4aba81996e487f200f7d8a76b4"
     },
     {
-      "bytes": 1749,
+      "bytes": 1736,
       "path": "src/tracker/publisher.py",
-      "sha256": "d6d92adf2c8feda7917cf291af3fd7e79d2a915dd3f78d6089b47464a0cde901"
+      "sha256": "2c59d3c04072a0d77bdfb237be5a71d46f002c2c9d4e183482d3295e692a2c9b"
     },
     {
-      "bytes": 13458,
+      "bytes": 14013,
       "path": "src/tracker/release.py",
-      "sha256": "c96ac1c84449863ab7f4c4cbea078da209fe7debd225574ea52e652861347d48"
+      "sha256": "61b3f8e80d7f90ac82c38cbb4a1773454bae61c197559ffda80ae62a72e5c40c"
     },
     {
-      "bytes": 16588,
+      "bytes": 16609,
       "path": "src/tracker/report.py",
-      "sha256": "da3323a3d62d49a38a0c2982d4bccd161fbb598519528c874b4bda8bbcf1ca7e"
+      "sha256": "a0e349cfc5458e9cca33551dafc68207ec12e4ec9abf1cd5299001a5d820c0cf"
     },
     {
       "bytes": 2471,
@@ -5863,19 +5863,19 @@
       "sha256": "cf1b296b7e614cecce04e934d6be6b3138ae69ba5969a4c26ccea5f5bf3fe752"
     },
     {
-      "bytes": 23120,
+      "bytes": 28976,
       "path": "src/tracker/seo.py",
-      "sha256": "4f70ff27bbe3a82b426ca219c5ffe1eb1aa3fe3d096c62ca177b5fbedebee62f"
+      "sha256": "2f404ee61403fbc7945768cea252f73931eb0a1e681d5cc993fbeacccdc96d96"
     },
     {
-      "bytes": 35911,
+      "bytes": 38059,
       "path": "src/tracker/site.py",
-      "sha256": "ce8a740349a9491dddeb7d4e073989b18aa2d74c419ec8fbcc7ad36b8a57d3d6"
+      "sha256": "c86d12d7e8b496bfd4b8288728d62e10e7fb2f4aba94d6f1a2caec4b2e777537"
     },
     {
-      "bytes": 7748,
+      "bytes": 7654,
       "path": "src/tracker/site_pages.py",
-      "sha256": "a489e308c39831f6388fa54c3a5e23b4bd3609d98ae32c610e811fd94a2a56ab"
+      "sha256": "7adb9dd0f0ed9457fd00b6d7decae072052738c88bf8d75c017e2b0aa6b60d70"
     },
     {
       "bytes": 13258,
@@ -5883,9 +5883,9 @@
       "sha256": "5dacca7e1721e392469458d3d86e17b0e6cc5449ccc40776d068ea1a1dac317f"
     },
     {
-      "bytes": 129583,
+      "bytes": 135987,
       "path": "src/tracker/spanish.py",
-      "sha256": "22ee7a5c09e2eb1c74ddd9e4db2c479a505d56557127f08f0f517f0d507f55c0"
+      "sha256": "178b05bba896aeb279ebb620144d134a90c37fe14d0be9dd25cdf15f12a5a2c7"
     },
     {
       "bytes": 5516,
@@ -5898,14 +5898,19 @@
       "sha256": "95faaf192d2b89da27a9d488b0ad9b5b31433957a01db9bdbfafa920ee2244bc"
     },
     {
+      "bytes": 17548,
+      "path": "src/tracker/statepages.py",
+      "sha256": "b47900164b9aa574cbadd5bc2055bf21a0901eb0b7eab25de107e797ac787b2f"
+    },
+    {
       "bytes": 13510,
       "path": "src/tracker/subawards.py",
       "sha256": "3a5a382e1ecb62a7113b077ff06d6b99e8df1509b0bd7c5c635d44a5c3494042"
     },
     {
-      "bytes": 7010,
+      "bytes": 6989,
       "path": "src/tracker/support.py",
-      "sha256": "196e9dc3c49e27e27ceb7a51e3d9a87519a4c6305bf5e7dbc99e90643db2f21c"
+      "sha256": "eeb005280e23e0e623dca83fa0f3a91e395b98aea5bcc7ef3d7e7f8ed05034b3"
     },
     {
       "bytes": 5046,
@@ -5920,12 +5925,12 @@
     {
       "bytes": 1957,
       "path": "states/AK/MANIFEST.json",
-      "sha256": "809249268290b335d68389fd1a1c2a14b9a7bdcace021ebe85534c960a772658"
+      "sha256": "b8968aa28933cc247497410d9c7b2d48c3d5cc87ffd120831302a1399d23e3da"
     },
     {
       "bytes": 937,
       "path": "states/AK/SHA256SUMS",
-      "sha256": "2488c36e5100b25b09066ee5b93764ab972dc362afb3cf70f6cb15571975d557"
+      "sha256": "effcf9682505e388adf94a9481e9e7ae080ca22098bdfd553039316a0ca5f4c6"
     },
     {
       "bytes": 971,
@@ -5970,12 +5975,12 @@
     {
       "bytes": 1958,
       "path": "states/AL/MANIFEST.json",
-      "sha256": "683391e2388d483931ada7729b377811417e57ba008c0d50140abb6956baa3c8"
+      "sha256": "e5f988a74873f67940a95de0ba8cc05a057211e7026115926aba6ca4f673e3d0"
     },
     {
       "bytes": 937,
       "path": "states/AL/SHA256SUMS",
-      "sha256": "b9a9d52fd5e9da5c74e1e274905068710e3e7b75cfed4a52c89385ed9efcb60f"
+      "sha256": "9bdf562131c7fa6c1320b797f57a9b692a3c0443ef1c9b26abc13f10e72901a7"
     },
     {
       "bytes": 974,
@@ -6020,12 +6025,12 @@
     {
       "bytes": 1959,
       "path": "states/AR/MANIFEST.json",
-      "sha256": "fe63db6ecde0ee13d590ed17800ad2506de62726bf83d2ed937a16649910e79a"
+      "sha256": "c7f2f55c7e75f61b1d5319704ac409db101667bc2b710d47235fa10ed9a03c4e"
     },
     {
       "bytes": 937,
       "path": "states/AR/SHA256SUMS",
-      "sha256": "56f6986948909cc4cf27e4aa8e3d2eb520a34688c8934118d51833701453f524"
+      "sha256": "f0778cc47e11a7e09ff0cd025fd922d95b750934fd85a1186b8004736d0c4504"
     },
     {
       "bytes": 973,
@@ -6070,12 +6075,12 @@
     {
       "bytes": 1988,
       "path": "states/AS/MANIFEST.json",
-      "sha256": "f84f12f174aac586175156dd071cbbe0f7b00370c0379033325251ec3f515c6c"
+      "sha256": "56f52a25950b88be7564a2703880d87c657fa01576371a6bd5351e26620bda65"
     },
     {
       "bytes": 961,
       "path": "states/AS/SHA256SUMS",
-      "sha256": "3b56a34c2465888560569f1bd1f98994a611ebf4d892661c4a9f5ff371a333bc"
+      "sha256": "597189aa5c044bba6323fe279de862eeeeb5c29bf77a79a5b7ea82b09e87976e"
     },
     {
       "bytes": 1137,
@@ -6120,12 +6125,12 @@
     {
       "bytes": 1958,
       "path": "states/AZ/MANIFEST.json",
-      "sha256": "3a5c75d626e71a58033c73686a5dadc731e80904893c06e61d5d49c0877f9e4f"
+      "sha256": "db2665687901f3eff1b787f2359eed8e11bf57ae658234c5f5184e9a4871a824"
     },
     {
       "bytes": 937,
       "path": "states/AZ/SHA256SUMS",
-      "sha256": "bbcf3d2906e0f5802ae593f76dd8f24f06c11cce2e0364377dd881046c743e90"
+      "sha256": "cbe4636f025f291ba16208c784b383948f57dd0921b1ae71ad59ef7684c24766"
     },
     {
       "bytes": 975,
@@ -6170,12 +6175,12 @@
     {
       "bytes": 1961,
       "path": "states/CA/MANIFEST.json",
-      "sha256": "f966942354ea78d87f183bfd9e1c1fed268b9b87a3fca9c2514210d015495570"
+      "sha256": "2f0937a64888dd6ef631b6101ae4f2a42dd609dd3e50d3ed82490ae49b348c9a"
     },
     {
       "bytes": 937,
       "path": "states/CA/SHA256SUMS",
-      "sha256": "1574cae1d4d4869ff227b9d600703668f0674b7747edac7a22fbfbd57cacccb8"
+      "sha256": "d96e89068eb29bb9f7414f765573153e8c89d90308727ff90fed3da2b29a503e"
     },
     {
       "bytes": 981,
@@ -6220,12 +6225,12 @@
     {
       "bytes": 1959,
       "path": "states/CO/MANIFEST.json",
-      "sha256": "54a71b149fdb96a70624e1cec8155875a485c9db2b487a50ec93cb5f938e945b"
+      "sha256": "99ea8778d709163b572347a97fc89cc3031d36ecf339f676bad2ffee1ea8ba9c"
     },
     {
       "bytes": 937,
       "path": "states/CO/SHA256SUMS",
-      "sha256": "5cbfbebdfd26e118016bea7c9aa28ceda609ee00d4a2cad17f69cb98f4b8f429"
+      "sha256": "70fb244186924afe4ea54fe4cf8d2db4a23b38f2423b9745d06128eb87ab13f9"
     },
     {
       "bytes": 979,
@@ -6270,12 +6275,12 @@
     {
       "bytes": 1962,
       "path": "states/CT/MANIFEST.json",
-      "sha256": "b218374f02d02836c8ee3bd88b37f60c2376e32df38abf37233385010cf56ebf"
+      "sha256": "9db93eb5a54ca67f957b253dcf37599cd48ff1d8aa3552bebe27414e0dcfaaf0"
     },
     {
       "bytes": 937,
       "path": "states/CT/SHA256SUMS",
-      "sha256": "c783e3665114658ae9c9895db7baf181fec61b3f762fe20c46937e2504147b59"
+      "sha256": "bcb3406278d1921b3a1842ef255b5595132f80767481005264cd6d964e5946d9"
     },
     {
       "bytes": 979,
@@ -6320,12 +6325,12 @@
     {
       "bytes": 1971,
       "path": "states/DC/MANIFEST.json",
-      "sha256": "790a3a338b4fdfef9a03da4f8de263142d47ce92ea9871790a999d90b2d247a4"
+      "sha256": "78188e296c1f867de0517456f5de116d52cf517b238a9725d2f156859bea6842"
     },
     {
       "bytes": 937,
       "path": "states/DC/SHA256SUMS",
-      "sha256": "c72591a3d2186c09d9e967bb5feda96c1beb26eb7c541e905456d9703ccbd2ad"
+      "sha256": "cc6811416055280707e4070fb48c6ad6d621538003936f2d3964e073a54a4430"
     },
     {
       "bytes": 990,
@@ -6370,12 +6375,12 @@
     {
       "bytes": 1959,
       "path": "states/DE/MANIFEST.json",
-      "sha256": "ab777976a6323dae9598dcc74083addffd1889c3efc9e64909957c2257551848"
+      "sha256": "0896c8698d8f9a66b3d5b2a46ce33c37d6e54965617f6e93b821afc2ec62eda0"
     },
     {
       "bytes": 937,
       "path": "states/DE/SHA256SUMS",
-      "sha256": "c12a74891298cb9dafcd05851e58e9ce32fffe6e2b05c0504f67ee5cda313321"
+      "sha256": "a13c643a100b46c6abd3db4f6a2b76c2ad04b2934799a0b65e392ede2ae16972"
     },
     {
       "bytes": 974,
@@ -6420,12 +6425,12 @@
     {
       "bytes": 1958,
       "path": "states/FL/MANIFEST.json",
-      "sha256": "9ebd2b6c0c17c8c889b765860d5bc5bb9b9a4a37888b7d5a61b427833479332a"
+      "sha256": "fa886ee4f49a0e3b5f32aaa0589f87ff20c7cef3ea0be70fa567067b6d6475cb"
     },
     {
       "bytes": 937,
       "path": "states/FL/SHA256SUMS",
-      "sha256": "b8d1512ff2589475057a3765afe3703cb4aa5d2dd1d1e16c7d2a4b40998c3f77"
+      "sha256": "95cebbff82eac2b104a8b64f1be585bd86e81e6169337e317f8c8e7425cd4ab8"
     },
     {
       "bytes": 979,
@@ -6470,12 +6475,12 @@
     {
       "bytes": 1958,
       "path": "states/GA/MANIFEST.json",
-      "sha256": "0bb7b0fd69e95733de8c3e91dac78dc53bba6960af1627b1d89d73253aab1b8f"
+      "sha256": "069e5515c748a296c6e136327052ef90ee87ca9de2d289f96c38ae297449952b"
     },
     {
       "bytes": 937,
       "path": "states/GA/SHA256SUMS",
-      "sha256": "775e6e92ca13da30d88309c58313dcf6f400c94970f3049753d25e904eef2756"
+      "sha256": "77861c61fd5be61295b06a252f2ce0c56afda322b75dd685c591efa223ba54f7"
     },
     {
       "bytes": 978,
@@ -6520,12 +6525,12 @@
     {
       "bytes": 1978,
       "path": "states/GU/MANIFEST.json",
-      "sha256": "a79f75511f5e115b9768c5809dd521ed4f20aa3bfd0714ea65c9d90f5887b445"
+      "sha256": "235a2398bf77c24425623bd53a2247b2622e649f1e7c3ece36f4b4a98cfab989"
     },
     {
       "bytes": 961,
       "path": "states/GU/SHA256SUMS",
-      "sha256": "5041f0708bc463324d007c3a068f8e579fc37d05c451e0fc42d5d4d63ab3fd94"
+      "sha256": "9746a58f2dc567454e9a68fe3dce44905c9265cd16b0a8421a5b520d8a62809d"
     },
     {
       "bytes": 1095,
@@ -6570,12 +6575,12 @@
     {
       "bytes": 1957,
       "path": "states/HI/MANIFEST.json",
-      "sha256": "229f4d8cee908b235b4f30e0cb53d18b35fd034cbc4a70a1752d891e5b067c28"
+      "sha256": "f94fa8677f885b8c7c382025821d10d0fc3f585731c851b5c98ca04bd013fc86"
     },
     {
       "bytes": 937,
       "path": "states/HI/SHA256SUMS",
-      "sha256": "a6964cdfd0f92a9f62d53d1092662f1161615096c3536f068a6eca85fbc39d96"
+      "sha256": "28985597448b62ffa773dec0be2264d69e4015ee2c3606d4b740024617519ce6"
     },
     {
       "bytes": 970,
@@ -6620,12 +6625,12 @@
     {
       "bytes": 1956,
       "path": "states/IA/MANIFEST.json",
-      "sha256": "1395f8cc4ce3ebfbc936c56e7763b808939b5a73631fce683cff549acd3de1a1"
+      "sha256": "fc08f6511f42c2b0a50f81699ffdbaaabf97564be790e349db6f7f6bef083bb7"
     },
     {
       "bytes": 937,
       "path": "states/IA/SHA256SUMS",
-      "sha256": "9379ce5e7ddcceabff368434677e93cffde906eb92f29c0022e3e765ff20196a"
+      "sha256": "8d62148a566d30f2a3d72b423b8419a7d16696cbccda5c774e63fc345f340990"
     },
     {
       "bytes": 1007,
@@ -6670,12 +6675,12 @@
     {
       "bytes": 1956,
       "path": "states/ID/MANIFEST.json",
-      "sha256": "d638ba7e836cc2ba0820e1bb488484f8387053d4d709f4e40671d89da4b57e5d"
+      "sha256": "923cdb5e9a4023a6ff0b15f2edb2a4505b6b62526f1f0aba1f50de4cd0adaa84"
     },
     {
       "bytes": 937,
       "path": "states/ID/SHA256SUMS",
-      "sha256": "b32af415ae498c7945dfb65337e5600c69e56c53fb829773e67f4fca9ada5f82"
+      "sha256": "ff6fd3612b4a054a789454a757dd43d3840e41fd4cd92c42681b238fecca25be"
     },
     {
       "bytes": 972,
@@ -6720,12 +6725,12 @@
     {
       "bytes": 1959,
       "path": "states/IL/MANIFEST.json",
-      "sha256": "2c6bc382574796903c417cf74fa3cda43ae8dc9f5dc38e2f88ddf801d5be6fb0"
+      "sha256": "c5efbc9b6af0887d47ec8eaa4bb1edc7961d25fb616b7fd6d47314f5c392a492"
     },
     {
       "bytes": 937,
       "path": "states/IL/SHA256SUMS",
-      "sha256": "65d6f3ce6e754897f035815e2642b6eaff70671af7e8817de19537087e6c1a3b"
+      "sha256": "8ad945ec4e99e9aab264f13e8527438f7c814afcfc66df170be4e9b2946aeec1"
     },
     {
       "bytes": 976,
@@ -6770,12 +6775,12 @@
     {
       "bytes": 1958,
       "path": "states/IN/MANIFEST.json",
-      "sha256": "d4087b254e74cb6850df9f08fa22a552e89d44a534606578e3277058dad2451a"
+      "sha256": "72fa39c1c067de5125202086bc911a307cc459c072d8f2d46bac22128603258f"
     },
     {
       "bytes": 937,
       "path": "states/IN/SHA256SUMS",
-      "sha256": "e5d3294def120a00cdb67e52a9e531a72ce7e9710db68e29a42615a08e549ad1"
+      "sha256": "8aaf5ce2b9ec74c0d712f1fb4ff0e3597292b0e94e529f55bf237185bc85187b"
     },
     {
       "bytes": 974,
@@ -6820,12 +6825,12 @@
     {
       "bytes": 1957,
       "path": "states/KS/MANIFEST.json",
-      "sha256": "3be87e3b5a173afd5865cac259b28f0ff76fd1e73416a787d32d74654dbe9c7b"
+      "sha256": "0306605d1f5459baeffa95b93fc7d583e2baec8f4f93d51c6e1829c597c2372f"
     },
     {
       "bytes": 937,
       "path": "states/KS/SHA256SUMS",
-      "sha256": "c59d6b7b5515e7c947f225993441b19a72becae4d68cc312d53308fe034ac592"
+      "sha256": "bc3329f642dd21962c4ea9806e2bea326388d0304d344136ae67819825bab5d4"
     },
     {
       "bytes": 971,
@@ -6870,12 +6875,12 @@
     {
       "bytes": 1959,
       "path": "states/KY/MANIFEST.json",
-      "sha256": "63c56cdb6f13d70642ca546533d0928c571c804dc30f6faf9089184f4c373d2d"
+      "sha256": "6b80cf966f4bcd0e259eb040eac92495e059afce9d35f8e2bf9cb575a9e152e5"
     },
     {
       "bytes": 937,
       "path": "states/KY/SHA256SUMS",
-      "sha256": "7d1151f7c80f5c3c7c1e98094d67c511c6d7243308badd39beb1261aabd764dc"
+      "sha256": "8b34dd5cdb2c10c34c801c9c3a20bf2a4f6ee2f597ee5de19156aefa45b7ad7c"
     },
     {
       "bytes": 974,
@@ -6920,12 +6925,12 @@
     {
       "bytes": 1960,
       "path": "states/LA/MANIFEST.json",
-      "sha256": "593b0ad84fd68464330ddca442bea3a4f29f697e712e772af9aa9f0d917663e6"
+      "sha256": "617bfe3d2b4e46c67a8ba32d8e88b38b06f965aeb494ba55b9278a0a2ed0363b"
     },
     {
       "bytes": 937,
       "path": "states/LA/SHA256SUMS",
-      "sha256": "5a2bd121c26337f7b6e550cce962edfe113b5e9f9049845b4ee4f77e167b9ccb"
+      "sha256": "2de94eb1838ac1884c45c364e1f99642f7932f5b75e43078b16854a1b6a7e19b"
     },
     {
       "bytes": 977,
@@ -6970,12 +6975,12 @@
     {
       "bytes": 1964,
       "path": "states/MA/MANIFEST.json",
-      "sha256": "55dac3dab0236a2eb2ed7fcba901e05358f9f8809f0321d087b494f2caa70d77"
+      "sha256": "e121176b11c66817441ac054c0dc2b2e6e07a6f7d0e52c8d55f054ee6c7ddbb3"
     },
     {
       "bytes": 937,
       "path": "states/MA/SHA256SUMS",
-      "sha256": "d42e5f4c5f3c5b6e967cf6cc6e1bf9ace8b64c7a9cf9497b5aae9fd2e65becce"
+      "sha256": "bf4bd0c239d6dd13e38b2b752e1b1f9a90d19a8744b10ee92a81938ab0cc989b"
     },
     {
       "bytes": 981,
@@ -7020,12 +7025,12 @@
     {
       "bytes": 1959,
       "path": "states/MD/MANIFEST.json",
-      "sha256": "df9a0d0da283ba7aa016c2714f6df8017961efe8f86c25ddb6b4b86155c51797"
+      "sha256": "8da6fba50f743bb1bef8ab04a7a1e06f28392f4eb816eb7880f72ae4f34ec596"
     },
     {
       "bytes": 937,
       "path": "states/MD/SHA256SUMS",
-      "sha256": "814d8fa9dd7f15381db03cb230d413a82d851b7acea720a26ba05c49bec3541f"
+      "sha256": "133d5388b0daea2b2d45597d547cafa3153358350bf4aca8b0cb3eaf18355a02"
     },
     {
       "bytes": 977,
@@ -7070,12 +7075,12 @@
     {
       "bytes": 1956,
       "path": "states/ME/MANIFEST.json",
-      "sha256": "89c558fc4c430daae96d526f81f9402d0611da407e45ca106786da7db6a91542"
+      "sha256": "849b927fe29fe4fcb97bb1e7971108eccce61bb1c4d61a8e0948af384943eb48"
     },
     {
       "bytes": 937,
       "path": "states/ME/SHA256SUMS",
-      "sha256": "72f4e25192b8739f5dd966e327717ae2ab48d73e9898626d382c18033325e438"
+      "sha256": "d408c4f4fe832d01d5b38d08366847ae34ee27b467bffa986c2a81fb4f990e95"
     },
     {
       "bytes": 970,
@@ -7120,12 +7125,12 @@
     {
       "bytes": 1959,
       "path": "states/MI/MANIFEST.json",
-      "sha256": "d8b16d3b2cbe22940cef92f360e2ba064e40e275a1b24d0a00d0a9bb5b81fce4"
+      "sha256": "63da6715cab6d3fea6ad5cb2ff9269b7cc59c7041bf821af410f9f6a4e87bade"
     },
     {
       "bytes": 937,
       "path": "states/MI/SHA256SUMS",
-      "sha256": "575441030204515856a7d55c45e26aaf211d917ada16f29a4df781775f62e076"
+      "sha256": "b09c3cbe0de0290b4185fb8c2e72203add4d53befb72373cab855e3e7ccd1b02"
     },
     {
       "bytes": 976,
@@ -7170,12 +7175,12 @@
     {
       "bytes": 1960,
       "path": "states/MN/MANIFEST.json",
-      "sha256": "2f0943f8a74f067ffa9fcf7ed9ff7a1eb82f26bf01051929491c7e6a5fbe5c92"
+      "sha256": "01957883b8a60a5312b9cea8ae3553e4c188a045c0bf3dde00dadddc899700ca"
     },
     {
       "bytes": 937,
       "path": "states/MN/SHA256SUMS",
-      "sha256": "99fc533f6d4fb27047636f2d81ceb6bf9a0186befefb9502506717d6d0046bc6"
+      "sha256": "a9c38cbb12ef4e7af91ba9febc4b1baf2f1f380e10bddf25ac006a2ae0ea28bc"
     },
     {
       "bytes": 976,
@@ -7220,12 +7225,12 @@
     {
       "bytes": 1959,
       "path": "states/MO/MANIFEST.json",
-      "sha256": "06341cb040bf3146f372f604d930826d0bdc05fa5581c3a4d5108f13dd828e60"
+      "sha256": "77d3fb48e5a00db8af037deaadab96f642928c13c88c75410775eb33351f40f0"
     },
     {
       "bytes": 937,
       "path": "states/MO/SHA256SUMS",
-      "sha256": "96487f16d89491383b1deb41c6d8fb3b2695a25dbb6c27a06777d1a1f3194806"
+      "sha256": "2dc04e9421e0d14bbe65d55178bc774c2acf715d694475134cd02185cc877b19"
     },
     {
       "bytes": 978,
@@ -7270,12 +7275,12 @@
     {
       "bytes": 1998,
       "path": "states/MP/MANIFEST.json",
-      "sha256": "f3cc2f641d94a53d49614c40a2214b361ff0a778bc5678c22e52d587282c8d6e"
+      "sha256": "12cd4e37c47bcafd889c5487a6d7ed8e7933df31f3a4667766cf24a6370542b3"
     },
     {
       "bytes": 961,
       "path": "states/MP/SHA256SUMS",
-      "sha256": "f9bfd23293575b255da1ae3737c95fabe1318397ab35bbbc9773041f4b504bdf"
+      "sha256": "516afc73ad44a5d1028d3da8744840d040cabc1d9523b02a6333d5edadbcf015"
     },
     {
       "bytes": 1150,
@@ -7320,12 +7325,12 @@
     {
       "bytes": 1962,
       "path": "states/MS/MANIFEST.json",
-      "sha256": "6f9290e963cc1b452c3d4a6778e6c88ba8beeab0afeed8562b9b2e5e2c2f5815"
+      "sha256": "5b2f94b51ac555d7d48a6eed32b64da8f3099765e5a1ce6ece4d82a1f5f4d1dd"
     },
     {
       "bytes": 937,
       "path": "states/MS/SHA256SUMS",
-      "sha256": "efc8d8fe7165f60cb45848aba5930f6636d733b33b0bdf249cea0c3eda7b1cec"
+      "sha256": "0230ec2d5ed9031db423e86cc973255e2acf6a7868a840df75adc60c33c92b7d"
     },
     {
       "bytes": 975,
@@ -7370,12 +7375,12 @@
     {
       "bytes": 1958,
       "path": "states/MT/MANIFEST.json",
-      "sha256": "7cc767b23a9db81757dd7865a9d04bc770b7638313ed40faa53b0b475702fe15"
+      "sha256": "3a5e27dc99125b1f4e5de81a79778994eb9a3405ed79b1163aa3da659298eb5e"
     },
     {
       "bytes": 937,
       "path": "states/MT/SHA256SUMS",
-      "sha256": "d93cf3fd6041662d62892ca3c0335d19e30211894777390d5aefe724f703c5e1"
+      "sha256": "e7192ee10860e20625f0d20d398e145e021a5929ebf2d0dde6fd48beece85546"
     },
     {
       "bytes": 948,
@@ -7420,12 +7425,12 @@
     {
       "bytes": 1965,
       "path": "states/NC/MANIFEST.json",
-      "sha256": "c0dc35eec153cf9e0346ae059e8c6df2ddda44f9f3d698c0e6893022583ddd79"
+      "sha256": "13545d83d5122d0ce400cd18a04c4136fbab69f14a32d0acca3f8eb6c7e7f20a"
     },
     {
       "bytes": 937,
       "path": "states/NC/SHA256SUMS",
-      "sha256": "7f0737665120e0d04bf82d6d90666e32c2d2eda8e59087c56d31dfa19d8789d2"
+      "sha256": "9bee4bba4e7c6afe0bddaaaa458e07cb62394c51061742cb91856d93bbb81b71"
     },
     {
       "bytes": 981,
@@ -7470,12 +7475,12 @@
     {
       "bytes": 1964,
       "path": "states/ND/MANIFEST.json",
-      "sha256": "9eb97c21b76597042a462869be739a250c8abae17d101c56a992cb93f6deeef9"
+      "sha256": "b661cb24904cb3a972b2c346def1c0fb58460c131484193a72f8d9bdf22247e7"
     },
     {
       "bytes": 937,
       "path": "states/ND/SHA256SUMS",
-      "sha256": "575b4184b2d7d92862e887bf7851943bbce8d14b5e66938829365c7b5289d6c8"
+      "sha256": "2edc130d88b5895bd20096b31250efdeac98777bca3ac005e935e3da11c32c59"
     },
     {
       "bytes": 1014,
@@ -7520,12 +7525,12 @@
     {
       "bytes": 1959,
       "path": "states/NE/MANIFEST.json",
-      "sha256": "35f763cb4f876ce9d2fa175d403d94b562e5339590e5df3827ed2e4c22ce27be"
+      "sha256": "2b75f61a06cc47afe5dd29c31a1a2d2c81e3581b1b7be66ca013d9d891c9f083"
     },
     {
       "bytes": 937,
       "path": "states/NE/SHA256SUMS",
-      "sha256": "cbbb3c12bf6c18804b46649848f9b7ab7ecc7e421694f5f579e691bc04167fa6"
+      "sha256": "449b5b83a2fd64227d338340fb2d228edf306a910a420b35292b4ea9a887ea70"
     },
     {
       "bytes": 973,
@@ -7570,12 +7575,12 @@
     {
       "bytes": 1964,
       "path": "states/NH/MANIFEST.json",
-      "sha256": "96ac9c32a63aec78ae926d5528599e056178ecdaa2438e2092d4eb4f358b2011"
+      "sha256": "9f73935ca2ef7392e333bbb90862c0314d77ed5b842888308e17474db13efddd"
     },
     {
       "bytes": 937,
       "path": "states/NH/SHA256SUMS",
-      "sha256": "8d2450ef998619587d0a2d80e93856d6e947824a752943bb4f8817fc484a7221"
+      "sha256": "8ba2a3975f139983e974740a477816dbc4c7cc4934199a4eb062d431295e91fe"
     },
     {
       "bytes": 977,
@@ -7620,12 +7625,12 @@
     {
       "bytes": 1961,
       "path": "states/NJ/MANIFEST.json",
-      "sha256": "3359d0e2d350634bdb0bdb41a9ede390573c12888115ca9e1518c4f0126fb9e4"
+      "sha256": "40fc1483381bca2d18dd0414ff714dd931761d6f11daa3c081aa15f7ed94c131"
     },
     {
       "bytes": 937,
       "path": "states/NJ/SHA256SUMS",
-      "sha256": "aa658853d0cfbd8f91e1ce5201b18499d1b90d65623d2c39ada3384b2e8fcfee"
+      "sha256": "2299813db66bda1fe27baca5e97b1d8c1f713cb5a279f18cd2f6d60c9aed81cf"
     },
     {
       "bytes": 978,
@@ -7670,12 +7675,12 @@
     {
       "bytes": 1961,
       "path": "states/NM/MANIFEST.json",
-      "sha256": "650371054a25acb2e628d33c72547a20e099ff7d2ea8d45bf952e6c766762ae5"
+      "sha256": "f149925b2625574eed7be74bf986b66294fee55cf8ae2e3c0b08bcfa61597f94"
     },
     {
       "bytes": 937,
       "path": "states/NM/SHA256SUMS",
-      "sha256": "8a0ecabe6c277008eb40b4fddb7b0aae4cc25cef1f4759ebca9b89d8ad70e03e"
+      "sha256": "d26af653a6664aa058de5eede9fbfadc4a97ce164596c252f391a32f421fa0e4"
     },
     {
       "bytes": 976,
@@ -7720,12 +7725,12 @@
     {
       "bytes": 1957,
       "path": "states/NV/MANIFEST.json",
-      "sha256": "6b32be8c3ce3854e4169375823f320bc812cdc9578c55dac8592b0421dc5d58a"
+      "sha256": "e363fd0e6f0db063e6cd79f0e2ea580a6aba16eba7879173d547dc9ea9b4a791"
     },
     {
       "bytes": 937,
       "path": "states/NV/SHA256SUMS",
-      "sha256": "9aea3aa726eada32068601ad62aeea5daf764485f37f12fcae2b76caf3c0bd66"
+      "sha256": "e67be5ed2aba6e474ed058732c272e2818064c24205e5ce775c97f8c12429a0d"
     },
     {
       "bytes": 972,
@@ -7770,12 +7775,12 @@
     {
       "bytes": 1959,
       "path": "states/NY/MANIFEST.json",
-      "sha256": "b0bb8585f7a6758bf671b38bcde3474d4519276153fd1fcbbeabb0c06ef9f1b7"
+      "sha256": "47f0511d0c31c4b4769a587be42991cc9517b9a84f2643a4db689f2d566a5675"
     },
     {
       "bytes": 937,
       "path": "states/NY/SHA256SUMS",
-      "sha256": "a3e40e5fd8675172e46ecbd993683f7fe13e1ee8cf2ae1c87c8c3a9a7c5eb065"
+      "sha256": "aeecd8ebb06b7476066ca2a18ebe9fd0ac448e3e6059ec4a88f0956e998e1d2a"
     },
     {
       "bytes": 976,
@@ -7820,12 +7825,12 @@
     {
       "bytes": 1955,
       "path": "states/OH/MANIFEST.json",
-      "sha256": "a6ef6b8517d4dc18cb444f8585893d6f8312565fe0222c2979da05cba13ab2dc"
+      "sha256": "4e46426db8072dbf5dbb03664ce05864c01ce6f7c3e065b75d5eb49814e5bf5b"
     },
     {
       "bytes": 937,
       "path": "states/OH/SHA256SUMS",
-      "sha256": "50038d3bc5edbf6ce224d325d0fdda86c1b55544b532a798b27002529c200e0c"
+      "sha256": "c50d839d0cf9201d2f265d242e5e566e94b725b23a92d87fa1529a70ddf4b546"
     },
     {
       "bytes": 970,
@@ -7870,12 +7875,12 @@
     {
       "bytes": 1959,
       "path": "states/OK/MANIFEST.json",
-      "sha256": "462fd783bb7c6a3d17e8a0f4eee1f45e10a45baf275e0f862eb6f2939835da00"
+      "sha256": "69a3d1db03ab1bbadc77239fcebeaccc11ced269eed46db56dade7928b5dbb31"
     },
     {
       "bytes": 937,
       "path": "states/OK/SHA256SUMS",
-      "sha256": "7e8fd25cda1da65928988f7ab5d8c4ba53db9783e29e48f967b51ebf78827045"
+      "sha256": "ba8629e6114d7dc88cbee8a983049fabf24eceea2e9c17830bb4c4505ba0edaa"
     },
     {
       "bytes": 976,
@@ -7920,12 +7925,12 @@
     {
       "bytes": 1957,
       "path": "states/OR/MANIFEST.json",
-      "sha256": "bcba187c984a4b00f7fa2df228286e24f38189456784fcb6ca641221e2887fc0"
+      "sha256": "3f017e53abf6c6280d033e9200d1177560ae246e3b22de248fc561e6532d2de2"
     },
     {
       "bytes": 937,
       "path": "states/OR/SHA256SUMS",
-      "sha256": "ee55ea381eb3dd21e919846a043896df1aeac9fb07c07a959a7a45eefb394d85"
+      "sha256": "833bbc7e66fd5b5d31138e014e8f9b7421bb0240aea8374644fb512ce8bb55d4"
     },
     {
       "bytes": 972,
@@ -7970,12 +7975,12 @@
     {
       "bytes": 1963,
       "path": "states/PA/MANIFEST.json",
-      "sha256": "43836dd27860b7fc52cf7a28c285e738ce83f95a447c0688bb8ce0025029bf58"
+      "sha256": "0454500bceffe6c506fe47883fd3c2f19fce5f283aaee2dcbb0f470270ad1697"
     },
     {
       "bytes": 937,
       "path": "states/PA/SHA256SUMS",
-      "sha256": "e5dd97177db30085620c7e9494d56d3bd8bec17542c08103178fac7d9a010e21"
+      "sha256": "5f3f668c98db9cc6fa9960889b47095b82b6e92f7b2f1a228e9100fda21b35b4"
     },
     {
       "bytes": 980,
@@ -8020,12 +8025,12 @@
     {
       "bytes": 1985,
       "path": "states/PR/MANIFEST.json",
-      "sha256": "e57051bcb51f70cfd11a709b89893f2bbdfbc9b976b975d927f9e484c7ff238e"
+      "sha256": "21c4fc6affc7a38c527c1a2b3409484fb9f26e28c8a3d2c618ea53b3f8d41a49"
     },
     {
       "bytes": 961,
       "path": "states/PR/SHA256SUMS",
-      "sha256": "205aca27b6dd70deedf2d1630e93f3d9478e6d28ed0c0ae66b854b1464882be3"
+      "sha256": "ca180f8cd0f4498e02a67bf3b5ee93ca3995bcabb4d3f4effab396689efb389c"
     },
     {
       "bytes": 1139,
@@ -8070,12 +8075,12 @@
     {
       "bytes": 1963,
       "path": "states/RI/MANIFEST.json",
-      "sha256": "a5c9da6bddce93cc934f65c62970877b70b67d9587a8aab1d68de1dd8fc83092"
+      "sha256": "fcf93ad69d5fd5e69ab4740b1b140fbd1117cd9268bddb1cce6c081192a625e6"
     },
     {
       "bytes": 937,
       "path": "states/RI/SHA256SUMS",
-      "sha256": "0cf04d3970e7ff89f7e6683a5e26993218d33368e4eed9a1f9ba335277cbdfa0"
+      "sha256": "fb618f4a74146b3b4c5af9cbb749ffba21ef969a1a7feae2163dd0fe2f8cb8f6"
     },
     {
       "bytes": 973,
@@ -8120,12 +8125,12 @@
     {
       "bytes": 1965,
       "path": "states/SC/MANIFEST.json",
-      "sha256": "c03a8f3c00ca0ed42b2ee7046f770abfaee8b15a2767951f5286ccdb775ba6d6"
+      "sha256": "5cd7f9856ffcc969b2c88528a5239d01fee65a8f23303d0dd9265378b4a4ca90"
     },
     {
       "bytes": 937,
       "path": "states/SC/SHA256SUMS",
-      "sha256": "8119d630391f258f2f0a2b4c57287bdea80f53a68348b54b6f50de8fe9d11ef5"
+      "sha256": "7381ac830b0bf495652dd06b68ccc3885d13e238f2382120dcf53ed38fd6ce89"
     },
     {
       "bytes": 981,
@@ -8170,12 +8175,12 @@
     {
       "bytes": 1964,
       "path": "states/SD/MANIFEST.json",
-      "sha256": "28e654e29c101621d0df9b409b687c4bc357a940dffc57975024aa71f9b8d553"
+      "sha256": "ce96eaff7ab64529572ca2b19d760ffdfa83dde89f053fda802c2e397000b7eb"
     },
     {
       "bytes": 937,
       "path": "states/SD/SHA256SUMS",
-      "sha256": "2d70d9c12d94831675595e222e5c71b6ee12e8dc4f2efa82aae80086996db082"
+      "sha256": "401b455f4da3ff9c4c7b3f6ee811b0691b3e68929d9205560b862d7f92dfb390"
     },
     {
       "bytes": 1036,
@@ -8220,12 +8225,12 @@
     {
       "bytes": 1960,
       "path": "states/TN/MANIFEST.json",
-      "sha256": "4ac772d47b6c922a8132112e0bf86aa8b947e81c4a5cde89535318e9a9f53dfc"
+      "sha256": "6692e7c70845d225c785abb5d9d7354a79a7feada95125fa6b650b70eaa29870"
     },
     {
       "bytes": 937,
       "path": "states/TN/SHA256SUMS",
-      "sha256": "6db152faabfea66a8779a950bdcdd6a2300cc0ea4c04d7c9bae451d91e1bddc0"
+      "sha256": "94ab7613c304a24f56c93d62cebc7c8ec4e4fd83e84f15650653fa150227ab72"
     },
     {
       "bytes": 975,
@@ -8270,12 +8275,12 @@
     {
       "bytes": 1956,
       "path": "states/TX/MANIFEST.json",
-      "sha256": "18099cafad35c022b9cb8c28c7fa55138bdb96531790f9902b1c3049ffb03b04"
+      "sha256": "5cf5b04b99081e1557d8d944baf120bfcbfb76c2758d7cb86ea0e94b313d4d22"
     },
     {
       "bytes": 937,
       "path": "states/TX/SHA256SUMS",
-      "sha256": "03724f62756e5849cf03c87ad5a6da8803d1c0aceb6fc011c1c980aafde6dbdf"
+      "sha256": "505ac86eb692b33356251235b9cf78fccd5413cea8c5198634d8ebe815fb6208"
     },
     {
       "bytes": 976,
@@ -8320,12 +8325,12 @@
     {
       "bytes": 1955,
       "path": "states/UT/MANIFEST.json",
-      "sha256": "5f3b3be595d675ff39ba1e4ccceeb40203f57ee0268f5e219f741ceb843aefe2"
+      "sha256": "f461ad90d99942879e4b2218ba166d5f268b4bba23ffb21f92aca0d81de1dce7"
     },
     {
       "bytes": 937,
       "path": "states/UT/SHA256SUMS",
-      "sha256": "4197a61c48d148985790c7e23407ae341f8be81a041d09092e663b8ca00b1549"
+      "sha256": "fa4220ebad4b29cd9d33dd2dfc9d7f7abcca4da1ef82c990498b91375e102f74"
     },
     {
       "bytes": 944,
@@ -8370,12 +8375,12 @@
     {
       "bytes": 1959,
       "path": "states/VA/MANIFEST.json",
-      "sha256": "0b4aaabd1cbac4f67efa76954af86efd24f147beb7e4b883688719aae4001218"
+      "sha256": "f611118cd917dd78679423c5dc98a02bfa9afbe61bfc040d1fe726344ae2c6dd"
     },
     {
       "bytes": 937,
       "path": "states/VA/SHA256SUMS",
-      "sha256": "788ea64b6f98e89138d4c17658cd2f1107d9c363ba6ce28fe73f65a40acdedec"
+      "sha256": "d15abe74a5cc890c86a94a777279595cc97962d85d933ed4317e569755e47b9f"
     },
     {
       "bytes": 979,
@@ -8420,12 +8425,12 @@
     {
       "bytes": 1993,
       "path": "states/VI/MANIFEST.json",
-      "sha256": "8fc39904f2c731c3958a6815ba4444066f99a41ef3ff7fa351d22462d9d3dd82"
+      "sha256": "fe8c283c27c6dab1f43e61ce89a69cb0c2505452300c983dafe7663d29761ffa"
     },
     {
       "bytes": 961,
       "path": "states/VI/SHA256SUMS",
-      "sha256": "2b5ce1a71e950ef1bf503631007dec74e6ea4feb324600414533580399047934"
+      "sha256": "f61244a56ce9e54228d8756dd8d83a2b60c1bb777e438491ee8eafd47e15b609"
     },
     {
       "bytes": 1046,
@@ -8470,12 +8475,12 @@
     {
       "bytes": 1959,
       "path": "states/VT/MANIFEST.json",
-      "sha256": "d8e164e10a44bb252fae52de5e264eb1bdb281d1beeaf7ed66aa16c8592fce3d"
+      "sha256": "01d78addcfa024fb27b1c547844d7db091873bae039c6669eb9fc5dda27a4dbc"
     },
     {
       "bytes": 937,
       "path": "states/VT/SHA256SUMS",
-      "sha256": "3cd552f8406ca31c2650621494c385e36d2dd9d882d1e53199eef4635f8cb1d2"
+      "sha256": "d8ad15ac34596e09f05125d275b113ab2df8b21f006cee3420128c037bc6fdc5"
     },
     {
       "bytes": 1065,
@@ -8520,12 +8525,12 @@
     {
       "bytes": 1961,
       "path": "states/WA/MANIFEST.json",
-      "sha256": "08eff3497ad4605eeebdd6f316699e542562f16bae394097ca9f488b209909d5"
+      "sha256": "69a8aa14b5e994e3ebb0b3a30030a626cfe5393de20d4adc6b93d87c4e483a71"
     },
     {
       "bytes": 937,
       "path": "states/WA/SHA256SUMS",
-      "sha256": "4b1d76874d96204257132fec9dc607d3779a81298e85769161db0ce95f50b78d"
+      "sha256": "e65240dd3538c108464473d9d64c4561a41acd1773f4b4348eb7de2051c6c98b"
     },
     {
       "bytes": 979,
@@ -8570,12 +8575,12 @@
     {
       "bytes": 1960,
       "path": "states/WI/MANIFEST.json",
-      "sha256": "4381822ca35e2321a5fea54ba596084040be7f88094dbf91ec79609ce1e9edc9"
+      "sha256": "cb7b689ec003097911081d649fd508960477af83cb994923512d082912f5447b"
     },
     {
       "bytes": 937,
       "path": "states/WI/SHA256SUMS",
-      "sha256": "ab43401dd4e3c7b16547ed65a03706877708136e81ccba7e22adf72b9cc227d8"
+      "sha256": "191d68d23dc9ee844d71c25e081510aa92e7c4eb40bee2e0ce1e1385f887c41e"
     },
     {
       "bytes": 977,
@@ -8620,12 +8625,12 @@
     {
       "bytes": 1964,
       "path": "states/WV/MANIFEST.json",
-      "sha256": "f9ee92efe7b4a8e88c57babb3835190ff51d103f5ef80fb1e2362e137e96c0ee"
+      "sha256": "e69d190dbc5faf24523893a77781ecbf8aff0261f20fb55d9ca14d9b8a5b1bf1"
     },
     {
       "bytes": 937,
       "path": "states/WV/SHA256SUMS",
-      "sha256": "8e289205768dac5233b8f8c0ae6ae800563c4624fe60172bb590afbae45ad906"
+      "sha256": "43960ad9baa81701de020f5017e7ae18b16a9d891e25056b93d9698ada3d8ce1"
     },
     {
       "bytes": 978,
@@ -8670,12 +8675,12 @@
     {
       "bytes": 1959,
       "path": "states/WY/MANIFEST.json",
-      "sha256": "545e03e4d4f5ed6a358b948353165dec8a9e829f47e456f010f5508ad869dfdd"
+      "sha256": "a8b50c0afeb114270ae5b5cdbe6a0dd39142eccf3ca4cfef4e6d6386910d98e2"
     },
     {
       "bytes": 937,
       "path": "states/WY/SHA256SUMS",
-      "sha256": "3643e6729a1aaf4d1d5c4a4bdcf77808b49f627df226bc68026b91ae803357b8"
+      "sha256": "8d611fc6085518285743e224d5241fea831ac7daf0a9f8854ba4a1f8d7876443"
     },
     {
       "bytes": 1034,
@@ -8740,11 +8745,11 @@
     {
       "bytes": 85,
       "path": "verify_status.json",
-      "sha256": "66e074e3b0f329ea85796fe434b7fc197670550fd6a1bb9dd8a37f24d25a6688"
+      "sha256": "76841fbe7b225af55a937a0453b6e97ee5912faf1099f85bfe28a25fd2bde5c8"
     }
   ],
   "free_service": true,
-  "free_service_statement": "The ANA Disparity Tracker is free to use. There is no charge for the site, search, reports, downloads, plain-language explanations, or text access. All data comes from free public government sources.",
+  "free_service_statement": "The ANA Disparity Tracker is free to use. There is no charge for the site, search, reports, downloads, or plain-language explanations. All data comes from free public government sources.",
   "git_commit": null,
   "license": {
     "code": {
@@ -8765,412 +8770,412 @@
     "footer": "Published by American Native Assistance ANA Corporation \u00b7 Built by Global Based Electronics LLC (GBE)",
     "free_service": true,
     "free_service_sms": "Free service. Standard message and data rates from your carrier may apply.",
-    "free_service_statement": "The ANA Disparity Tracker is free to use. There is no charge for the site, search, reports, downloads, plain-language explanations, or text access. All data comes from free public government sources.",
+    "free_service_statement": "The ANA Disparity Tracker is free to use. There is no charge for the site, search, reports, downloads, or plain-language explanations. All data comes from free public government sources.",
     "program_name": "ANA Disparity Tracker",
     "publisher_name": "American Native Assistance ANA Corporation",
     "publisher_short": "ANA",
     "publisher_type": "Wisconsin nonstock corporation"
   },
-  "release_version": "0.2.7",
+  "release_version": "0.2.8",
   "scope": "Aggregate public statistics only; no individual-level data.",
   "state_bundles": {
     "count": 56,
     "method": "sha256 over sorted lines '<ST> <sha256 of states/<ST>/MANIFEST.json>\\n'",
     "states": [
       {
-        "manifest_sha256": "683391e2388d483931ada7729b377811417e57ba008c0d50140abb6956baa3c8",
+        "manifest_sha256": "e5f988a74873f67940a95de0ba8cc05a057211e7026115926aba6ca4f673e3d0",
         "name": "Alabama",
         "path": "states/AL/MANIFEST.json",
         "state": "AL",
         "state_data_fingerprint_sha256": "acef4846c413bbc8160b79eec750022dddbedfb7aac0cf865155b09191effc40"
       },
       {
-        "manifest_sha256": "809249268290b335d68389fd1a1c2a14b9a7bdcace021ebe85534c960a772658",
+        "manifest_sha256": "b8968aa28933cc247497410d9c7b2d48c3d5cc87ffd120831302a1399d23e3da",
         "name": "Alaska",
         "path": "states/AK/MANIFEST.json",
         "state": "AK",
         "state_data_fingerprint_sha256": "048abc29dbbd9988ec1f1de9c3cace62d46c3f0f92e3ff3947cedc2c87920a5d"
       },
       {
-        "manifest_sha256": "3a5c75d626e71a58033c73686a5dadc731e80904893c06e61d5d49c0877f9e4f",
+        "manifest_sha256": "db2665687901f3eff1b787f2359eed8e11bf57ae658234c5f5184e9a4871a824",
         "name": "Arizona",
         "path": "states/AZ/MANIFEST.json",
         "state": "AZ",
         "state_data_fingerprint_sha256": "89b4152d72db797825c616e38f4ea2ff11b24ff1eac1a5e4557501e369981a4d"
       },
       {
-        "manifest_sha256": "fe63db6ecde0ee13d590ed17800ad2506de62726bf83d2ed937a16649910e79a",
+        "manifest_sha256": "c7f2f55c7e75f61b1d5319704ac409db101667bc2b710d47235fa10ed9a03c4e",
         "name": "Arkansas",
         "path": "states/AR/MANIFEST.json",
         "state": "AR",
         "state_data_fingerprint_sha256": "06383535ce3d28818720453c36765565c48bb02b351c020edf0ac4c75a11eaaf"
       },
       {
-        "manifest_sha256": "f966942354ea78d87f183bfd9e1c1fed268b9b87a3fca9c2514210d015495570",
+        "manifest_sha256": "2f0937a64888dd6ef631b6101ae4f2a42dd609dd3e50d3ed82490ae49b348c9a",
         "name": "California",
         "path": "states/CA/MANIFEST.json",
         "state": "CA",
         "state_data_fingerprint_sha256": "d04b25c57d215c4574ede521a4b26de5cbc55b9352497ffd6524a7dc42cd91fe"
       },
       {
-        "manifest_sha256": "54a71b149fdb96a70624e1cec8155875a485c9db2b487a50ec93cb5f938e945b",
+        "manifest_sha256": "99ea8778d709163b572347a97fc89cc3031d36ecf339f676bad2ffee1ea8ba9c",
         "name": "Colorado",
         "path": "states/CO/MANIFEST.json",
         "state": "CO",
         "state_data_fingerprint_sha256": "9116ecc5b1d2cdc3dbb476d9e7b821e8873e97e195a4b4512ba15fc09b4d065d"
       },
       {
-        "manifest_sha256": "b218374f02d02836c8ee3bd88b37f60c2376e32df38abf37233385010cf56ebf",
+        "manifest_sha256": "9db93eb5a54ca67f957b253dcf37599cd48ff1d8aa3552bebe27414e0dcfaaf0",
         "name": "Connecticut",
         "path": "states/CT/MANIFEST.json",
         "state": "CT",
         "state_data_fingerprint_sha256": "5f55ffec041fdaf36259d160ea192b358638f896ea75da18839f83302628c06f"
       },
       {
-        "manifest_sha256": "ab777976a6323dae9598dcc74083addffd1889c3efc9e64909957c2257551848",
+        "manifest_sha256": "0896c8698d8f9a66b3d5b2a46ce33c37d6e54965617f6e93b821afc2ec62eda0",
         "name": "Delaware",
         "path": "states/DE/MANIFEST.json",
         "state": "DE",
         "state_data_fingerprint_sha256": "33873d912a55b2632e726f594b576bc6ffe56994dec713c507783127063afd9c"
       },
       {
-        "manifest_sha256": "790a3a338b4fdfef9a03da4f8de263142d47ce92ea9871790a999d90b2d247a4",
+        "manifest_sha256": "78188e296c1f867de0517456f5de116d52cf517b238a9725d2f156859bea6842",
         "name": "District of Columbia",
         "path": "states/DC/MANIFEST.json",
         "state": "DC",
         "state_data_fingerprint_sha256": "f7ea9d88402f784ddbc69c101fae6abae9af41e734bfca5f32bdc4c7b10ed3ef"
       },
       {
-        "manifest_sha256": "9ebd2b6c0c17c8c889b765860d5bc5bb9b9a4a37888b7d5a61b427833479332a",
+        "manifest_sha256": "fa886ee4f49a0e3b5f32aaa0589f87ff20c7cef3ea0be70fa567067b6d6475cb",
         "name": "Florida",
         "path": "states/FL/MANIFEST.json",
         "state": "FL",
         "state_data_fingerprint_sha256": "9da34ca8dca61e442e2699a38785faef42670d27f73f9fbd9f20863cceafbba1"
       },
       {
-        "manifest_sha256": "0bb7b0fd69e95733de8c3e91dac78dc53bba6960af1627b1d89d73253aab1b8f",
+        "manifest_sha256": "069e5515c748a296c6e136327052ef90ee87ca9de2d289f96c38ae297449952b",
         "name": "Georgia",
         "path": "states/GA/MANIFEST.json",
         "state": "GA",
         "state_data_fingerprint_sha256": "853678663b72cd7c790b5e4db9c946a8c0040912419ce79cbcc9fb414ab4a1ab"
       },
       {
-        "manifest_sha256": "229f4d8cee908b235b4f30e0cb53d18b35fd034cbc4a70a1752d891e5b067c28",
+        "manifest_sha256": "f94fa8677f885b8c7c382025821d10d0fc3f585731c851b5c98ca04bd013fc86",
         "name": "Hawaii",
         "path": "states/HI/MANIFEST.json",
         "state": "HI",
         "state_data_fingerprint_sha256": "b957ac47935570e565b51f118197c8cb0e506944634d20d5fb91cb31e85ab004"
       },
       {
-        "manifest_sha256": "d638ba7e836cc2ba0820e1bb488484f8387053d4d709f4e40671d89da4b57e5d",
+        "manifest_sha256": "923cdb5e9a4023a6ff0b15f2edb2a4505b6b62526f1f0aba1f50de4cd0adaa84",
         "name": "Idaho",
         "path": "states/ID/MANIFEST.json",
         "state": "ID",
         "state_data_fingerprint_sha256": "7abe8d3721f410ccb20f96987667929bcf8a6652144615de85d1d89d41df1bd2"
       },
       {
-        "manifest_sha256": "2c6bc382574796903c417cf74fa3cda43ae8dc9f5dc38e2f88ddf801d5be6fb0",
+        "manifest_sha256": "c5efbc9b6af0887d47ec8eaa4bb1edc7961d25fb616b7fd6d47314f5c392a492",
         "name": "Illinois",
         "path": "states/IL/MANIFEST.json",
         "state": "IL",
         "state_data_fingerprint_sha256": "c61d39f23cd02199ba76ab6d952551532f0d3fc0a322f4aaad9352c821642f64"
       },
       {
-        "manifest_sha256": "d4087b254e74cb6850df9f08fa22a552e89d44a534606578e3277058dad2451a",
+        "manifest_sha256": "72fa39c1c067de5125202086bc911a307cc459c072d8f2d46bac22128603258f",
         "name": "Indiana",
         "path": "states/IN/MANIFEST.json",
         "state": "IN",
         "state_data_fingerprint_sha256": "cdf44c7f94d5220d179a7bbe328ac3ff31ab2b158238abea135b5959eca62cdf"
       },
       {
-        "manifest_sha256": "1395f8cc4ce3ebfbc936c56e7763b808939b5a73631fce683cff549acd3de1a1",
+        "manifest_sha256": "fc08f6511f42c2b0a50f81699ffdbaaabf97564be790e349db6f7f6bef083bb7",
         "name": "Iowa",
         "path": "states/IA/MANIFEST.json",
         "state": "IA",
         "state_data_fingerprint_sha256": "25622f11d1990f01c8bd19de9511f798151d1c7dc27df54fd789980b67d276c9"
       },
       {
-        "manifest_sha256": "3be87e3b5a173afd5865cac259b28f0ff76fd1e73416a787d32d74654dbe9c7b",
+        "manifest_sha256": "0306605d1f5459baeffa95b93fc7d583e2baec8f4f93d51c6e1829c597c2372f",
         "name": "Kansas",
         "path": "states/KS/MANIFEST.json",
         "state": "KS",
         "state_data_fingerprint_sha256": "0c8cac245cb6df4eecded43164df470b1fe581b222925d655ffff440937621a4"
       },
       {
-        "manifest_sha256": "63c56cdb6f13d70642ca546533d0928c571c804dc30f6faf9089184f4c373d2d",
+        "manifest_sha256": "6b80cf966f4bcd0e259eb040eac92495e059afce9d35f8e2bf9cb575a9e152e5",
         "name": "Kentucky",
         "path": "states/KY/MANIFEST.json",
         "state": "KY",
         "state_data_fingerprint_sha256": "d11307ad9f01afb22fc428d9a67e7776776e7c24b0469bf7fc27ac137206f8bf"
       },
       {
-        "manifest_sha256": "593b0ad84fd68464330ddca442bea3a4f29f697e712e772af9aa9f0d917663e6",
+        "manifest_sha256": "617bfe3d2b4e46c67a8ba32d8e88b38b06f965aeb494ba55b9278a0a2ed0363b",
         "name": "Louisiana",
         "path": "states/LA/MANIFEST.json",
         "state": "LA",
         "state_data_fingerprint_sha256": "7f0cb08759763a633eca7a42d846894ce56fd66e50185fdb0fef1987c693624e"
       },
       {
-        "manifest_sha256": "89c558fc4c430daae96d526f81f9402d0611da407e45ca106786da7db6a91542",
+        "manifest_sha256": "849b927fe29fe4fcb97bb1e7971108eccce61bb1c4d61a8e0948af384943eb48",
         "name": "Maine",
         "path": "states/ME/MANIFEST.json",
         "state": "ME",
         "state_data_fingerprint_sha256": "f55327349ac2c08a004a77a033cdfb15a400ad61d8c4ca69977efec7b90a9191"
       },
       {
-        "manifest_sha256": "df9a0d0da283ba7aa016c2714f6df8017961efe8f86c25ddb6b4b86155c51797",
+        "manifest_sha256": "8da6fba50f743bb1bef8ab04a7a1e06f28392f4eb816eb7880f72ae4f34ec596",
         "name": "Maryland",
         "path": "states/MD/MANIFEST.json",
         "state": "MD",
         "state_data_fingerprint_sha256": "08808319e0da2bb737673202a316fde02a9d99e2e366527c176e279a9ca29b52"
       },
       {
-        "manifest_sha256": "55dac3dab0236a2eb2ed7fcba901e05358f9f8809f0321d087b494f2caa70d77",
+        "manifest_sha256": "e121176b11c66817441ac054c0dc2b2e6e07a6f7d0e52c8d55f054ee6c7ddbb3",
         "name": "Massachusetts",
         "path": "states/MA/MANIFEST.json",
         "state": "MA",
         "state_data_fingerprint_sha256": "925bcd9bd4b5b1dfa69033114b554624154845fc09df22ddc84d0e6fdc00aeb3"
       },
       {
-        "manifest_sha256": "d8b16d3b2cbe22940cef92f360e2ba064e40e275a1b24d0a00d0a9bb5b81fce4",
+        "manifest_sha256": "63da6715cab6d3fea6ad5cb2ff9269b7cc59c7041bf821af410f9f6a4e87bade",
         "name": "Michigan",
         "path": "states/MI/MANIFEST.json",
         "state": "MI",
         "state_data_fingerprint_sha256": "c89ed5cee39672caec33b995db511ad3236b80dc760ddb661b772fb4280a47b6"
       },
       {
-        "manifest_sha256": "2f0943f8a74f067ffa9fcf7ed9ff7a1eb82f26bf01051929491c7e6a5fbe5c92",
+        "manifest_sha256": "01957883b8a60a5312b9cea8ae3553e4c188a045c0bf3dde00dadddc899700ca",
         "name": "Minnesota",
         "path": "states/MN/MANIFEST.json",
         "state": "MN",
         "state_data_fingerprint_sha256": "f621dcae658a63632787baec30804c1ffcfee8fc1ff84902e351f578aeac66cc"
       },
       {
-        "manifest_sha256": "6f9290e963cc1b452c3d4a6778e6c88ba8beeab0afeed8562b9b2e5e2c2f5815",
+        "manifest_sha256": "5b2f94b51ac555d7d48a6eed32b64da8f3099765e5a1ce6ece4d82a1f5f4d1dd",
         "name": "Mississippi",
         "path": "states/MS/MANIFEST.json",
         "state": "MS",
         "state_data_fingerprint_sha256": "9c30530694dcddb41f685fb3263af00c06e81e68ce6ac4c3369abc4062dc25e2"
       },
       {
-        "manifest_sha256": "06341cb040bf3146f372f604d930826d0bdc05fa5581c3a4d5108f13dd828e60",
+        "manifest_sha256": "77d3fb48e5a00db8af037deaadab96f642928c13c88c75410775eb33351f40f0",
         "name": "Missouri",
         "path": "states/MO/MANIFEST.json",
         "state": "MO",
         "state_data_fingerprint_sha256": "aaae41b0e744a84fd700f9b15b321b7e6e27661562f006a3de869ea72f08a7e4"
       },
       {
-        "manifest_sha256": "7cc767b23a9db81757dd7865a9d04bc770b7638313ed40faa53b0b475702fe15",
+        "manifest_sha256": "3a5e27dc99125b1f4e5de81a79778994eb9a3405ed79b1163aa3da659298eb5e",
         "name": "Montana",
         "path": "states/MT/MANIFEST.json",
         "state": "MT",
         "state_data_fingerprint_sha256": "1c1bbf78743371ee42bcac6b8c6e30ce0c567989b2a0000bb8da55ea1626add1"
       },
       {
-        "manifest_sha256": "35f763cb4f876ce9d2fa175d403d94b562e5339590e5df3827ed2e4c22ce27be",
+        "manifest_sha256": "2b75f61a06cc47afe5dd29c31a1a2d2c81e3581b1b7be66ca013d9d891c9f083",
         "name": "Nebraska",
         "path": "states/NE/MANIFEST.json",
         "state": "NE",
         "state_data_fingerprint_sha256": "caee9425203818d80046b158058fe15acea2b374e1bc0d359695619fec2081fe"
       },
       {
-        "manifest_sha256": "6b32be8c3ce3854e4169375823f320bc812cdc9578c55dac8592b0421dc5d58a",
+        "manifest_sha256": "e363fd0e6f0db063e6cd79f0e2ea580a6aba16eba7879173d547dc9ea9b4a791",
         "name": "Nevada",
         "path": "states/NV/MANIFEST.json",
         "state": "NV",
         "state_data_fingerprint_sha256": "ea57e9b53072d6630885c4ae020f78148bd69537debbe8d7a833fbe72a2b42a3"
       },
       {
-        "manifest_sha256": "96ac9c32a63aec78ae926d5528599e056178ecdaa2438e2092d4eb4f358b2011",
+        "manifest_sha256": "9f73935ca2ef7392e333bbb90862c0314d77ed5b842888308e17474db13efddd",
         "name": "New Hampshire",
         "path": "states/NH/MANIFEST.json",
         "state": "NH",
         "state_data_fingerprint_sha256": "31b7ee1c57b0a910b40945a3345ea50d6ce3d64a8e9ea44386d17176dd03f7d4"
       },
       {
-        "manifest_sha256": "3359d0e2d350634bdb0bdb41a9ede390573c12888115ca9e1518c4f0126fb9e4",
+        "manifest_sha256": "40fc1483381bca2d18dd0414ff714dd931761d6f11daa3c081aa15f7ed94c131",
         "name": "New Jersey",
         "path": "states/NJ/MANIFEST.json",
         "state": "NJ",
         "state_data_fingerprint_sha256": "a65c1e7ae906fe29ab8f7000319970fabdc1b327e44bd6437e4497f4e0fa91b4"
       },
       {
-        "manifest_sha256": "650371054a25acb2e628d33c72547a20e099ff7d2ea8d45bf952e6c766762ae5",
+        "manifest_sha256": "f149925b2625574eed7be74bf986b66294fee55cf8ae2e3c0b08bcfa61597f94",
         "name": "New Mexico",
         "path": "states/NM/MANIFEST.json",
         "state": "NM",
         "state_data_fingerprint_sha256": "26eb5c1ce68f8289c0b3da29a49f227fda4f73931c35d171243a16ccc380278a"
       },
       {
-        "manifest_sha256": "b0bb8585f7a6758bf671b38bcde3474d4519276153fd1fcbbeabb0c06ef9f1b7",
+        "manifest_sha256": "47f0511d0c31c4b4769a587be42991cc9517b9a84f2643a4db689f2d566a5675",
         "name": "New York",
         "path": "states/NY/MANIFEST.json",
         "state": "NY",
         "state_data_fingerprint_sha256": "a89a355502d3812b016cd5914fdfb47eb052a8a3adced98db8eab2f41140cf9d"
       },
       {
-        "manifest_sha256": "c0dc35eec153cf9e0346ae059e8c6df2ddda44f9f3d698c0e6893022583ddd79",
+        "manifest_sha256": "13545d83d5122d0ce400cd18a04c4136fbab69f14a32d0acca3f8eb6c7e7f20a",
         "name": "North Carolina",
         "path": "states/NC/MANIFEST.json",
         "state": "NC",
         "state_data_fingerprint_sha256": "064aef6ad6f0ef1dd854f0b51ad0dbc63fc67413d9870c4eb8eb1cdd9f481e99"
       },
       {
-        "manifest_sha256": "9eb97c21b76597042a462869be739a250c8abae17d101c56a992cb93f6deeef9",
+        "manifest_sha256": "b661cb24904cb3a972b2c346def1c0fb58460c131484193a72f8d9bdf22247e7",
         "name": "North Dakota",
         "path": "states/ND/MANIFEST.json",
         "state": "ND",
         "state_data_fingerprint_sha256": "b56d5621293a8923526e0dc935b78f7e101c8c04e8bf8873c026a8ee2ac0c74a"
       },
       {
-        "manifest_sha256": "a6ef6b8517d4dc18cb444f8585893d6f8312565fe0222c2979da05cba13ab2dc",
+        "manifest_sha256": "4e46426db8072dbf5dbb03664ce05864c01ce6f7c3e065b75d5eb49814e5bf5b",
         "name": "Ohio",
         "path": "states/OH/MANIFEST.json",
         "state": "OH",
         "state_data_fingerprint_sha256": "991ea1fbb05a75295a144cad01aada2ce113d2fa6f9ff024078d981d08dde705"
       },
       {
-        "manifest_sha256": "462fd783bb7c6a3d17e8a0f4eee1f45e10a45baf275e0f862eb6f2939835da00",
+        "manifest_sha256": "69a3d1db03ab1bbadc77239fcebeaccc11ced269eed46db56dade7928b5dbb31",
         "name": "Oklahoma",
         "path": "states/OK/MANIFEST.json",
         "state": "OK",
         "state_data_fingerprint_sha256": "c21363696bcfced8b711f41bb4b24566e2f3c6973c85750af70448f88e2edfb6"
       },
       {
-        "manifest_sha256": "bcba187c984a4b00f7fa2df228286e24f38189456784fcb6ca641221e2887fc0",
+        "manifest_sha256": "3f017e53abf6c6280d033e9200d1177560ae246e3b22de248fc561e6532d2de2",
         "name": "Oregon",
         "path": "states/OR/MANIFEST.json",
         "state": "OR",
         "state_data_fingerprint_sha256": "e6e46159d290af93662ca50ca1ed8b168f85c0e5eca679621e9ae6b573c3f865"
       },
       {
-        "manifest_sha256": "43836dd27860b7fc52cf7a28c285e738ce83f95a447c0688bb8ce0025029bf58",
+        "manifest_sha256": "0454500bceffe6c506fe47883fd3c2f19fce5f283aaee2dcbb0f470270ad1697",
         "name": "Pennsylvania",
         "path": "states/PA/MANIFEST.json",
         "state": "PA",
         "state_data_fingerprint_sha256": "d3f03657adac1178c6751dd3c90531ebe47678814b0f5f3a84757d8f7b3f71fe"
       },
       {
-        "manifest_sha256": "a5c9da6bddce93cc934f65c62970877b70b67d9587a8aab1d68de1dd8fc83092",
+        "manifest_sha256": "fcf93ad69d5fd5e69ab4740b1b140fbd1117cd9268bddb1cce6c081192a625e6",
         "name": "Rhode Island",
         "path": "states/RI/MANIFEST.json",
         "state": "RI",
         "state_data_fingerprint_sha256": "dc2715d9f42ab0b56d4ff864af2be991b629f7f5574a9cd704f42b3114804a44"
       },
       {
-        "manifest_sha256": "c03a8f3c00ca0ed42b2ee7046f770abfaee8b15a2767951f5286ccdb775ba6d6",
+        "manifest_sha256": "5cd7f9856ffcc969b2c88528a5239d01fee65a8f23303d0dd9265378b4a4ca90",
         "name": "South Carolina",
         "path": "states/SC/MANIFEST.json",
         "state": "SC",
         "state_data_fingerprint_sha256": "7e6cb0f607d558573db576b797715defee1a4ccb322e479503702c8e6b094d82"
       },
       {
-        "manifest_sha256": "28e654e29c101621d0df9b409b687c4bc357a940dffc57975024aa71f9b8d553",
+        "manifest_sha256": "ce96eaff7ab64529572ca2b19d760ffdfa83dde89f053fda802c2e397000b7eb",
         "name": "South Dakota",
         "path": "states/SD/MANIFEST.json",
         "state": "SD",
         "state_data_fingerprint_sha256": "e95399e79a1981618d36e406c31b3225a8b0b37670240b9ca0440aab92f424dd"
       },
       {
-        "manifest_sha256": "4ac772d47b6c922a8132112e0bf86aa8b947e81c4a5cde89535318e9a9f53dfc",
+        "manifest_sha256": "6692e7c70845d225c785abb5d9d7354a79a7feada95125fa6b650b70eaa29870",
         "name": "Tennessee",
         "path": "states/TN/MANIFEST.json",
         "state": "TN",
         "state_data_fingerprint_sha256": "cd6aeb619b731fd1ea054a4192164b19cb32e7c7699e3eb5b59c7081fa237008"
       },
       {
-        "manifest_sha256": "18099cafad35c022b9cb8c28c7fa55138bdb96531790f9902b1c3049ffb03b04",
+        "manifest_sha256": "5cf5b04b99081e1557d8d944baf120bfcbfb76c2758d7cb86ea0e94b313d4d22",
         "name": "Texas",
         "path": "states/TX/MANIFEST.json",
         "state": "TX",
         "state_data_fingerprint_sha256": "d40ff37980211999b05c0702f4ef4b14f6da72ebfa3369fccaab6b42efb027d6"
       },
       {
-        "manifest_sha256": "5f3b3be595d675ff39ba1e4ccceeb40203f57ee0268f5e219f741ceb843aefe2",
+        "manifest_sha256": "f461ad90d99942879e4b2218ba166d5f268b4bba23ffb21f92aca0d81de1dce7",
         "name": "Utah",
         "path": "states/UT/MANIFEST.json",
         "state": "UT",
         "state_data_fingerprint_sha256": "6e6579985290d9ec4467a270ba4b9cf3adef2bb33b7aca9cf54172dbff9cf9a4"
       },
       {
-        "manifest_sha256": "d8e164e10a44bb252fae52de5e264eb1bdb281d1beeaf7ed66aa16c8592fce3d",
+        "manifest_sha256": "01d78addcfa024fb27b1c547844d7db091873bae039c6669eb9fc5dda27a4dbc",
         "name": "Vermont",
         "path": "states/VT/MANIFEST.json",
         "state": "VT",
         "state_data_fingerprint_sha256": "af410c35458f6afab7dced2de3ce5bac854200543684ec40402e3b13208d27eb"
       },
       {
-        "manifest_sha256": "0b4aaabd1cbac4f67efa76954af86efd24f147beb7e4b883688719aae4001218",
+        "manifest_sha256": "f611118cd917dd78679423c5dc98a02bfa9afbe61bfc040d1fe726344ae2c6dd",
         "name": "Virginia",
         "path": "states/VA/MANIFEST.json",
         "state": "VA",
         "state_data_fingerprint_sha256": "c769d377a1e2092c3ec4e264aab16c87f6f8ecd19afdd82d074e5cc33d8ac2dc"
       },
       {
-        "manifest_sha256": "08eff3497ad4605eeebdd6f316699e542562f16bae394097ca9f488b209909d5",
+        "manifest_sha256": "69a8aa14b5e994e3ebb0b3a30030a626cfe5393de20d4adc6b93d87c4e483a71",
         "name": "Washington",
         "path": "states/WA/MANIFEST.json",
         "state": "WA",
         "state_data_fingerprint_sha256": "efd1ee1c741b7e5eabd248063ed5890eb20032230773735dbb4dfc94f308c00b"
       },
       {
-        "manifest_sha256": "f9ee92efe7b4a8e88c57babb3835190ff51d103f5ef80fb1e2362e137e96c0ee",
+        "manifest_sha256": "e69d190dbc5faf24523893a77781ecbf8aff0261f20fb55d9ca14d9b8a5b1bf1",
         "name": "West Virginia",
         "path": "states/WV/MANIFEST.json",
         "state": "WV",
         "state_data_fingerprint_sha256": "8a048ae1b67a1a72e896132322a89ff8d0f429d4aada65f5fe4cbe3312ac17f5"
       },
       {
-        "manifest_sha256": "4381822ca35e2321a5fea54ba596084040be7f88094dbf91ec79609ce1e9edc9",
+        "manifest_sha256": "cb7b689ec003097911081d649fd508960477af83cb994923512d082912f5447b",
         "name": "Wisconsin",
         "path": "states/WI/MANIFEST.json",
         "state": "WI",
         "state_data_fingerprint_sha256": "0df17816e3bff28a6aa2ad7b1d6f24ecda8b038d32a3c7a314461cb1c089b6fc"
       },
       {
-        "manifest_sha256": "545e03e4d4f5ed6a358b948353165dec8a9e829f47e456f010f5508ad869dfdd",
+        "manifest_sha256": "a8b50c0afeb114270ae5b5cdbe6a0dd39142eccf3ca4cfef4e6d6386910d98e2",
         "name": "Wyoming",
         "path": "states/WY/MANIFEST.json",
         "state": "WY",
         "state_data_fingerprint_sha256": "0997151b76d9fbd7c943027d21919ac3b658d00df2080e699ef9e990e5be1913"
       },
       {
-        "manifest_sha256": "f84f12f174aac586175156dd071cbbe0f7b00370c0379033325251ec3f515c6c",
+        "manifest_sha256": "56f52a25950b88be7564a2703880d87c657fa01576371a6bd5351e26620bda65",
         "name": "American Samoa",
         "path": "states/AS/MANIFEST.json",
         "state": "AS",
         "state_data_fingerprint_sha256": "8c1a7ae423b74f7e4f62e5cb3061304320d02358e7d050292b7e9060e6367dd6"
       },
       {
-        "manifest_sha256": "a79f75511f5e115b9768c5809dd521ed4f20aa3bfd0714ea65c9d90f5887b445",
+        "manifest_sha256": "235a2398bf77c24425623bd53a2247b2622e649f1e7c3ece36f4b4a98cfab989",
         "name": "Guam",
         "path": "states/GU/MANIFEST.json",
         "state": "GU",
         "state_data_fingerprint_sha256": "bc1dd76a1966daf597b4cb2da740762b8bfdfa73e47e50eaaeb1a6cd855d922b"
       },
       {
-        "manifest_sha256": "f3cc2f641d94a53d49614c40a2214b361ff0a778bc5678c22e52d587282c8d6e",
+        "manifest_sha256": "12cd4e37c47bcafd889c5487a6d7ed8e7933df31f3a4667766cf24a6370542b3",
         "name": "Northern Mariana Islands",
         "path": "states/MP/MANIFEST.json",
         "state": "MP",
         "state_data_fingerprint_sha256": "1f53cc3f4eb3a920a72efec3813c8690df821b79fb92c374f6c61b89e6335949"
       },
       {
-        "manifest_sha256": "e57051bcb51f70cfd11a709b89893f2bbdfbc9b976b975d927f9e484c7ff238e",
+        "manifest_sha256": "21c4fc6affc7a38c527c1a2b3409484fb9f26e28c8a3d2c618ea53b3f8d41a49",
         "name": "Puerto Rico",
         "path": "states/PR/MANIFEST.json",
         "state": "PR",
         "state_data_fingerprint_sha256": "04b141f407ce09c43d0068b7246169a3c9c9e0d77159ed9c15f59a2e7e8caa26"
       },
       {
-        "manifest_sha256": "8fc39904f2c731c3958a6815ba4444066f99a41ef3ff7fa351d22462d9d3dd82",
+        "manifest_sha256": "fe8c283c27c6dab1f43e61ce89a69cb0c2505452300c983dafe7663d29761ffa",
         "name": "U.S. Virgin Islands",
         "path": "states/VI/MANIFEST.json",
         "state": "VI",
         "state_data_fingerprint_sha256": "0f1a72aed2b4da2e8b459608984bd9596ef1b7eff807fd1ae160e16f32ab8114"
       }
     ],
-    "states_root_sha256": "11e99a5a783cb640a59e9eca67b02006c4fc29b28697ace84d16d22f11d8b6c3"
+    "states_root_sha256": "2a4a5172e0a623aa62822c376142e4974384209363683eba770e7f8decb49adb"
   },
   "state_bundles_note": "Every state, DC, and territory (56) has a standalone bundle under states/<ST>/, including low, near-zero, and zero values.",
   "verified": true
